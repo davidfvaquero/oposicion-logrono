@@ -1,0 +1,805 @@
+{
+  "sources": {
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 1": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 1",
+      "apartado": "artículo 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 2": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 2",
+      "apartado": "artículo 2, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 3": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 3",
+      "apartado": "artículo 3, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 4": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 4",
+      "apartado": "artículo 4, apartados 1 y 4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 5": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 5",
+      "apartado": "artículo 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 8": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 8",
+      "apartado": "artículo 8",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 9": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 9",
+      "apartado": "artículo 9",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA",
+      "apartado": "artículo 12, apartados 1 y 12.1 a 12.9 (SUA 1 a SUA 9)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — ANEJO III": {
+      "name": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — ANEJO III",
+      "apartado": "Anejo III de la Parte I",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "RD 314/2006, de 17 de marzo (BOE)": {
+      "name": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "apartado": "Artículo único (aprobación del CTE)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+    },
+    "CTE, DB SUA, SUA 1, apartado 1.3": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1.3 (clase exigible a los suelos)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 1, apartado 2.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 2.1 (discontinuidades del pavimento)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 1, apartado 3.2.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 3.2.1 (altura de las barreras de protección)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 1, apartado 4.2.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 4.2.1 (peldaños de escaleras de uso general)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 1, apartado 4.3.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 4.3.1 (pendiente de las rampas)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 1, apartado 5": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 5 (limpieza de los acristalamientos exteriores)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 2, apartado 1.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1.1 (impacto con elementos fijos)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 2, apartado 1.3": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1.3 (impacto con elementos frágiles)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 3, apartado 1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1 (aprisionamiento)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 4, apartado 1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1 (alumbrado normal en zonas de circulación)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 5, apartado 2": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 2 (graderíos para espectadores de pie)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 6, apartado 1.1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1.1 (barreras de protección de piscinas)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 7, apartado 2": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 2 (características constructivas)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 8, apartado 1": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1 (procedimiento de verificación)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, SUA 9, apartado 1.2.3": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "apartado 1.2.3 (plazas de aparcamiento accesibles)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    },
+    "CTE, DB SUA, Anejo A, itinerario accesible": {
+      "name": "Código Técnico de la Edificación, Documento Básico SUA Seguridad de utilización y accesibilidad (texto consolidado, 14 de junio de 2022)",
+      "apartado": "Anejo A (terminología: itinerario accesible)",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e13-q01",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué regula el Código Técnico de la Edificación según su artículo 1?",
+      "o": [
+        "Los criterios de diseño y cálculo de las estructuras de hormigón.",
+        "Las condiciones de seguridad y salud laboral de los trabajadores de la obra.",
+        "Las exigencias básicas de calidad de los edificios y sus instalaciones.",
+        "El procedimiento para obtener la licencia municipal de obra mayor."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1.1 define el CTE como el marco normativo que regula las exigencias básicas de calidad que deben cumplir los edificios, incluidas sus instalaciones, en desarrollo de la LOE.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 1"
+    },
+    {
+      "id": "e13-q02",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué seis requisitos básicos desarrolla el CTE según el artículo 1.2?",
+      "o": [
+        "Funcionalidad, economía, estética, durabilidad, eficiencia energética y sostenibilidad.",
+        "Habitabilidad, ventilación, iluminación, confort acústico, ruido y ahorro de agua potable.",
+        "Estructura, cimentaciones, cubiertas, fachadas, particiones e instalaciones.",
+        "Seguridad estructural, incendio, utilización y accesibilidad, salubridad, ruido y energía."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 1.2 enumera los seis requisitos básicos del artículo 3 de la LOE: seguridad estructural, seguridad en caso de incendio, seguridad de utilización y accesibilidad, higiene y salud, protección contra el ruido y ahorro de energía.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 1"
+    },
+    {
+      "id": "e13-q03",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué real decreto aprobó el texto del CTE y con qué fecha?",
+      "o": [
+        "El RD 1371/2007, de 19 de octubre.",
+        "El RD 732/2019, de 20 de diciembre.",
+        "El RD 314/2006, de 17 de marzo.",
+        "El RD 450/2022, de 14 de junio."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El articulado del CTE se aprobó por el RD 314/2006, de 17 de marzo. Los demás reales decretos citados son modificaciones posteriores del texto publicado en el BOE.",
+      "src": "RD 314/2006, de 17 de marzo (BOE)"
+    },
+    {
+      "id": "e13-q04",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "Según el artículo 3, ¿en cuántas partes se ordena el CTE y qué contiene cada una?",
+      "o": [
+        "Tres: disposiciones, documentos básicos y guías de aplicación.",
+        "Dos: la primera, disposiciones y exigencias básicas; la segunda, los DB.",
+        "Dos: la primera, los DB; la segunda, las disposiciones y anejos.",
+        "Cuatro: general, estructura, instalaciones y mantenimiento del edificio existente."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3.1 ordena el CTE en dos partes: la primera con las disposiciones y condiciones generales y las exigencias básicas, y la segunda con los Documentos Básicos.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 3"
+    },
+    {
+      "id": "e13-q05",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué son los Documentos Reconocidos del CTE?",
+      "o": [
+        "Informes de inspección obligatoria de los edificios ya terminados.",
+        "Documentos técnicos sin carácter reglamentario reconocidos por el Ministerio.",
+        "Certificados de conformidad emitidos por las comunidades autónomas.",
+        "Documentos reglamentarios de obligado cumplimiento junto con los Documentos Básicos."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 4.1 los define como documentos técnicos sin carácter reglamentario que cuentan con el reconocimiento del Ministerio y se inscriben en el Registro General del CTE.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 4"
+    },
+    {
+      "id": "e13-q06",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿A qué edificaciones se aplica el CTE según su artículo 2?",
+      "o": [
+        "A los edificios públicos y a los locales comerciales de más de 100 m2.",
+        "A las viviendas de nueva construcción y a sus locales anejos de uso privado.",
+        "A las edificaciones públicas y privadas cuyos proyectos requieran licencia o autorización, con las excepciones del artículo 2.",
+        "Solo a los edificios públicos y a locales comerciales de más de 100 m2."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 2.1 aplica el CTE a las edificaciones públicas y privadas cuyos proyectos requieran licencia o autorización legalmente exigible; el apartado 2 recoge las excepciones.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 2"
+    },
+    {
+      "id": "e13-q07",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En un edificio de uso distinto del Residencial Vivienda, ¿qué anchura libre mínima debe tener un pasillo de un itinerario accesible?",
+      "o": [
+        "1,20 m; en estrechamientos puntuales, 1,00 m si no superan 0,50 m de longitud y quedan a 0,65 m de huecos de paso o cambios de dirección",
+        "1,50 m en todo su recorrido, salvo que el pasillo solo sirva a dos viviendas por planta y no haya cambio de dirección",
+        "1,10 m en todo su recorrido; los estrechamientos pueden ser de cualquier longitud siempre que no coincidan con una puerta del itinerario accesible",
+        "0,90 m en todo su recorrido, la misma anchura libre que se exige a las puertas del itinerario accesible sin escalón"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El DB-SUA exige 1,20 m de anchura libre en los pasillos del itinerario accesible; en zonas comunes de uso Residencial Vivienda se admite 1,10 m. En estrechamientos puntuales se admite 1,00 m solo si su longitud no supera 0,50 m y quedan a 0,65 m o más de huecos de paso o cambios de dirección.",
+      "src": "CTE, DB SUA, Anejo A, itinerario accesible"
+    },
+    {
+      "id": "e13-q08",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "Según el artículo 1.4, ¿en qué fases deben cumplirse las exigencias básicas?",
+      "o": [
+        "Proyecto, construcción, uso y posterior derribo del edificio.",
+        "En el proyecto y en la ejecución material, sin llegar al uso.",
+        "Proyecto, construcción, mantenimiento, conservación y uso.",
+        "Proyecto, construcción y recepción de la obra terminada."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1.4 extiende el cumplimiento al proyecto, la construcción, el mantenimiento, la conservación y el uso de los edificios y sus instalaciones, así como a las intervenciones en edificios existentes.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 1"
+    },
+    {
+      "id": "e13-q09",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En el marco de una puerta de un itinerario accesible, ¿qué anchura libre de paso se exige como mínimo?",
+      "o": [
+        "0,90 m medidos en el marco, salvo en las puertas de dos hojas y en las automáticas",
+        "0,70 m medidos en el marco, siempre que la hoja no invada el pasillo de acceso",
+        "1,20 m medidos en el marco, la misma anchura libre que se exige a los pasillos",
+        "0,80 m medidos en el marco de la puerta"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Anejo A del DB-SUA (definición de itinerario accesible) exige una anchura libre de paso ≥ 0,80 m medida en el marco y aportada por no más de una hoja. En el ángulo de máxima apertura, la anchura libre reducida por el grosor de la hoja debe ser ≥ 0,78 m.",
+      "src": "CTE, DB SUA, Anejo A, itinerario accesible"
+    },
+    {
+      "id": "e13-q10",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Cuál es el objetivo del requisito básico de seguridad de utilización y accesibilidad?",
+      "o": [
+        "Reducir a límites aceptables el riesgo de daños inmediatos en el uso del edificio.",
+        "Reducir a límites aceptables el riesgo de incendio y de propagación interior.",
+        "Garantizar la resistencia, la estabilidad y la aptitud al servicio del edificio.",
+        "Limitar el consumo energético y mejorar el aislamiento de la envolvente térmica del edificio."
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 12.1 fija como objetivo reducir a límites aceptables el riesgo de que los usuarios sufran daños inmediatos en el uso previsto del edificio y facilitar el acceso y uso no discriminatorio a las personas con discapacidad.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q11",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Cuántas exigencias básicas establece el artículo 12 para el DB-SUA?",
+      "o": [
+        "Nueve, de SUA 1 (caídas) a SUA 9 (accesibilidad).",
+        "Ocho, de SUA 1 (caídas) a SUA 8 (acción del rayo).",
+        "Siete, de SUA 1 (caídas) a SUA 7 (vehículos).",
+        "Seis, de SUA 1 (caídas) a SUA 6 (ahogamiento)."
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 12 desarrolla nueve exigencias básicas SUA: caídas, impacto y atrapamiento, aprisionamiento, iluminación inadecuada, alta ocupación, ahogamiento, vehículos en movimiento, acción del rayo y accesibilidad.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q12",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué limita la exigencia básica SUA 1?",
+      "o": [
+        "El riesgo de caídas en suelos, huecos, cambios de nivel, escaleras y rampas.",
+        "El riesgo de impacto y atrapamiento con elementos fijos y móviles del edificio.",
+        "El riesgo de aprisionamiento accidental de usuarios en recintos.",
+        "El riesgo de daños por iluminación inadecuada en las circulaciones."
+      ],
+      "a": [
+        0
+      ],
+      "e": "SUA 1 limita el riesgo de caídas: suelos adecuados para que las personas no resbalen ni tropiecen, y protección en huecos, cambios de nivel, escaleras y rampas, con limpieza segura de acristalamientos.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q13",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Sobre qué riesgo actúa la exigencia básica SUA 2?",
+      "o": [
+        "El impacto o atrapamiento con elementos fijos o móviles del edificio.",
+        "Las caídas en escaleras, rampas y cambios de nivel del edificio.",
+        "El aprisionamiento accidental dentro de recintos cerrados del edificio.",
+        "La electrocución y el incendio provocados por la acción del rayo."
+      ],
+      "a": [
+        0
+      ],
+      "e": "SUA 2 limita el riesgo de que los usuarios sufran impacto o atrapamiento con elementos fijos o móviles del edificio.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q14",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿A qué riesgo se refiere la exigencia básica SUA 3?",
+      "o": [
+        "A electrocutarse por la acción indirecta del rayo.",
+        "A sufrir impacto o atrapamiento con los elementos móviles del edificio.",
+        "A caer por huecos y cambios de nivel en las escaleras.",
+        "A quedar accidentalmente aprisionado dentro de un recinto."
+      ],
+      "a": [
+        3
+      ],
+      "e": "SUA 3 limita el riesgo de que los usuarios puedan quedar accidentalmente aprisionados en recintos.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q15",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué cubre la exigencia básica SUA 4?",
+      "o": [
+        "El riesgo por vehículos en movimiento en las zonas de circulación rodada y peatonal.",
+        "El riesgo por iluminación inadecuada en zonas de circulación interiores.",
+        "El riesgo por alta ocupación y aplastamiento en zonas de gran afluencia.",
+        "El riesgo por iluminación inadecuada en zonas de circulación y en emergencia."
+      ],
+      "a": [
+        3
+      ],
+      "e": "SUA 4 limita el riesgo de daños por iluminación inadecuada en zonas de circulación interiores y exteriores, incluso en caso de emergencia o de fallo del alumbrado normal.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q16",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué exige la exigencia básica SUA 5?",
+      "o": [
+        "Limitar el riesgo de impacto y atrapamiento con elementos móviles.",
+        "Limitar el riesgo por alta ocupación con circulación y sectorización.",
+        "Limitar el riesgo de caídas en huecos, cambios de nivel y escaleras del edificio.",
+        "Limitar el riesgo de ahogamiento en piscinas, pozos y depósitos."
+      ],
+      "a": [
+        1
+      ],
+      "e": "SUA 5 limita el riesgo causado por situaciones de alta ocupación facilitando la circulación de las personas y la sectorización con elementos de protección y contención frente al aplastamiento.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q17",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Dónde actúa la exigencia básica SUA 6 frente al ahogamiento?",
+      "o": [
+        "En escaleras, rampas y huecos de ascensor de uso público del edificio y sus locales.",
+        "En cubiertas transitables y azoteas con petos de menos de un metro.",
+        "En zonas de circulación rodada y aparcamientos de vehículos ligeros.",
+        "En piscinas, depósitos, pozos y similares, con elementos que restrinjan el acceso."
+      ],
+      "a": [
+        3
+      ],
+      "e": "SUA 6 limita el riesgo de caídas que puedan derivar en ahogamiento en piscinas, depósitos, pozos y similares mediante elementos que restrinjan el acceso.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q18",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué regula la exigencia básica SUA 7?",
+      "o": [
+        "El riesgo causado por situaciones de alta ocupación en los locales.",
+        "El riesgo causado por vehículos en movimiento en zonas rodadas y peatonales.",
+        "El riesgo causado por la acción del rayo en las instalaciones y la estructura.",
+        "El riesgo causado por una iluminación insuficiente en las circulaciones."
+      ],
+      "a": [
+        1
+      ],
+      "e": "SUA 7 limita el riesgo causado por vehículos en movimiento atendiendo a los tipos de pavimentos y a la señalización y protección de las zonas de circulación rodada y de las personas.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q19",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué riesgo limita la exigencia básica SUA 8?",
+      "o": [
+        "La electrocución y el incendio causados por la acción del rayo.",
+        "El impacto y el atrapamiento causados por elementos móviles del edificio.",
+        "El ahogamiento en piscinas, depósitos, pozos y similares.",
+        "Las caídas en escaleras y rampas de uso público del edificio."
+      ],
+      "a": [
+        0
+      ],
+      "e": "SUA 8 limita el riesgo de electrocución y de incendio causado por la acción del rayo mediante instalaciones adecuadas de protección contra el rayo.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q20",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué persigue la exigencia básica SUA 9 de accesibilidad?",
+      "o": [
+        "El acceso y uso preferente de los servicios de emergencia al edificio y sus viales.",
+        "El uso no discriminatorio, independiente y seguro por personas con discapacidad.",
+        "El acceso y uso exclusivo de los propietarios a los elementos comunes.",
+        "El acceso y uso restringido del público a las zonas de instalaciones."
+      ],
+      "a": [
+        1
+      ],
+      "e": "SUA 9 facilita el acceso y la utilización no discriminatoria, independiente y segura de los edificios a las personas con discapacidad, en línea con el objetivo del artículo 12.1.",
+      "src": "Código Técnico de la Edificación, Parte I, RD 314/2006 (texto consolidado) — artículo 12 y DB-SUA"
+    },
+    {
+      "id": "e13-q21",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué clase de resbaladicidad debe tener como mínimo el suelo de una zona interior húmeda con pendiente menor del 6 %?",
+      "o": [
+        "Clase 2",
+        "Clase 1",
+        "Clase 0",
+        "Clase 3"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla del apartado 1.3 sube un escalón la exigencia al pasar de zona seca a húmeda: clase 2 por debajo del 6 % y clase 3 si la pendiente llega al 6 % o hay escaleras.",
+      "src": "CTE, DB SUA, SUA 1, apartado 1.3"
+    },
+    {
+      "id": "e13-q22",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En una zona de circulación, ¿qué resalto máximo pueden presentar las juntas del pavimento?",
+      "o": [
+        "6 mm",
+        "25 mm",
+        "12 mm",
+        "4 mm"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 2.1 admite juntas de hasta 4 mm; los elementos salientes puntuales pueden llegar a 12 mm si el saliente de más de 6 mm no forma ángulo mayor de 45º.",
+      "src": "CTE, DB SUA, SUA 1, apartado 2.1"
+    },
+    {
+      "id": "e13-q23",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "Una barrera de protección cubre un desnivel de 8 m de diferencia de cota. ¿Qué altura mínima debe tener?",
+      "o": [
+        "1,00 m",
+        "0,90 m",
+        "1,10 m",
+        "1,20 m"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 3.2.1 pide 0,90 m cuando la diferencia de cota no pasa de 6 m y 1,10 m en el resto de los casos, medida desde el suelo o desde la línea de inclinación.",
+      "src": "CTE, DB SUA, SUA 1, apartado 3.2.1"
+    },
+    {
+      "id": "e13-q24",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En una escalera de uso general, ¿qué relación deben cumplir la huella H y la contrahuella C?",
+      "o": [
+        "48 cm ≤ 2C + H ≤ 64 cm",
+        "60 cm ≤ 2C + H ≤ 75 cm",
+        "54 cm ≤ 2C + H ≤ 70 cm",
+        "54 cm ≤ C + 2H ≤ 70 cm"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La relación se comprueba en toda la escalera, con huella mínima de 28 cm en tramos rectos y contrahuella entre 13 y 18,5 cm.",
+      "src": "CTE, DB SUA, SUA 1, apartado 4.2.1"
+    },
+    {
+      "id": "e13-q25",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "Una rampa de un itinerario accesible mide 5 m de longitud. ¿Qué pendiente longitudinal máxima se admite?",
+      "o": [
+        "12 %",
+        "8 %",
+        "10 %",
+        "6 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En itinerarios accesibles el límite es el 10 % si la rampa mide menos de 3 m, el 8 % si mide menos de 6 m y el 6 % en el resto; fuera de ellos se admite hasta el 12 %.",
+      "src": "CTE, DB SUA, SUA 1, apartado 4.3.1"
+    },
+    {
+      "id": "e13-q26",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En un edificio de viviendas, el acristalamiento situado a más de 6 m de altura se limpia desde el interior si su superficie exterior queda dentro de un radio de…",
+      "o": [
+        "0,60 m",
+        "1,20 m",
+        "0,85 m",
+        "1,30 m"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El radio se mide desde un punto practicable del borde situado a 1,30 m de altura como máximo; los reversibles llevan un dispositivo de bloqueo durante la limpieza.",
+      "src": "CTE, DB SUA, SUA 1, apartado 5"
+    },
+    {
+      "id": "e13-q27",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué altura libre mínima de paso se exige en las zonas de circulación que no son de uso restringido?",
+      "o": [
+        "2,20 m",
+        "2,10 m",
+        "2,00 m",
+        "2,50 m"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Son 2,20 m en zonas no restringidas y 2,10 m en las de uso restringido; en los umbrales de las puertas basta con 2,00 m.",
+      "src": "CTE, DB SUA, SUA 2, apartado 1.1"
+    },
+    {
+      "id": "e13-q28",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En las puertas, ¿hasta qué altura sobre el suelo se considera área con riesgo de impacto a efectos de los vidrios?",
+      "o": [
+        "1,20 m",
+        "1,50 m",
+        "1,80 m",
+        "0,90 m"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En puertas el área llega a 1,50 m y se extiende 0,30 m a cada lado; en los paños fijos solo alcanza 0,90 m.",
+      "src": "CTE, DB SUA, SUA 2, apartado 1.3"
+    },
+    {
+      "id": "e13-q29",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué fuerza máxima de apertura se admite en las puertas de salida que no forman parte de un itinerario accesible?",
+      "o": [
+        "200 N",
+        "140 N",
+        "25 N",
+        "65 N"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Fuera de los itinerarios accesibles el tope es 140 N; en un itinerario accesible baja a 25 N, o 65 N si la puerta es resistente al fuego.",
+      "src": "CTE, DB SUA, SUA 3, apartado 1"
+    },
+    {
+      "id": "e13-q30",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué iluminancia mínima debe proporcionar el alumbrado normal en las zonas interiores de circulación?",
+      "o": [
+        "150 lux",
+        "50 lux",
+        "100 lux",
+        "20 lux"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Son 100 lux en interiores, 50 lux en aparcamientos interiores y 20 lux en el exterior, con un factor de uniformidad media del 40 % como mínimo.",
+      "src": "CTE, DB SUA, SUA 4, apartado 1"
+    },
+    {
+      "id": "e13-q31",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En un graderío para más de 3.000 espectadores de pie, ¿qué fuerza horizontal deben resistir las barreras?",
+      "o": [
+        "1,0 kN/m en el borde superior",
+        "5,0 kN/m en el borde superior",
+        "3,0 kN/m en el borde superior",
+        "0,5 kN/m en el borde superior"
+      ],
+      "a": [
+        1
+      ],
+      "e": "SUA 5 exige 5,0 kN/m, muy por encima de los 0,5 kN/m de las vallas de piscina y de los 3 kN/m de las barreras situadas ante asientos fijos.",
+      "src": "CTE, DB SUA, SUA 5, apartado 2"
+    },
+    {
+      "id": "e13-q32",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué altura mínima deben tener las barreras que impiden a los niños llegar al vaso de una piscina de uso colectivo?",
+      "o": [
+        "1,10 m",
+        "1,50 m",
+        "1,20 m",
+        "0,90 m"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Miden 1,20 m como mínimo, resisten 0,5 kN/m en el borde superior y cumplen las condiciones constructivas de las barreras de SUA 1.",
+      "src": "CTE, DB SUA, SUA 6, apartado 1.1"
+    },
+    {
+      "id": "e13-q33",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En la incorporación de un aparcamiento a la vía exterior, ¿qué espacio de acceso y espera se exige?",
+      "o": [
+        "4,5 m de profundidad y pendiente máxima del 5 %",
+        "3,0 m de profundidad y pendiente máxima del 5 %",
+        "4,5 m de profundidad y pendiente máxima del 10 %",
+        "5,0 m de profundidad y pendiente máxima del 8 %"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La profundidad se ajusta al tipo de vehículo y nunca baja de 4,5 m; la pendiente de ese espacio no puede pasar del 5 %.",
+      "src": "CTE, DB SUA, SUA 7, apartado 2"
+    },
+    {
+      "id": "e13-q34",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "¿Qué edificios deben disponer siempre de protección contra el rayo, sin comparar la frecuencia de impactos con el riesgo admisible?",
+      "o": [
+        "Los aislados en colina y los de más de 28 m",
+        "Los de más de 43 m y todos los de pública concurrencia",
+        "Los de más de 28 m y los de uso sanitario",
+        "Los de más de 43 m y los que manipulan sustancias peligrosas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 1.2 lo impone a los edificios que manipulan sustancias tóxicas, radiactivas, muy inflamables o explosivas y a los de altura superior a 43 m, con eficiencia E ≥ 0,98.",
+      "src": "CTE, DB SUA, SUA 8, apartado 1"
+    },
+    {
+      "id": "e13-q35",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "q": "En un aparcamiento de uso comercial o de pública concurrencia, ¿cuántas plazas accesibles se exigen?",
+      "o": [
+        "Una por cada 40 plazas o fracción",
+        "Una por cada 50 plazas o fracción",
+        "Una por cada 20 plazas o fracción",
+        "Una por cada 33 plazas o fracción"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Comercial, pública concurrencia y aparcamiento de uso público van a una por cada 33; el resto de usos, a una por cada 50 hasta 200 plazas.",
+      "src": "CTE, DB SUA, SUA 9, apartado 1.2.3"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e13-guia",
+      "title": "Especifico 13",
+      "d": "ESP",
+      "t": "Especifico 13",
+      "md": "El Código Técnico de la Edificación se aprobó por el RD 314/2006, de 17 de marzo, y se dicta en desarrollo de la LOE.\nRegula las exigencias básicas de calidad de los edificios y sus instalaciones para seis requisitos básicos: seguridad estructural, incendio, utilización y accesibilidad, salubridad, ruido y energía.\nSe ordena en dos partes: la primera con las disposiciones generales y las exigencias básicas; la segunda con los Documentos Básicos.\nLos Documentos Reconocidos son técnicos, no reglamentarios, y se inscriben en el Registro General del CTE.\nLas exigencias se cumplen en proyecto, construcción, mantenimiento, conservación y uso; en edificios existentes se justifican con proyecto o memoria de técnico competente.\nTambién caben soluciones alternativas si se acreditan prestaciones equivalentes a las de los DB.\nEl DB-SUA desarrolla la seguridad de utilización y accesibilidad con nueve exigencias básicas, de SUA 1 a SUA 9.\nSUA 1 caídas; SUA 2 impacto o atrapamiento; SUA 3 aprisionamiento; SUA 4 iluminación inadecuada.\nSUA 5 alta ocupación; SUA 6 ahogamiento; SUA 7 vehículos en movimiento; SUA 8 acción del rayo; SUA 9 accesibilidad.\nEn SUA 1 el suelo se clasifica por su resistencia al deslizamiento Rd: clase 0 hasta 15, clase 1 hasta 35, clase 2 hasta 45 y clase 3 por encima de 45.\nLa clase exigible sube con la humedad y la pendiente: seca con menos del 6 % clase 1, húmeda con menos del 6 % clase 2, y escaleras, exteriores y piscinas clase 3.\nEl pavimento no admite juntas con resalto de más de 4 mm ni huecos por los que entre una esfera de 1,5 cm.\nHay barrera de protección cuando el desnivel pasa de 55 cm: 0,90 m de altura hasta 6 m de cota y 1,10 m por encima de esa diferencia.\nEscalera de uso general: huella de 28 cm como mínimo, contrahuella de 13 a 18,5 cm y la relación 54 ≤ 2C + H ≤ 70.\nLa rampa empieza en el 4 % de pendiente; en itinerario accesible baja al 10 %, 8 % o 6 % según su longitud.\nLos acristalamientos de vivienda a más de 6 m se limpian desde dentro si quedan en un radio de 0,85 m.\nSUA 2 fija 2,20 m de altura libre y áreas de riesgo de 1,50 m en puertas; SUA 3 limita la apertura a 140 N.\nSUA 4 pide 100 lux dentro, SUA 5 barreras de 5 kN/m, SUA 6 vallas de 1,20 m, SUA 7 4,5 m de espera, SUA 8 protección desde 43 m y SUA 9 una plaza accesible por cada 33."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "¿Qué ley desarrolla el CTE?",
+      "ans": "La Ley 38/1999, de Ordenación de la Edificación (LOE).",
+      "trap": "No es la Constitución ni la Ley de Propiedad Horizontal."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "¿Cuántas exigencias básicas tiene el DB-SUA?",
+      "ans": "Nueve, de SUA 1 (caídas) a SUA 9 (accesibilidad).",
+      "trap": "No son siete ni ocho: SUA 8 es el rayo y SUA 9 la accesibilidad."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "SUA 2 frente a SUA 3",
+      "ans": "SUA 2 es impacto o atrapamiento; SUA 3 es aprisionamiento en recintos.",
+      "trap": "Atrapamiento (elementos móviles) y aprisionamiento (quedar encerrado) no son lo mismo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "¿Quién suscribe la memoria en edificios existentes?",
+      "ans": "Un técnico competente.",
+      "trap": "No basta con que lo firme el propietario."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "¿Qué son los Documentos Reconocidos?",
+      "ans": "Documentos técnicos sin carácter reglamentario reconocidos por el Ministerio.",
+      "trap": "No son reglamentos ni sustituyen a los Documentos Básicos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "Clase de suelo en zona húmeda con pendiente menor del 6 %",
+      "ans": "Clase 2.",
+      "trap": "No es la clase 1 de las zonas secas: la humedad sube un escalón la exigencia."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "Fuerza que resiste una barrera de graderío",
+      "ans": "5,0 kN/m en el borde superior.",
+      "trap": "No son los 0,5 kN/m de las vallas de piscina ni los 3 kN/m de las barreras ante asientos fijos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "¿Cuándo hace falta protección contra el rayo?",
+      "ans": "Cuando la frecuencia esperada de impactos Ne supera el riesgo admisible Na.",
+      "trap": "La altura sola no decide: por encima de 43 m ya es obligatoria, pero por debajo hay que comparar Ne con Na."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 13",
+      "cue": "Aseos accesibles: ¿cuántos por inodoros?",
+      "ans": "Uno por cada 10 inodoros o fracción.",
+      "trap": "No es uno por cada 33, que es la proporción de las plazas de aparcamiento accesible en uso comercial."
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "sources": {
+    "ITC-BT-18, apartado 3.1 Tomas de tierra": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-18",
+      "apartado": "3.1"
+    },
+    "ITC-BT-18, apartado 3.2 Conductores de tierra": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-18",
+      "apartado": "3.2"
+    },
+    "ITC-BT-19, apartado 2.2.2 Caídas de tensión": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.2.2"
+    },
+    "ITC-BT-19, apartado 2.2.2 Sección de los conductores": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.2.2"
+    },
+    "ITC-BT-21, apartado 1.2.1 Tubos fijados en superficie": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-21",
+      "apartado": "1.2.1"
+    },
+    "ITC-BT-22, apartado 1.1 Protección contra sobrecargas": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-22",
+      "apartado": "1.1"
+    },
+    "ITC-BT-22, apartado 1.1 Protección contra cortocircuitos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-22",
+      "apartado": "1.1"
+    },
+    "ITC-BT-24, apartado 3.2 Barreras o envolventes": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "3.2"
+    },
+    "ITC-BT-24, apartado 3.5 Protección complementaria por diferencial": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "3.5"
+    },
+    "ITC-BT-18, apartado 9 Resistencia de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 9 Resistencia de las tomas de tierra"
+    },
+    "ITC-BT-24, apartado 4.1.2 Esquemas TT": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "4.1.2"
+    },
+    "ITC-BT-17, apartado 1.2 Composición de los cuadros": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.2"
+    },
+    "ITC-BT-17, apartado 1.3 Características de los dispositivos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.3"
+    },
+    "ITC-BT-25, apartado 2.3.1 Electrificación básica": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.3.1"
+    },
+    "ITC-BT-25, apartado 2.3.2 Electrificación elevada": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.3.2"
+    },
+    "REBT, Real Decreto 842/2002": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002)"
+    },
+    "REBT, artículo 2 Campo de aplicación": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002)",
+      "apartado": "2"
+    },
+    "REBT, artículo 18 Ejecución y puesta en servicio": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), artículo 18"
+    },
+    "ITC-BT-17, apartado 1.1 Situación": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.1"
+    },
+    "ITC-BT-25, apartado 2.1 Protección general": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.1"
+    },
+    "ITC-BT-25, apartado 3 Determinación del número de circuitos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "3"
+    },
+    "ITC-BT-19, apartado 2.3 Conductores de protección": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.3"
+    },
+    "ITC-BT-19, apartado 2.9 Resistencia de aislamiento": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.9"
+    },
+    "ITC-BT-19, apartado 2.11 Conexiones": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.11"
+    },
+    "ITC-BT-18, apartado 12 Revisión de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 12 Revisión de las tomas de tierra"
+    },
+    "ITC-BT-23, apartado 3.2 Situación controlada": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-23",
+      "apartado": "3.2"
+    },
+    "ITC-BT-05, apartado 2.1 Agentes intervinientes": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-05",
+      "apartado": "2.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-05, apartado 2.1 Agentes intervinientes": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-05",
+      "apartado": "2.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-17, apartado 1.1 Situación": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-17, apartado 1.2 Composición de los cuadros": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-17, apartado 1.3 Características de los dispositivos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.3"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 12 Revisión de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 12 Revisión de las tomas de tierra"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 3.1 Tomas de tierra": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-18",
+      "apartado": "3.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 3.2 Conductores de tierra": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-18",
+      "apartado": "3.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 9 Resistencia de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 9 Resistencia de las tomas de tierra"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.11 Conexiones": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.11"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Sección de los conductores": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.3 Conductores de protección": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.3"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.9"
+    },
+    "REBT (RD 842/2002), ITC-BT-21, apartado 1.2.1 Tubos fijados en superficie": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-21",
+      "apartado": "1.2.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-22, apartado 1.1 Protección contra cortocircuitos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-22",
+      "apartado": "1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-22, apartado 1.1 Protección contra sobrecargas": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-22",
+      "apartado": "1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-23, apartado 3.2 Situación controlada": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-23",
+      "apartado": "3.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-24, apartado 3.2 Barreras o envolventes": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "3.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-24, apartado 3.5 Protección complementaria por diferencial": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "3.5"
+    },
+    "REBT (RD 842/2002), ITC-BT-24, apartado 4.1.2 Esquemas TT": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-24",
+      "apartado": "4.1.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.1 Protección general": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.3.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.3.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2 Electrificación elevada": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "2.3.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 3 Determinación del número de circuitos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-25",
+      "apartado": "3"
+    },
+    "REBT (RD 842/2002), Real Decreto 842/2002, artículo 1": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002)"
+    },
+    "REBT (RD 842/2002), artículo 18, apartado 1": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), artículo 18"
+    },
+    "REBT (RD 842/2002), artículo 2": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002)",
+      "apartado": "2"
+    }
+  },
+  "questions": [
+    {
+      "id": "e02-q01",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué norma aprueba el Reglamento Electrotécnico para Baja Tensión?",
+      "o": [
+        "Real Decreto 842/2002, de 2 de agosto",
+        "Real Decreto 355/2024, de 2 de abril",
+        "Real Decreto 1027/2007, de 20 de julio",
+        "Real Decreto 513/2017, de 22 de mayo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El REBT se aprobó por el Real Decreto 842/2002, de 2 de agosto, y se desarrolla mediante instrucciones técnicas complementarias (ITC-BT).",
+      "src": "REBT (RD 842/2002), Real Decreto 842/2002, artículo 1"
+    },
+    {
+      "id": "e02-q02",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿A qué instalaciones se aplica el Reglamento Electrotécnico para Baja Tensión?",
+      "o": [
+        "A las de alta tensión de más de 1.000 V en alterna",
+        "A las de hasta 1.000 V en alterna y 1.500 V en continua",
+        "A las de hasta 1.500 V en alterna y 1.000 V en continua",
+        "A las de hasta 500 V en alterna y 750 V en continua"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 2 fija el campo de aplicación en instalaciones de tensión nominal no superior a 1.000 V en corriente alterna ni a 1.500 V en corriente continua.",
+      "src": "REBT (RD 842/2002), artículo 2"
+    },
+    {
+      "id": "e02-q03",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Según la regla general de la ITC-BT-19, sin aplicar instrucciones particulares ni compensación con la derivación individual, ¿qué caída de tensión debe respetar un circuito interior de vivienda?",
+      "o": [
+        "El 4,5 % de la tensión nominal del circuito",
+        "El 5 % de la tensión nominal del circuito",
+        "El 1,5 % de la tensión nominal del circuito",
+        "Menos del 3 % de la tensión nominal"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La regla general fija menos del 3 % considerando los receptores que puedan funcionar simultáneamente. La ITC-BT-25, apartado 3, fija para su cálculo específico un máximo del 3 %.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión"
+    },
+    {
+      "id": "e02-q04",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Según la regla general de la ITC-BT-19, ¿qué caída máxima corresponde a una instalación interior o receptora distinta de una vivienda, alimentada en baja tensión?",
+      "o": [
+        "Menos del 3 % en alumbrado y del 5 % en otros usos",
+        "Menos del 4,5 % en alumbrado y del 6,5 % en otros usos",
+        "Menos del 5 % en alumbrado y del 3 % en otros usos",
+        "Menos del 6,5 % en alumbrado y del 4,5 % en otros usos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 2.2.2 fija como regla general menos del 3 % para alumbrado y menos del 5 % para otros usos. El 4,5 % y 6,5 % corresponden a instalaciones industriales alimentadas directamente en alta tensión mediante transformador propio, no a esta pregunta.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2"
+    },
+    {
+      "id": "e02-q05",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Salvo justificación por cálculo, ¿qué sección mínima debe tener el neutro en una instalación interior?",
+      "o": [
+        "Un tercio de la sección de las fases",
+        "La mitad de la sección de las fases",
+        "La misma que la de los conductores de fase",
+        "Un 10 % menor que la de las fases"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-BT-19 (apartado 2.2.2) exige que, salvo justificación por cálculo, la sección del neutro sea como mínimo igual a la de las fases, por armónicos y desequilibrios.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Sección de los conductores"
+    },
+    {
+      "id": "e02-q06",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Al terminar la instalación, ¿qué documento debe emitir la empresa instaladora?",
+      "o": [
+        "Un certificado de instalación que acredite el cumplimiento del REBT",
+        "Una copia del contrato de suministro firmado con la compañía eléctrica",
+        "Un boletín de análisis del agua y de los materiales empleados en la obra",
+        "Un informe de auditoría energética del edificio y de sus instalaciones"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 18 del REBT exige que, terminada la instalación y hechas las verificaciones, la empresa instaladora emita un certificado de instalación conforme al Reglamento y a su documentación técnica.",
+      "src": "REBT (RD 842/2002), artículo 18, apartado 1"
+    },
+    {
+      "id": "e02-q07",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "En una canalización fija en superficie, ¿qué tubo protector debe usarse preferentemente?",
+      "o": [
+        "Un tubo rígido, y curvable en casos especiales",
+        "Una canaleta de suelo con tapa registrable",
+        "Un tubo flexible, y rígido en casos especiales",
+        "Un tubo enterrado de doble pared"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-21 pide tubos preferentemente rígidos en las canalizaciones superficiales, admitiendo curvables en casos especiales.",
+      "src": "REBT (RD 842/2002), ITC-BT-21, apartado 1.2.1 Tubos fijados en superficie"
+    },
+    {
+      "id": "e02-q08",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué dispositivos admite la ITC-BT-22 para proteger un circuito contra sobrecargas?",
+      "o": [
+        "Interruptores diferenciales de 30 mA y de 300 mA",
+        "Seccionadores de corte en carga y de corte omnipolar",
+        "Limitadores de sobretensión transitoria y permanente",
+        "Interruptores automáticos de curva térmica y fusibles calibrados"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La protección contra sobrecargas se hace con un interruptor automático de corte omnipolar con curva térmica o con cortacircuitos fusibles calibrados.",
+      "src": "REBT (RD 842/2002), ITC-BT-22, apartado 1.1 Protección contra sobrecargas"
+    },
+    {
+      "id": "e02-q09",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Dónde debe situarse el dispositivo que protege contra cortocircuitos?",
+      "o": [
+        "En el punto de conexión del contador",
+        "En la caja general de protección",
+        "En el extremo final de cada circuito",
+        "En el origen de todo circuito"
+      ],
+      "a": [
+        3
+      ],
+      "e": "En el origen de todo circuito debe haber un dispositivo de protección contra cortocircuitos, con capacidad de corte según la intensidad de cortocircuito del punto.",
+      "src": "REBT (RD 842/2002), ITC-BT-22, apartado 1.1 Protección contra cortocircuitos"
+    },
+    {
+      "id": "e02-q10",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué grado de protección deben cumplir las superficies superiores horizontales accesibles de barreras y envolventes?",
+      "o": [
+        "IP1X o IP XXA",
+        "IP4X o IP XXD",
+        "IP3X o IP XXC",
+        "IP2X o IP XXB"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-24 exige IP XXB como mínimo en barreras y envolventes, y eleva a IP4X o IP XXD las superficies superiores horizontales fácilmente accesibles.",
+      "src": "REBT (RD 842/2002), ITC-BT-24, apartado 3.2 Barreras o envolventes"
+    },
+    {
+      "id": "e02-q11",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué intensidad máxima debe tener el diferencial usado como protección complementaria contra contactos directos?",
+      "o": [
+        "100 mA de corriente diferencial asignada",
+        "300 mA de corriente diferencial asignada",
+        "30 mA de corriente diferencial asignada",
+        "500 mA de corriente diferencial asignada"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Un dispositivo diferencial de 30 mA o menos se reconoce como medida complementaria frente a contactos directos, pero no sustituye a las demás medidas de protección.",
+      "src": "REBT (RD 842/2002), ITC-BT-24, apartado 3.5 Protección complementaria por diferencial"
+    },
+    {
+      "id": "e02-q12",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué valores de tensión de contacto límite convencional fija la ITC-BT-18?",
+      "o": [
+        "50 V en todos los casos, sin excepción alguna",
+        "50 V en locales conductores y 24 V en los demás casos",
+        "24 V en locales conductores y 125 V en los demás casos",
+        "24 V en locales conductores y 50 V en los demás casos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La resistencia de tierra debe ser tal que ninguna masa supere 24 V en local o emplazamiento conductor ni 50 V en los demás casos.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 9 Resistencia de las tomas de tierra"
+    },
+    {
+      "id": "e02-q13",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "En un esquema TT, ¿qué condición deben cumplir la toma de tierra y el dispositivo de corte?",
+      "o": [
+        "Que la suma de resistencias de tierra supere la tensión de defecto",
+        "Que la corriente de defecto sea menor que la tensión límite",
+        "Que RA · Ia no supere la tensión de contacto límite U",
+        "Que la resistencia de tierra sea menor de 800 ohmios en cualquier caso"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Debe cumplirse RA · Ia ≤ U. RA suma la resistencia de la toma de tierra y la de los conductores de protección de las masas; Ia es la corriente que asegura el funcionamiento automático del dispositivo (corriente diferencial asignada si se emplea un diferencial).",
+      "src": "REBT (RD 842/2002), ITC-BT-24, apartado 4.1.2 Esquemas TT"
+    },
+    {
+      "id": "e02-q14",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué dispositivos debe llevar como mínimo el cuadro de mando y protección de una vivienda?",
+      "o": [
+        "Seccionador general de corte y un fusible calibrado por cada circuito",
+        "Un automático por circuito y un limitador de sobretensiones",
+        "Un diferencial por circuito y un interruptor de control de potencia",
+        "Interruptor general automático, diferencial general y un automático por circuito"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-BT-17 exige un interruptor general automático de corte omnipolar, un interruptor diferencial general y un dispositivo de corte omnipolar por circuito, más sobretensiones si hace falta.",
+      "src": "REBT (RD 842/2002), ITC-BT-17, apartado 1.2 Composición de los cuadros"
+    },
+    {
+      "id": "e02-q15",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué poder de corte mínimo debe tener el interruptor general automático del cuadro?",
+      "o": [
+        "3.000 A",
+        "1.500 A",
+        "4.500 A",
+        "2.500 A"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El interruptor general automático de corte omnipolar debe tener un poder de corte suficiente para la intensidad de cortocircuito del punto, con 4.500 A como mínimo.",
+      "src": "REBT (RD 842/2002), ITC-BT-17, apartado 1.3 Características de los dispositivos"
+    },
+    {
+      "id": "e02-q16",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Antes de ejecutar una instalación eléctrica, ¿qué documentación técnica hay que elaborar?",
+      "o": [
+        "Solo un presupuesto detallado de los materiales, de la mano de obra y de los plazos previstos",
+        "Un contrato de mantenimiento con una empresa instaladora autorizada",
+        "Un proyecto o una memoria técnica, según sus características y la ITC aplicable",
+        "Un certificado final de obra firmado por el instalador y por el titular"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 18 del REBT exige una documentación técnica previa que defina la instalación; según sus características y la ITC correspondiente, revestirá la forma de proyecto o de memoria técnica.",
+      "src": "REBT (RD 842/2002), artículo 18, apartado 1"
+    },
+    {
+      "id": "e02-q17",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué circuitos comprende la electrificación básica de una vivienda según la ITC-BT-25?",
+      "o": [
+        "C1 a C3: iluminación, tomas de uso general y cocina",
+        "C1 a C5: iluminación, tomas de uso general, cocina, lavadora y baños",
+        "C1 a C8: los cinco básicos más calefacción, aire y secadora",
+        "C6 a C13: los circuitos adicionales de la electrificación elevada"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La electrificación básica tiene cinco circuitos: C1 iluminación, C2 tomas de uso general y frigorífico, C3 cocina y horno, C4 lavadora, lavavajillas y termo, y C5 cuartos de baño.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica"
+    },
+    {
+      "id": "e02-q18",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Según la ITC-BT-25, ¿cuál es la dotación mínima de interruptores diferenciales en función de los circuitos instalados?",
+      "o": [
+        "Como mínimo, uno por cada diez circuitos instalados",
+        "Como máximo, uno por cada cinco circuitos instalados",
+        "Como mínimo, uno por cada cinco circuitos instalados",
+        "Como mínimo, uno por cada tres circuitos instalados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-BT-25, apartado 2.3.2, dispone como mínimo un diferencial de las características del apartado 2.1 por cada cinco circuitos instalados; no establece un máximo de cinco circuitos por diferencial.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2"
+    },
+    {
+      "id": "e02-q19",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué profundidad mínima de enterramiento exige la ITC-BT-18 para una toma de tierra?",
+      "o": [
+        "0,50 m",
+        "0,10 m",
+        "0,30 m",
+        "0,20 m"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El tipo y la profundidad de enterramiento deben evitar que el clima eleve la resistencia prevista; la profundidad nunca será inferior a 0,50 m.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 3.1 Tomas de tierra"
+    },
+    {
+      "id": "e02-q20",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué sección convencional de la tabla 1 de la ITC-BT-18 corresponde a un conductor de tierra de cobre enterrado, protegido contra la corrosión y sin protección mecánica?",
+      "o": [
+        "50 mm² de cobre",
+        "35 mm² de cobre",
+        "16 mm² de cobre",
+        "25 mm² de cobre"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 1 fija 16 mm² de cobre cuando el conductor enterrado está protegido contra la corrosión, pero no mecánicamente. Sin protección contra la corrosión, el mínimo de cobre es 25 mm² y la sección no debe ser inferior a la exigida al conductor de protección.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 3.2 Conductores de tierra"
+    },
+    {
+      "id": "e02-q21",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿A qué altura deben quedar los dispositivos generales de mando y protección en una vivienda?",
+      "o": [
+        "Entre 1,00 m y 1,60 m desde el nivel del suelo",
+        "Entre 1,40 m y 2,00 m desde el nivel del suelo",
+        "Entre 0,80 m y 1,40 m desde el nivel del suelo",
+        "Entre 2,00 m y 2,50 m desde el nivel del suelo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-17 fija la altura de los dispositivos generales e individuales entre 1,4 y 2 m en viviendas; en locales comerciales la altura mínima es de 1 m.",
+      "src": "REBT (RD 842/2002), ITC-BT-17, apartado 1.1 Situación"
+    },
+    {
+      "id": "e02-q22",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué grados de protección mínimos debe cumplir la envolvente del cuadro de distribución?",
+      "o": [
+        "IP 30 según UNE 20.324 e IK 07 según UNE-EN 50.102",
+        "IP 10 según UNE 20.324 e IK 02 según UNE-EN 50.102",
+        "IP 20 según UNE 20.324 e IK 05 según UNE-EN 50.102",
+        "IP 00 según UNE 20.324 e IK 00 según UNE-EN 50.102"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-17 exige que la envolvente de los cuadros tenga como mínimo IP 30 (protección contra cuerpos sólidos) e IK 07 contra los impactos mecánicos.",
+      "src": "REBT (RD 842/2002), ITC-BT-17, apartado 1.2 Composición de los cuadros"
+    },
+    {
+      "id": "e02-q23",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Cómo debe ser la caja del interruptor de control de potencia (ICP) en una vivienda?",
+      "o": [
+        "Precintable e independiente, antes de los demás dispositivos",
+        "Metálica y aislada, situada al final de cada circuito interior",
+        "Precintable y compartida con el diferencial general",
+        "Abierta y accesible, para poder rearmarla sin herramienta"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-17 exige una caja precintable en compartimento independiente para el ICP, colocada inmediatamente antes de los demás dispositivos del cuadro.",
+      "src": "REBT (RD 842/2002), ITC-BT-17, apartado 1.1 Situación"
+    },
+    {
+      "id": "e02-q24",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué intensidad nominal mínima debe tener el interruptor general automático de una vivienda?",
+      "o": [
+        "16 A",
+        "20 A",
+        "10 A",
+        "25 A"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-BT-25 pide un IGA de corte omnipolar con accionamiento manual e intensidad nominal mínima de 25 A, independiente del ICP.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.1 Protección general"
+    },
+    {
+      "id": "e02-q25",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué dos condiciones debe cumplir el interruptor diferencial de una vivienda?",
+      "o": [
+        "Sensibilidad de 300 mA como máximo e intensidad menor que la del IGA",
+        "Sensibilidad de 30 mA como máximo e intensidad no menor que la del IGA",
+        "Sensibilidad de 30 mA como máximo e intensidad menor que la del IGA",
+        "Sensibilidad de 300 mA como máximo e intensidad no menor que la del IGA"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El diferencial debe ser de 30 mA como máximo y con intensidad asignada igual o superior a la del interruptor general, para proteger todos los circuitos.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.1 Protección general"
+    },
+    {
+      "id": "e02-q26",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué protección y sección corresponden al circuito C4 de lavadora, lavavajillas y termo?",
+      "o": [
+        "PIA de 16 A y conductores de 2,5 mm², con seis tomas como máximo",
+        "PIA de 20 A y conductores de 4 mm², con tres tomas como máximo",
+        "PIA de 25 A y conductores de 6 mm², con dos tomas como máximo",
+        "PIA de 20 A y conductores de 2,5 mm², con tres tomas como máximo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 1 de la ITC-BT-25 asigna al C4 un automático de 20 A, conductores de 4 mm² y un máximo de tres tomas de utilización.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 3 Determinación del número de circuitos"
+    },
+    {
+      "id": "e02-q27",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué tipo de base de toma de corriente corresponde al circuito C3 de cocina y horno?",
+      "o": [
+        "Una base de 16 A 2p+T, según la figura C2a",
+        "Una base de 25 A 2p+T, según la figura ESB 25-5a",
+        "Una base de 16 A 2p+T, según la figura ESB 25-5a",
+        "Una base de 25 A 2p+T, según la figura C2a"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El C3 lleva base de 25 A 2p+T de la figura ESB 25-5a; las bases de 16 A de la figura C2a son las de los circuitos C2, C4, C5 y C10.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 3 Determinación del número de circuitos"
+    },
+    {
+      "id": "e02-q28",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué supuestos pueden determinar electrificación elevada según la ITC-BT-25?",
+      "o": [
+        "Más de 200 m², calefacción eléctrica, aire acondicionado, automatización o recarga de vehículo eléctrico en unifamiliar",
+        "Superficie útil superior a 160 m², calefacción eléctrica, aire acondicionado, automatización o recarga en vivienda unifamiliar",
+        "Más de 100 m², calefacción eléctrica, aire acondicionado, automatización o recarga de vehículo eléctrico en unifamiliar",
+        "Solo más de 250 m² de superficie útil, sin otros supuestos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-25, 2.3.2: más de 160 m² útiles, o previsión de calefacción eléctrica, aire acondicionado, automatización o gestión técnica, o recarga de vehículo eléctrico en unifamiliar. La secadora no es un supuesto: es el circuito C10.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2 Electrificación elevada"
+    },
+    {
+      "id": "e02-q29",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Si las fases son de cobre de 25 mm² y el conductor de protección también es de cobre, ¿qué sección mínima fija la tabla 2?",
+      "o": [
+        "16 mm², porque la fase está entre 16 y 35 mm²",
+        "6 mm², porque la fase está entre 16 y 35 mm²",
+        "10 mm², porque la fase está entre 16 y 35 mm²",
+        "12,5 mm², porque es la mitad de la sección de la fase"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla 2 fija 16 mm² cuando 16 < S ≤ 35 mm² y el material es el mismo; para otro material se exige conductividad equivalente.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.3 Conductores de protección"
+    },
+    {
+      "id": "e02-q30",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Cómo se ejecutan normalmente las uniones y derivaciones de conductores en una instalación interior?",
+      "o": [
+        "Con retorcimiento y cinta aislante, dentro del mismo tubo",
+        "Con retorcimiento y cinta aislante, dentro de cajas accesibles",
+        "Con bornes o regletas, dentro de cajas de empalme accesibles",
+        "Con bornes o regletas, dentro del mismo tubo del circuito"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 2.11 establece que las conexiones se harán mediante bornes o regletas, dentro de cajas de empalme o derivación, salvo las excepciones previstas en ITC-BT-21, apartado 3.1. No admite el retorcimiento simple.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.11 Conexiones"
+    },
+    {
+      "id": "e02-q31",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Con qué periodicidad mínima debe comprobarse la instalación de puesta a tierra?",
+      "o": [
+        "Al menos una vez al año, cuando el terreno está más húmedo",
+        "Al menos una vez al año, cuando el terreno está más seco",
+        "Al menos una vez cada dos años, cuando el terreno está más seco",
+        "Al menos una vez cada cinco años, cuando el terreno está más seco"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-18 exige comprobar la toma de tierra al menos anualmente, en la época de terreno más seco, y descubrir los electrodos cada cinco años si el terreno es desfavorable.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 12 Revisión de las tomas de tierra"
+    },
+    {
+      "id": "e02-q32",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Se pueden usar las tuberías metálicas de agua o de gas como toma de tierra?",
+      "o": [
+        "Sí se permite, si la tubería es de acero y está enterrada",
+        "Sí se permite, si se conecta antes del borne principal",
+        "No se permite, salvo que la tubería sea de cobre y esté soldada",
+        "No, la instrucción prohíbe utilizarlas como toma de tierra"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-BT-18 prohíbe utilizar las canalizaciones metálicas de agua, gas o calefacción como toma de tierra por razones de seguridad.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 3.1 Tomas de tierra"
+    },
+    {
+      "id": "e02-q33",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Qué supuesto exige protección contra sobretensiones de origen atmosférico según la ITC-BT-23?",
+      "o": [
+        "Alimentación por línea aérea de conductores desnudos",
+        "Cuando la instalación tiene más de diez circuitos interiores",
+        "Cuando la instalación se alimenta por una línea subterránea",
+        "Cuando la instalación supera los 5.750 W de potencia prevista"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La línea aérea de conductores desnudos o aislados se considera situación controlada. Una línea aérea aislada con pantalla metálica puesta a tierra en ambos extremos se trata como subterránea.",
+      "src": "REBT (RD 842/2002), ITC-BT-23, apartado 3.2 Situación controlada"
+    },
+    {
+      "id": "e02-q34",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "Según la tabla 3 de la ITC-BT-19, ¿qué resistencia de aislamiento mínima corresponde a una instalación ordinaria de 230 V ensayada con 500 V en continua?",
+      "o": [
+        "0,1 MΩ entre conductores activos y entre estos y tierra",
+        "0,5 kΩ entre conductores activos y entre estos y tierra",
+        "0,25 MΩ entre conductores activos y entre estos y tierra",
+        "0,5 MΩ entre conductores activos y entre estos y tierra"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La fila de tensión nominal ≤500 V, excluido el caso de muy baja tensión, indica ensayo de 500 V en continua y resistencia mínima de 0,5 MΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento"
+    },
+    {
+      "id": "e02-q35",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "q": "¿Quién realiza las verificaciones previas a la puesta en servicio de una instalación?",
+      "o": [
+        "El técnico titulado que firma la memoria técnica",
+        "La empresa distribuidora que da el suministro eléctrico",
+        "La empresa instaladora que ha ejecutado la instalación",
+        "El Organismo de Control Autorizado que la inspecciona"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-BT-05 atribuye las verificaciones previas a las empresas instaladoras que ejecutan la instalación; las inspecciones corresponden a los Organismos de Control.",
+      "src": "REBT (RD 842/2002), ITC-BT-05, apartado 2.1 Agentes intervinientes"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e02-guia",
+      "title": "Especifico 2",
+      "d": "ESP",
+      "t": "Especifico 2",
+      "md": "El cuadro general de mando y protección es el origen de la instalación interior: reparte la energía y protege a las personas y a los equipos; lo regulan la ITC-BT-17 y, en viviendas, la ITC-BT-25.\nEl ICP va en caja precintable, en compartimento independiente e inmediatamente antes de los demás dispositivos (ITC-BT-17, 1.1). El IGA es independiente del ICP y no puede sustituirlo (ITC-BT-25, 2.1).\n| Elemento | Para qué sirve | Dato que se pregunta |\n| --- | --- | --- |\n| ICP | Limita la potencia a la contratada | Caja precintable, antes del resto |\n| IGA | Corta toda la instalación | Intensidad nominal mínima 25 A; poder de corte mínimo 4.500 A |\n| Diferencial | Protege de los contactos indirectos | 30 mA como máximo; uno por cada 5 circuitos |\n| Protector de sobretensiones | Descarga los picos de tensión | Según el riesgo y las condiciones de la ITC-BT-23 |\n| PIA | Protege su circuito | Calibre y sección según la ITC-BT-25 |\nLa envolvente es IP 30 e IK 07 y, en viviendas, los dispositivos generales se colocan junto a la puerta de entrada, nunca en dormitorios ni baños, con los mandos entre 1,40 y 2,00 m del suelo.\n| Circuito | Uso | PIA | Sección | Tomas |\n| --- | --- | --- | --- | --- |\n| C1 | Iluminación | 10 A | 1,5 mm² | 30 puntos |\n| C2 | Tomas de uso general y frigorífico | 16 A | 2,5 mm² | 20 |\n| C3 | Cocina y horno | 25 A | 6 mm² | 2 |\n| C4 | Lavadora, lavavajillas y termo | 20 A | 4 mm² | 3 |\n| C5 | Baño y auxiliares de cocina | 16 A | 2,5 mm² | 6 |\nLa regla general de la ITC-BT-19 fija menos del 3 % en vivienda; la ITC-BT-25 fija un máximo del 3 % en su cálculo específico. El neutro, salvo justificación por cálculo, tiene como mínimo la sección de las fases; el neutro es azul claro, la protección verde-amarilla y las fases marrón o negro, y también gris si se identifican tres fases distintas.\nAntes de dar tensión se comprueba la continuidad de la tierra, el aislamiento (0,5 MΩ con 500 V) y el disparo del diferencial; al terminar, la empresa instaladora firma el certificado de instalación."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Caída de tensión en vivienda según la regla general de la ITC-BT-19",
+      "ans": "menos del 3 % de la tensión nominal",
+      "trap": "En otras instalaciones es 3 % en alumbrado y 5 % en los demás usos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Poder de corte mínimo del interruptor general automático",
+      "ans": "4.500 A",
+      "trap": "No son 3.000 A; el mínimo que fija la ITC-BT-17 es 4.500 A."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Circuitos de la electrificación básica de una vivienda",
+      "ans": "C1 a C5",
+      "trap": "C6 a C13 son los adicionales de la electrificación elevada."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Tensión de contacto límite en local o emplazamiento conductor",
+      "ans": "24 V",
+      "trap": "Fuera de esos locales el límite es 50 V."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Sección del conductor enterrado de cobre con protección anticorrosión y sin protección mecánica",
+      "ans": "16 mm²",
+      "trap": "Sin protección contra la corrosión sube a 25 mm²."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Altura de los mandos del cuadro en una vivienda",
+      "ans": "entre 1,40 y 2,00 m",
+      "trap": "En locales comerciales la altura mínima baja a 1 m."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 2",
+      "cue": "Intensidad nominal mínima del interruptor general automático en vivienda",
+      "ans": "25 A",
+      "trap": "El IGA no puede sustituirse por el ICP."
+    }
+  ]
+}

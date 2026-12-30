@@ -1,0 +1,654 @@
+{
+  "sources": {
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 1": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), disposición final": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 169": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 10 a 55": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 66": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 117 a 127": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 137 a 158": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 56": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 68": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 49 (Reforma BOE-A-2024-3099)": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 168": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 27": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 87": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 167": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 135 (Reforma BOE-A-2011-15210)": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709), artículo 1": {
+      "name": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709)"
+    },
+    "Congreso de los Diputados, Constitución de 1978: elaboración y aprobación": {
+      "name": "Congreso de los Diputados, Constitución de 1978: elaboración y aprobación (constitucion.congreso.es)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 3": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 6": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 9": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 14": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 24": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 71": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 81": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 86": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 92": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    }
+  },
+  "questions": [
+    {
+      "id": "g01-q01",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué clase de Estado proclama la Constitución Española de 1978 en su Título Preliminar?",
+      "o": [
+        "Un Estado aconfesional y regional de Derecho",
+        "Un Estado social y democrático de Derecho",
+        "Un Estado democrático y liberal de Derecho",
+        "Un Estado social y autoritario de Derecho"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 1.1 define a España como Estado social y democrático de Derecho, que propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 1"
+    },
+    {
+      "id": "g01-q02",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿En qué fecha entró en vigor la Constitución Española de 1978?",
+      "o": [
+        "27 de diciembre de 1978",
+        "6 de diciembre de 1978",
+        "31 de octubre de 1978",
+        "29 de diciembre de 1978"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Según la disposición final, la Constitución entró en vigor el día de su publicación: el 29 de diciembre de 1978 (BOE núm. 311).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), disposición final"
+    },
+    {
+      "id": "g01-q03",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Cuántos artículos tiene el texto de la Constitución Española de 1978?",
+      "o": [
+        "169 artículos",
+        "155 artículos",
+        "200 artículos",
+        "120 artículos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El articulado termina en el artículo 169. El preámbulo y las disposiciones adicionales, transitorias, derogatoria y final no forman parte del articulado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 169"
+    },
+    {
+      "id": "g01-q04",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué Título de la Constitución regula los derechos y deberes fundamentales?",
+      "o": [
+        "Título I (artículos 10 a 55)",
+        "Título III (artículos 66 a 96)",
+        "Título II (artículos 56 a 65)",
+        "Título IX (artículos 159 a 165)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título I, comprendido entre los artículos 10 y 55, regula los derechos y deberes fundamentales y sus garantías.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 10 a 55"
+    },
+    {
+      "id": "g01-q05",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿En qué consiste la forma política del Estado según la Constitución de 1978?",
+      "o": [
+        "Monarquía federalista",
+        "República parlamentaria",
+        "Monarquía parlamentaria",
+        "República presidencial"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1.3 establece que la forma política del Estado español es la Monarquía parlamentaria; el Rey ejerce la Jefatura del Estado con carácter arbitral y moderador (art. 56.1).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 1"
+    },
+    {
+      "id": "g01-q06",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué órgano representa al pueblo español y ejerce la potestad legislativa del Estado?",
+      "o": [
+        "El Defensor del Pueblo",
+        "El Gobierno",
+        "El Tribunal Constitucional",
+        "Las Cortes Generales"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Según el artículo 66.1 y 2, las Cortes Generales representan al pueblo español y ejercen la potestad legislativa del Estado. Las forman el Congreso de los Diputados y el Senado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 66"
+    },
+    {
+      "id": "g01-q07",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué órgano es el intérprete supremo de la Constitución y conoce del recurso de inconstitucionalidad contra las leyes?",
+      "o": [
+        "El Tribunal Supremo",
+        "El Consejo General del Poder Judicial",
+        "El Tribunal Constitucional",
+        "El Defensor del Pueblo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Tribunal Constitucional es el intérprete supremo de la Constitución (Ley Orgánica 2/1979, art. 1.1) y conoce del recurso de inconstitucionalidad contra las leyes (Constitución, art. 161.1 a).",
+      "src": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709), artículo 1"
+    },
+    {
+      "id": "g01-q08",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Cuál de las siguientes afirmaciones describe la reforma constitucional de 2011?",
+      "o": [
+        "La reforma de 2011 que suprimió el Senado y creó el Consejo de Estado",
+        "La reforma de 2000 que impuso el bilingüismo en todo el Estado",
+        "La reforma de 2005 que abolió la monarquía y proclamó la república",
+        "La reforma de 2011 sobre estabilidad presupuestaria (artículo 135)"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La reforma de 27 de septiembre de 2011 modificó el artículo 135 para incorporar el principio de estabilidad presupuestaria. No modificó la regulación de la Corona, del Senado ni de las lenguas.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 135 (Reforma BOE-A-2011-15210)"
+    },
+    {
+      "id": "g01-q09",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué Título de la Constitución regula el Poder Judicial?",
+      "o": [
+        "Título IV (artículos 97 a 107)",
+        "Título III (artículos 66 a 96)",
+        "Título VI (artículos 117 a 127)",
+        "Título VIII (artículos 137 a 158)"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Título VI, artículos 117 a 127, está dedicado al Poder Judicial y a los jueces y magistrados independientes.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 117 a 127"
+    },
+    {
+      "id": "g01-q10",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué significa que la soberanía nacional reside en el pueblo español?",
+      "o": [
+        "El Rey detenta la soberanía y la delega en las Cortes Generales",
+        "Los poderes del Estado emanan del pueblo español",
+        "El Gobierno ejerce la soberanía por delegación de los ayuntamientos",
+        "Las Cortes Generales crean la soberanía y la reparten entre partidos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 1.2 dice que la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 1"
+    },
+    {
+      "id": "g01-q11",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Cuándo se aprobó la Constitución por las Cortes Generales?",
+      "o": [
+        "6 de diciembre de 1978",
+        "29 de diciembre de 1978",
+        "31 de octubre de 1978",
+        "27 de diciembre de 1978"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Congreso y el Senado aprobaron el texto en sesiones plenarias el 31 de octubre de 1978, antes del referéndum de ratificación del 6 de diciembre.",
+      "src": "Congreso de los Diputados, Constitución de 1978: elaboración y aprobación"
+    },
+    {
+      "id": "g01-q12",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Cuáles son los valores superiores del ordenamiento jurídico según el artículo 1.1 de la Constitución?",
+      "o": [
+        "La libertad, la justicia, la igualdad y el pluralismo político",
+        "La dignidad, la libre personalidad y la seguridad jurídica",
+        "La unidad, la autonomía y la solidaridad entre nacionalidades",
+        "La legalidad, la jerarquía normativa y la publicidad de las normas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1.1 enuncia cuatro valores superiores del ordenamiento jurídico: libertad, justicia, igualdad y pluralismo político.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 1"
+    },
+    {
+      "id": "g01-q13",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué regula el Título VIII de la Constitución (artículos 137 a 158)?",
+      "o": [
+        "Las relaciones entre el Gobierno y las Cortes",
+        "La Corona y sus atribuciones",
+        "La economía y la Hacienda Pública",
+        "La organización territorial del Estado"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Título VIII regula la organización territorial del Estado, incluyendo las Comunidades Autónomas y las entidades locales.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 137 a 158"
+    },
+    {
+      "id": "g01-q14",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Cuál es el papel del Rey en la forma política de monarquía parlamentaria?",
+      "o": [
+        "Preside el Consejo de Ministros y fija la política exterior",
+        "Legisla en nombre de las Cortes y juzga los procesos penales",
+        "Ejerce la Jefatura del Estado con carácter arbitral y moderador",
+        "Gobierna el país y dirige la Administración civil del Estado"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Rey encarna la Jefatura del Estado, es símbolo de la unidad y la permanencia del país y arbitra y modera el funcionamiento regular de las instituciones (art. 56.1).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 56"
+    },
+    {
+      "id": "g01-q15",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Entre cuántos diputados puede componerse el Congreso según el artículo 68.1 de la Constitución?",
+      "o": [
+        "Entre 300 y 400 diputados",
+        "Entre 350 y 450 diputados",
+        "Entre 200 y 300 diputados",
+        "Entre 250 y 350 diputados"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 68.1 fija un mínimo de 300 y un máximo de 400 diputados. Según el apartado 2, la ley distribuye el total de escaños entre circunscripciones; la propia Constitución asigna un diputado a Ceuta y otro a Melilla.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 68"
+    },
+    {
+      "id": "g01-q16",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué artículo fue reformado en 2024 para sustituir términos sobre personas con discapacidad?",
+      "o": [
+        "El artículo 49",
+        "El artículo 56",
+        "El artículo 14",
+        "El artículo 66"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La reforma de 15 de febrero de 2024 (BOE-A-2024-3099) dio una nueva redacción al artículo 49, que pasó a hablar de «personas con discapacidad» y a formular garantías de libertad, igualdad, autonomía e inclusión.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 49 (Reforma BOE-A-2024-3099)"
+    },
+    {
+      "id": "g01-q17",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué materias obligan a seguir el procedimiento agravado de reforma del artículo 168?",
+      "o": [
+        "Cualquier título de la parte orgánica y las disposiciones adicionales",
+        "Los derechos de la sección primera del capítulo II y el Título VI",
+        "El Título Preliminar, la sección primera del capítulo II del Título I o el Título II",
+        "El Título VIII, la financiación autonómica y el Título IX"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 168.1 aplica el procedimiento agravado a la revisión total y a la parcial que afecte al Título Preliminar, a la sección primera del capítulo II del Título I o al Título II.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 168"
+    },
+    {
+      "id": "g01-q18",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué artículo de la Constitución regula el derecho a la educación?",
+      "o": [
+        "Artículo 27",
+        "Artículo 14",
+        "Artículo 56",
+        "Artículo 66"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 27.1 reconoce el derecho a la educación y la libertad de enseñanza.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 27"
+    },
+    {
+      "id": "g01-q19",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "Según el artículo 87.1, ¿quién tiene la iniciativa legislativa?",
+      "o": [
+        "El Gobierno, el Congreso y el Senado",
+        "Únicamente el Gobierno y el Congreso de los Diputados",
+        "El Rey, el Gobierno y las Cortes reunidas en sesión conjunta",
+        "El Gobierno, el Senado y el Consejo General del Poder Judicial"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 87.1 atribuye la iniciativa legislativa al Gobierno, al Congreso y al Senado. Los apartados 2 y 3 regulan, respectivamente, la participación de las asambleas autonómicas y la iniciativa popular. Para la reforma constitucional, el artículo 166 remite únicamente a los apartados 1 y 2.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 87"
+    },
+    {
+      "id": "g01-q20",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué mayoría exige el artículo 167.1 para aprobar un proyecto de reforma constitucional?",
+      "o": [
+        "Dos tercios de cada Cámara en una votación única y final",
+        "Tres quintos del Congreso y mayoría simple del Senado",
+        "Mayoría absoluta del Congreso y mayoría simple del Senado",
+        "Tres quintos de cada Cámara (Congreso y Senado)"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 167.1 exige tres quintos de cada Cámara y prevé una comisión paritaria si no hay acuerdo. Si tampoco se logra la aprobación por esa vía, el artículo 167.2 permite aprobar el texto por dos tercios del Congreso si obtuvo la mayoría absoluta del Senado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 167"
+    },
+    {
+      "id": "g01-q21",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué deber y qué derecho establece el artículo 3.1 respecto del castellano?",
+      "o": [
+        "El deber de enseñarlo y el derecho a exigirlo",
+        "El deber de conocerlo y el derecho a usarlo",
+        "El deber de usarlo y el derecho a estudiarlo",
+        "El deber de protegerlo y el derecho a cambiarlo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3.1 declara el castellano lengua oficial del Estado y añade que todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 3"
+    },
+    {
+      "id": "g01-q22",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "Según el artículo 6 de la Constitución, ¿cómo deben ser la estructura interna y el funcionamiento de los partidos políticos?",
+      "o": [
+        "Jerárquicos en ambos casos",
+        "Democráticos en ambos casos",
+        "Democrática la estructura, jerárquico el funcionamiento",
+        "Jerárquica la estructura, democrático el funcionamiento"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6 exige que la estructura interna y el funcionamiento de los partidos sean democráticos, además de proclamar su libertad de creación y actividad.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 6"
+    },
+    {
+      "id": "g01-q23",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué principio garantiza el artículo 9.3 junto a la legalidad, la jerarquía normativa y la publicidad de las normas?",
+      "o": [
+        "La eficacia administrativa",
+        "La coordinación administrativa",
+        "La descentralización administrativa",
+        "La seguridad jurídica"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 9.3 garantiza la legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad de los poderes públicos.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 9"
+    },
+    {
+      "id": "g01-q24",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué prohíbe expresamente el artículo 14 de la Constitución?",
+      "o": [
+        "La discriminación exclusivamente por nacimiento, raza, sexo, religión u opinión",
+        "La discriminación por nacimiento, raza, sexo o religión",
+        "La discriminación exclusivamente por nacimiento, raza, sexo o religión",
+        "La discriminación exclusivamente por nacimiento, raza o sexo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 14 proclama la igualdad de los españoles ante la ley y veta que prevalezca discriminación por nacimiento, raza, sexo, religión, opinión u otra condición personal o social.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 14"
+    },
+    {
+      "id": "g01-q25",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué derecho reconoce el artículo 24.1 a todas las personas?",
+      "o": [
+        "La doble instancia en cualquier proceso",
+        "La ejecución provisional de las sentencias",
+        "La tutela efectiva de jueces y tribunales",
+        "La asistencia jurídica gratuita en todo caso"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 24.1 reconoce el derecho a obtener la tutela efectiva de los jueces y tribunales en el ejercicio de los derechos e intereses legítimos, sin que pueda producirse indefensión.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 24"
+    },
+    {
+      "id": "g01-q26",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué protección reconoce el artículo 71.1 a los diputados y senadores?",
+      "o": [
+        "Aforamiento ante el Tribunal Constitucional en toda causa",
+        "Inviolabilidad por las opiniones emitidas en sus funciones",
+        "Inmunidad frente a cualquier proceso durante el mandato",
+        "Inviolabilidad por todas las actuaciones privadas durante el mandato"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 71.1 cubre con inviolabilidad las opiniones manifestadas en el ejercicio de sus funciones. La inmunidad y el aforamiento ante el Tribunal Supremo se regulan en los apartados 2 y 3 del mismo artículo.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 71"
+    },
+    {
+      "id": "g01-q27",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Qué mayoría exige el artículo 81.2 para aprobar, modificar o derogar una ley orgánica?",
+      "o": [
+        "Mayoría absoluta de cada una de las Cámaras",
+        "Mayoría absoluta del Congreso en votación final",
+        "Mayoría simple del Congreso y del Senado",
+        "Dos tercios del Congreso en votación final"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 81.2 pide mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto, no en cada artículo ni en el Senado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 81"
+    },
+    {
+      "id": "g01-q28",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿Dentro de qué plazo debe el Congreso pronunciarse sobre la convalidación o derogación de un decreto-ley?",
+      "o": [
+        "Quince días desde su promulgación",
+        "Veinte días desde su publicación",
+        "Dos meses desde su entrada en vigor",
+        "Treinta días desde su promulgación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 86.2 exige que el Congreso se pronuncie expresamente dentro de los treinta días siguientes a la promulgación del decreto-ley.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 86"
+    },
+    {
+      "id": "g01-q29",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "Según el artículo 92.2, ¿qué órgano autoriza previamente un referéndum consultivo?",
+      "o": [
+        "El Senado, por mayoría absoluta",
+        "El Congreso de los Diputados",
+        "El Consejo de Estado",
+        "El Gobierno, mediante acuerdo del Consejo de Ministros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 92.2 exige que la propuesta del Presidente del Gobierno sea autorizada previamente por el Congreso; después el Rey convoca el referéndum.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 92"
+    },
+    {
+      "id": "g01-q30",
+      "d": "GEN",
+      "t": "General 1",
+      "q": "¿En qué situación queda vedado iniciar la reforma constitucional según el artículo 169?",
+      "o": [
+        "En tiempo de guerra o con los estados del artículo 116",
+        "Cuando el Gobierno se encuentra en funciones",
+        "Durante la disolución de las Cortes Generales",
+        "En el último año de la legislatura ordinaria"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 169 impide iniciar la reforma en tiempo de guerra o mientras estén vigentes el estado de alarma, excepción o sitio del artículo 116.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 169"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g01-guia",
+      "title": "General 1",
+      "d": "GEN",
+      "t": "General 1",
+      "md": "**Constitución Española de 1978**\n- Norma suprema del ordenamiento jurídico, vigente desde el 29 de diciembre de 1978 (BOE núm. 311).\n- Estado social y democrático de Derecho, monarquía parlamentaria, soberanía nacional en el pueblo.\n- 169 artículos en un Título Preliminar (arts. 1-9) y diez títulos numerados; el texto incluye además un preámbulo y disposiciones adicionales, transitorias, derogatoria y final.\n- Título I (arts. 10-55): derechos y deberes fundamentales.\n- Título II (arts. 56-65): la Corona. Título III (arts. 66-96): las Cortes Generales.\n- Título VI (arts. 117-127): Poder Judicial. Título IX (arts. 159-165): Tribunal Constitucional.\n- Título VIII (arts. 137-158): organización territorial del Estado.\n- Reformas (texto consolidado del BOE): 1992 (art. 13.2), 2011 (art. 135, estabilidad presupuestaria), 2024 (art. 49, discapacidad), 2026 (art. 69.3, circunscripciones separadas de Ibiza y Formentera con eficacia desde la primera convocatoria de elecciones al Senado posterior a la reforma).\n- El Defensor del Pueblo defiende derechos ante la Administración pública.\nTítulo Preliminar (arts. 1-9): el castellano es la lengua oficial del Estado (art. 3) y los partidos expresan el pluralismo político (art. 6).\nEl artículo 9.3 reúne los principios de legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de lo sancionador desfavorable, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad.\nArtículo 14: igualdad ante la ley, sin discriminación por nacimiento, raza, sexo, religión, opinión u otra condición personal o social.\nLeyes orgánicas (art. 81): mayoría absoluta del Congreso en votación final. Sobre los decretos-leyes (art. 86), el Congreso se pronuncia dentro de los 30 días siguientes a su promulgación.\nLa reforma constitucional no puede iniciarse en tiempo de guerra ni con los estados del artículo 116 vigentes (art. 169).\n| Elemento | Contenido |\n| --- | --- |\n| Capital de la nación | Madrid (art. 5) |\n| Bandera | tres franjas: roja, amarilla y roja (art. 4.1) |"
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si pregunta por la fecha de entrada en vigor",
+      "ans": "29 de diciembre de 1978",
+      "trap": "No confundir con la fecha del referéndum (6 de diciembre)"
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si cita derechos y deberes fundamentales",
+      "ans": "Título I, artículos 10 a 55",
+      "trap": "No es el Título II, que regula la Corona"
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si pregunta quién elabora las leyes",
+      "ans": "Las Cortes Generales",
+      "trap": "El Gobierno tiene iniciativa legislativa y puede dictar decretos-leyes y decretos legislativos en los supuestos constitucionales."
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si se habla de controlar la constitucionalidad",
+      "ans": "Tribunal Constitucional",
+      "trap": "No es el Tribunal Supremo"
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si cita la estabilidad presupuestaria",
+      "ans": "Reforma de 2011, artículo 135",
+      "trap": "No confundir con la reforma de 2024 (artículo 49)"
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si pregunta por la lengua oficial del Estado",
+      "ans": "El castellano (art. 3)",
+      "trap": "Las demás lenguas españolas son cooficiales solo en su Comunidad Autónoma"
+    },
+    {
+      "d": "GEN",
+      "t": "General 1",
+      "cue": "Si habla de decretos-leyes",
+      "ans": "Convalidación o derogación por el Congreso en 30 días",
+      "trap": "No pueden afectar a los derechos, deberes y libertades del Título I ni al régimen electoral general (art. 86.1)"
+    }
+  ]
+}

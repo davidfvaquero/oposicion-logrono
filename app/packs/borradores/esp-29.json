@@ -1,0 +1,755 @@
+{
+  "sources": {
+    "INSST, NTP 494: Soldadura eléctrica al arco: normas de seguridad": {
+      "name": "INSST, NTP 494: Soldadura eléctrica al arco: normas de seguridad.",
+      "apartado": "Portada y advertencia inicial (las NTP son guías de buenas prácticas, no obligatorias salvo disposición normativa)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Arco eléctrico y Elementos auxiliares: electrodos": {
+      "name": "INSST, NTP 494, Arco eléctrico y Elementos auxiliares: electrodos.",
+      "apartado": "Características técnicas: arco eléctrico y elementos auxiliares (electrodo)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "Reglamento (UE) 2019/1784, artículo 2, punto 2": {
+      "name": "Reglamento (UE) 2019/1784, artículo 2, punto 2.",
+      "apartado": "Artículo 2, punto 2 (soldadura manual por arco de metal)",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81612"
+    },
+    "Reglamento (UE) 2019/1784, artículo 2, punto 6": {
+      "name": "Reglamento (UE) 2019/1784, artículo 2, punto 6.",
+      "apartado": "Artículo 2, punto 6 (soldadura por gas inerte de metal)",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81612"
+    },
+    "Reglamento (UE) 2019/1784, artículo 2, punto 8": {
+      "name": "Reglamento (UE) 2019/1784, artículo 2, punto 8.",
+      "apartado": "Artículo 2, punto 8 (soldadura por gas inerte de wolframio)",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81612"
+    },
+    "INSST, NTP 495, Introducción": {
+      "name": "INSST, NTP 495, Introducción.",
+      "apartado": "Introducción (oxígeno y gas combustible que alimentan el soplete)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: tabla 2": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: tabla 2.",
+      "apartado": "Sistemas de prevención y protección: radiaciones ultravioleta y luminosas (tabla 2 y abreviaturas MIG, MAG, TIG)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Manorreductores": {
+      "name": "INSST, NTP 495, Manorreductores.",
+      "apartado": "Características técnicas: manorreductores",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Válvulas antirretroceso": {
+      "name": "INSST, NTP 495, Válvulas antirretroceso.",
+      "apartado": "Características técnicas: válvulas antirretroceso",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Normas de seguridad frente a incendios y explosiones": {
+      "name": "INSST, NTP 495, Normas de seguridad frente a incendios y explosiones.",
+      "apartado": "Normas de seguridad frente a incendios y explosiones en trabajos de soldadura (grasas y oxígeno)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Utilización de botellas": {
+      "name": "INSST, NTP 495, Utilización de botellas.",
+      "apartado": "Normas de seguridad específicas: utilización de botellas (detección de fugas)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Exposición a radiaciones": {
+      "name": "INSST, NTP 495, Exposición a radiaciones.",
+      "apartado": "Normas de seguridad frente a otros riesgos: exposición a radiaciones",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Normas de seguridad, utilización": {
+      "name": "INSST, NTP 494, Normas de seguridad, utilización.",
+      "apartado": "Normas de seguridad: utilización segura del material auxiliar de soldadura (recomendaciones y prohibiciones)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Características técnicas: elementos auxiliares": {
+      "name": "INSST, NTP 494, Características técnicas: elementos auxiliares.",
+      "apartado": "Características técnicas: elementos auxiliares (pinza de masa)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Equipo de protección individual": {
+      "name": "INSST, NTP 494, Equipo de protección individual.",
+      "apartado": "Equipo de protección individual: normas de utilización (picado o cepillado de escoria)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: humos y gases": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: humos y gases.",
+      "apartado": "Sistemas de prevención y protección: exposición a humos y gases (extracción localizada)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Exposición a humos y gases": {
+      "name": "INSST, NTP 495, Exposición a humos y gases.",
+      "apartado": "Normas de seguridad frente a otros riesgos: exposición a humos y gases",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Arco eléctrico: tensión de cebado y de soldeo": {
+      "name": "INSST, NTP 494, Arco eléctrico: tensión de cebado y de soldeo.",
+      "apartado": "Características técnicas: arco eléctrico (tensión de encendido y de mantenimiento)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: tensión de vacío": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: tensión de vacío.",
+      "apartado": "Sistemas de prevención y protección: contactos eléctricos directos e indirectos (tensión de vacío de seguridad)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Normas de seguridad: conexiones y cables": {
+      "name": "INSST, NTP 494, Normas de seguridad: conexiones y cables.",
+      "apartado": "Normas de seguridad: conexiones y cables (empalmes junto al portaelectrodos)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: intoxicación por fosgeno": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: intoxicación por fosgeno.",
+      "apartado": "Sistemas de prevención y protección: intoxicación por fosgeno (desengrase con productos clorados)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: recintos cerrados": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: recintos cerrados.",
+      "apartado": "Sistemas de prevención y protección: humos y gases (soldadura en recintos cerrados sin ventilación)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Soplete: encendido y apagado": {
+      "name": "INSST, NTP 495, Soplete: encendido y apagado.",
+      "apartado": "Normas de seguridad específicas: soplete (secuencia de encendido y de apagado)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Retorno de llama": {
+      "name": "INSST, NTP 495, Retorno de llama.",
+      "apartado": "Normas de seguridad: retorno de llama (orden de cierre de llaves)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Normas de seguridad en el almacenamiento y la manipulación de botellas": {
+      "name": "INSST, NTP 495, Normas de seguridad en el almacenamiento y la manipulación de botellas.",
+      "apartado": "Normas de seguridad en el almacenamiento y la manipulación de botellas (emplazamiento y ventilación)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Arco eléctrico: tensión de cebado y de soldeo (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Arco eléctrico: tensión de cebado y de soldeo.",
+      "apartado": "Características técnicas: arco eléctrico (tensión de encendido y de mantenimiento)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: tensión de vacío (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: tensión de vacío.",
+      "apartado": "Sistemas de prevención y protección: contactos eléctricos directos e indirectos (tensión de vacío de seguridad)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Normas de seguridad, utilización (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Normas de seguridad, utilización.",
+      "apartado": "Normas de seguridad: utilización segura del material auxiliar de soldadura (recomendaciones y prohibiciones)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Mantenimiento e inspección del material (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Mantenimiento e inspección del material.",
+      "apartado": "Fuente técnica oficial del INSST; guía técnica no normativa.",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: intoxicación por fosgeno (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: intoxicación por fosgeno.",
+      "apartado": "Sistemas de prevención y protección: intoxicación por fosgeno (desengrase con productos clorados)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Sistemas de prevención y protección: recintos cerrados (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 494, Sistemas de prevención y protección: recintos cerrados.",
+      "apartado": "Sistemas de prevención y protección: humos y gases (soldadura en recintos cerrados sin ventilación)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Utilización de botellas (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 495, Utilización de botellas.",
+      "apartado": "Normas de seguridad específicas: utilización de botellas (detección de fugas)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Soplete: encendido y apagado (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 495, Soplete: encendido y apagado.",
+      "apartado": "Normas de seguridad específicas: soplete (secuencia de encendido y de apagado)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Retorno de llama (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 495, Retorno de llama.",
+      "apartado": "Normas de seguridad: retorno de llama (orden de cierre de llaves)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 495, Normas de seguridad en el almacenamiento y la manipulación de botellas (fuente técnica, no normativa)": {
+      "name": "INSST, NTP 495, Normas de seguridad en el almacenamiento y la manipulación de botellas.",
+      "apartado": "Normas de seguridad en el almacenamiento y la manipulación de botellas (emplazamiento y ventilación)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-495-soldadura-oxiacetilenica-y-oxicorte-normas-de-seguridad"
+    },
+    "INSST, NTP 494, Carcasa.": {
+      "name": "INSST, NTP 494, Carcasa.",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad"
+    }
+  },
+  "questions": [
+    {
+      "id": "e29-q01",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "En soldadura eléctrica al arco, ¿qué suministra el electrodo metálico además de formar uno de los polos del arco?",
+      "o": [
+        "Material de aporte para la unión",
+        "Únicamente el gas de protección del arco",
+        "La tensión de red reducida por el transformador",
+        "La conexión del cable de masa a la pieza"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP 494 indica que el electrodo forma uno de los polos del arco que genera el calor y, si es metálico, suministra también el material de aporte.",
+      "src": "INSST, NTP 494, Arco eléctrico y Elementos auxiliares: electrodos"
+    },
+    {
+      "id": "e29-q02",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué caracteriza a la soldadura manual por arco con electrodo revestido (MMA/SMAW)?",
+      "o": [
+        "Hilo continuo con gas inerte (MIG)",
+        "Electrodo revestido que entra en el arco",
+        "Electrodo de tungsteno no consumible (TIG)",
+        "Unión por presión y corriente (resistencia)"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Según el artículo 2, punto 2, en la soldadura manual por arco de metal la mano del operador controla la velocidad con que el electrodo revestido se introduce en el arco eléctrico.",
+      "src": "Reglamento (UE) 2019/1784, artículo 2, punto 2"
+    },
+    {
+      "id": "e29-q03",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué tipo de gas protege el baño de fusión en el proceso MIG?",
+      "o": [
+        "Gas activo, normalmente CO₂",
+        "Ácido bórico mezclado con argón",
+        "Gas inerte o mezcla de gases inertes",
+        "Sin gas: la escoria del electrodo protege el baño"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Según el artículo 2, punto 6, en la soldadura por gas inerte de metal la protección se consigue a partir de un gas o mezcla de gases inertes suministrados externamente.",
+      "src": "Reglamento (UE) 2019/1784, artículo 2, punto 6"
+    },
+    {
+      "id": "e29-q04",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué tipo de gas protege el baño de fusión en el proceso MAG?",
+      "o": [
+        "Gas inerte, normalmente argón puro",
+        "Oxígeno puro a baja presión",
+        "No usa gas: la escoria protege el baño",
+        "Gas activo, como el CO₂"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 494 define MAG como arco con protección de anhídrido carbónico puro o mezclado; es un gas activo.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: tabla 2"
+    },
+    {
+      "id": "e29-q05",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué proceso de soldadura al arco usa un electrodo de tungsteno no consumible y un gas de protección?",
+      "o": [
+        "TIG",
+        "MMA (electrodo revestido)",
+        "MIG/MAG (hilo continuo)",
+        "Resistencia por puntos, sin arco"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Según el artículo 2, punto 8, la soldadura por gas inerte de wolframio usa un único electrodo de wolframio (no consumible); la protección se consigue a partir de un gas o mezcla de gases.",
+      "src": "Reglamento (UE) 2019/1784, artículo 2, punto 8"
+    },
+    {
+      "id": "e29-q06",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "En la soldadura oxiacetilénica, ¿qué gases alimentan el soplete?",
+      "o": [
+        "Argón y helio",
+        "Oxígeno y acetileno",
+        "Nitrógeno y helio",
+        "Oxígeno y argón"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 495 indica que el oxígeno y el gas combustible, como el acetileno, alimentan el soplete; el acetileno es el combustible y el oxígeno el comburente.",
+      "src": "INSST, NTP 495, Introducción"
+    },
+    {
+      "id": "e29-q07",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿En qué se mide la intensidad de soldadura?",
+      "o": [
+        "Voltios (tensión del arco)",
+        "Vatios (potencia consumida)",
+        "Amperios (intensidad)",
+        "Julios (energía aportada)"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La intensidad de corriente se expresa en amperios (A); la tabla 2 relaciona el grado de protección del filtro con la intensidad en amperios.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: tabla 2"
+    },
+    {
+      "id": "e29-q08",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué función cumple un manorreductor en el equipo oxiacetilénico?",
+      "o": [
+        "Generar la corriente necesaria para el arco de soldadura",
+        "Mezclar el oxígeno con el acetileno antes de las mangueras",
+        "Separar el oxígeno del acetileno después del soplete",
+        "Reducir la presión de la botella a la presión de trabajo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El manorreductor transforma de forma constante la presión de la botella (unos 150 atm) en la presión de trabajo; la NTP 495 da de 0,1 a 10 atm como ejemplo.",
+      "src": "INSST, NTP 495, Manorreductores"
+    },
+    {
+      "id": "e29-q09",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Para qué se instalan válvulas antirretroceso en la soldadura con llama?",
+      "o": [
+        "Para impedir que la llama retroceda por las conducciones",
+        "Para elevar la presión de trabajo por encima de la de la botella",
+        "Para regular la intensidad de un arco eléctrico",
+        "Para mezclar los dos gases en las botellas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Son dispositivos de seguridad que solo permiten el paso del gas en un sentido e impiden que la llama pueda retroceder.",
+      "src": "INSST, NTP 495, Válvulas antirretroceso"
+    },
+    {
+      "id": "e29-q10",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Por qué las válvulas y manorreductores de oxígeno deben mantenerse sin grasa ni aceite?",
+      "o": [
+        "Porque la grasa vuelve inerte el oxígeno",
+        "Porque la grasa puede inflamarse en presencia de oxígeno",
+        "Porque el aceite aumenta el aislamiento eléctrico",
+        "Porque la grasa enfría el soplete e impide formar el arco"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 495 indica que las grasas pueden inflamarse espontáneamente por acción del oxígeno; por eso los grifos y manorreductores de oxígeno deben estar limpios de grasas y aceites.",
+      "src": "INSST, NTP 495, Normas de seguridad frente a incendios y explosiones"
+    },
+    {
+      "id": "e29-q11",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Cómo se comprueba de forma segura una posible fuga en una botella de gas de soldadura?",
+      "o": [
+        "Con una llama pequeña cerca de la unión",
+        "Aplicando grasa al racor para ver si burbujea",
+        "Con agua jabonosa, nunca con llama",
+        "Calentando la botella para que se note el escape"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 495 indica comprobar las fugas con agua jabonosa, nunca con una llama.",
+      "src": "INSST, NTP 495, Utilización de botellas"
+    },
+    {
+      "id": "e29-q12",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué se debe proteger frente a la radiación de la soldadura oxiacetilénica?",
+      "o": [
+        "Las manos, con guantes de cuero de manga larga",
+        "Los pies, con calzado de seguridad",
+        "El oído, con tapones",
+        "Ojos y cara, con gafas integrales y protector"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 495 indica proteger ojos y cara con gafas de montura integral combinadas con protectores de casco o sujeción manual adecuados al tipo de radiación.",
+      "src": "INSST, NTP 495, Exposición a radiaciones"
+    },
+    {
+      "id": "e29-q13",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué no se debe hacer al sustituir electrodos en soldadura eléctrica al arco?",
+      "o": [
+        "Con guantes mojados o sobre una superficie mojada",
+        "Con guantes de cuero secos y sobre base sólida",
+        "Con el puesto desconectado de la fuente de alimentación",
+        "Con la pinza portaelectrodos bien sujeta al electrodo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP 494 prohíbe sustituir electrodos con guantes mojados, con las manos desnudas o sobre una superficie mojada o puesta a tierra. Es guía técnica no vinculante; las otras opciones son prácticas recomendadas.",
+      "src": "INSST, NTP 494, Normas de seguridad, utilización"
+    },
+    {
+      "id": "e29-q14",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué hace la pinza de masa?",
+      "o": [
+        "Sostiene y guía el electrodo en el arco",
+        "Fija el cable de masa a la pieza",
+        "Mide la intensidad que pasa por el cable de masa",
+        "Protege los ojos del soldador"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La pinza de masa sujeta el cable de masa a la pieza a soldar y facilita un buen contacto entre ambos.",
+      "src": "INSST, NTP 494, Características técnicas: elementos auxiliares"
+    },
+    {
+      "id": "e29-q15",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué es la NTP 494 del INSST?",
+      "o": [
+        "Una ley de prevención de riesgos laborales del sector metal",
+        "Un tipo de electrodo revestido para acero",
+        "Referencia técnica de seguridad en soldadura al arco",
+        "Una marca comercial de máquinas de soldar"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 494 es una guía técnica de buenas prácticas, no vinculante, sobre seguridad en soldadura eléctrica al arco.",
+      "src": "INSST, NTP 494: Soldadura eléctrica al arco: normas de seguridad"
+    },
+    {
+      "id": "e29-q16",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué EPI ocular recomienda la NTP 494 para el picado o cepillado de escoria?",
+      "o": [
+        "Gafas de sol corrientes sin protección de impacto",
+        "Una máscara respiratoria sin protección ocular",
+        "Antiparras de plástico sin protección lateral",
+        "Gafas de seguridad o pantalla transparente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 494 indica proteger los ojos con gafas de seguridad o una pantalla transparente en los trabajos de picado o cepillado de escoria.",
+      "src": "INSST, NTP 494, Equipo de protección individual"
+    },
+    {
+      "id": "e29-q17",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Dónde conviene captar los humos de soldadura al arco con extracción localizada?",
+      "o": [
+        "Lo más cerca posible del punto de soldadura",
+        "En una sala separada de la fuente de humos",
+        "Después de que atraviesen la zona de respiración",
+        "Solo cerca de la toma de aire limpio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP 494 indica instalar las aberturas de extracción lo más cerca posible del lugar de soldadura, para captar vapores y gases en su origen.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: humos y gases"
+    },
+    {
+      "id": "e29-q18",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "En soldadura oxiacetilénica, ¿qué ventilación recomienda la NTP 495 en recintos preparados para soldar?",
+      "o": [
+        "Recirculación interior sin extracción",
+        "Ventilación general y extracción localizada suficientes",
+        "Un ventilador que empuje el humo hacia el operario",
+        "Ventilación natural sin medios mecánicos, si el soplete funciona bien"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 495 indica recintos con ventilación general y extracción localizada suficientes para eliminar el riesgo de exposición a humos y gases.",
+      "src": "INSST, NTP 495, Exposición a humos y gases"
+    },
+    {
+      "id": "e29-q19",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué gas de protección corresponde al proceso TIG?",
+      "o": [
+        "Oxígeno puro",
+        "Dióxido de carbono puro como gas activo",
+        "Gas inerte",
+        "Aire comprimido como gas de cubrición"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 494 define TIG como arco con electrodo de tungsteno con protección de gas inerte.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: tabla 2"
+    },
+    {
+      "id": "e29-q20",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Para qué sirven las pantallas o mamparas opacas en un puesto de soldadura?",
+      "o": [
+        "Ver mejor la zona de trabajo y el baño de fusión",
+        "Sujetar los electrodos de repuesto del soldador",
+        "Medir los amperios del equipo con una pinza",
+        "Proteger a otras personas del arco"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 494 indica usar pantallas o mamparas opacas para proteger a otros trabajadores del arco eléctrico.",
+      "src": "INSST, NTP 494, Normas de seguridad, utilización"
+    },
+    {
+      "id": "e29-q21",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "En soldadura eléctrica al arco, ¿qué tensión hace falta para cebar el arco y a qué valor baja después?",
+      "o": [
+        "Entre 40 y 110 V para el cebado y de 15 a 35 V al mantenerse",
+        "Entre 40 y 110 V para el cebado y de 50 a 80 V al mantenerse",
+        "Entre 15 y 35 V para el cebado y de 40 a 110 V al mantenerse",
+        "Entre 220 y 380 V para el cebado y de 40 a 110 V al mantenerse"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP 494 cifra el cebado entre 40 y 110 V; una vez establecido, el arco se mantiene entre 15 y 35 V y la intensidad sube.",
+      "src": "INSST, NTP 494, Arco eléctrico: tensión de cebado y de soldeo (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q22",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Qué valor de tensión de vacío se considera tensión de seguridad en los sistemas de protección del equipo de soldar?",
+      "o": [
+        "48 V",
+        "12 V",
+        "24 V",
+        "110 V"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Con protección electromecánica o electrónica se limita la tensión de vacío del secundario a 24 V, valor que la NTP 494 considera de seguridad.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: tensión de vacío (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q23",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "Según la NTP 494, ¿qué debe hacerse con un cable de soldadura que tenga una ligadura o empalme a menos de 3 m del portaelectrodos?",
+      "o": [
+        "Aislarla con cinta adhesiva y seguir usándolo",
+        "Reemplazar el cable",
+        "Alargarlo con un segundo cable y mantener la ligadura",
+        "Mantenerlo mientras la ligadura no esté dañada"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 494 indica reemplazar cualquier cable de soldadura que presente algún tipo de ligadura a menos de 3 m del portaelectrodos.",
+      "src": "INSST, NTP 494, Normas de seguridad: conexiones y cables"
+    },
+    {
+      "id": "e29-q24",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "Según la NTP 494, ¿cómo debe protegerse la carcasa de la máquina de soldar frente a una corriente de defecto?",
+      "o": [
+        "Con un interruptor magnetotérmico, sin toma de tierra",
+        "Con un doble aislamiento de la carcasa en lugar de la toma de tierra",
+        "Conectándola a una toma de tierra asociada a un interruptor diferencial",
+        "Con guantes aislantes colocados sobre la carcasa"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 494 indica conectar la carcasa a una toma de tierra asociada a un interruptor diferencial que corte la alimentación ante una corriente de defecto.",
+      "src": "INSST, NTP 494, Carcasa."
+    },
+    {
+      "id": "e29-q25",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Por qué no se debe soldar al arco cerca de cubas de desengrase con productos clorados?",
+      "o": [
+        "Porque el humo blanco impide ver el baño de fusión",
+        "Por riesgo de intoxicación por fosgeno",
+        "Porque el desengrasante se inflama con la chispa",
+        "Porque el cloro residual apaga el arco eléctrico"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 494 señala el riesgo de intoxicación por fosgeno al soldar cerca de cubas de desengrase con productos clorados o sobre piezas húmedas con esos productos.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: intoxicación por fosgeno (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q26",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "Si hay que soldar en un recinto cerrado pequeño y sin ventilación, ¿qué exige la NTP 494 al soldador?",
+      "o": [
+        "Solo extracción localizada en la fuente de humos",
+        "Equipo autónomo o aire suministrado del exterior",
+        "Ventilación natural por la puerta, sin equipos adicionales",
+        "Una mascarilla filtrante sin suministro de aire"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 494 exige, en recintos cerrados de pequeñas dimensiones y sin ventilación, un equipo autónomo o aire suministrado desde el exterior, que además proteja frente a las radiaciones.",
+      "src": "INSST, NTP 494, Sistemas de prevención y protección: recintos cerrados (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q27",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "Antes de usarlas, ¿cómo deben mantenerse las botellas de acetileno llenas?",
+      "o": [
+        "Boca abajo durante 6 horas",
+        "Tumbadas durante 24 horas",
+        "En horizontal, sobre calzos de madera",
+        "En vertical al menos 12 horas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 495 pide mantenerlas verticales al menos 12 horas antes de utilizarlas; si hay que tumbarlas, el grifo mira hacia arriba y nunca a menos de 50 cm del suelo.",
+      "src": "INSST, NTP 495, Utilización de botellas (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q28",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "En el manejo del soplete oxiacetilénico, ¿en qué orden se cierran las válvulas al apagarlo?",
+      "o": [
+        "Primero el grifo de la botella y después el soplete",
+        "Primero la del oxígeno y después la del acetileno",
+        "Primero la del acetileno y después la del oxígeno",
+        "Las dos válvulas a la vez, para evitar contrasoplos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 495 indica cerrar primero la válvula del acetileno y luego la del oxígeno; al encender, en cambio, se abre antes el oxígeno y la mezcla se enciende después.",
+      "src": "INSST, NTP 495, Soplete: encendido y apagado (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q29",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "Si se produce un retorno de llama en el soplete, ¿cuál es la primera maniobra?",
+      "o": [
+        "Soltar el soplete y alejarse del puesto",
+        "Cerrar la llave de paso del acetileno",
+        "Doblar las mangueras para cortar el gas",
+        "Cerrar la llave de paso del oxígeno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Primero se corta el oxígeno, después el acetileno y por último las llaves de ambas botellas; doblar las mangueras está prohibido.",
+      "src": "INSST, NTP 495, Retorno de llama (fuente técnica, no normativa)"
+    },
+    {
+      "id": "e29-q30",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "q": "¿Dónde no deben ubicarse las botellas de gases según la NTP 495?",
+      "o": [
+        "En recintos con ventilación permanente al exterior",
+        "En zonas señalizadas con prohibición de fumar",
+        "En locales subterráneos o con acceso directo a sótanos",
+        "En un patio exterior abierto, con señalización de prohibido fumar"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Tampoco vale un local comunicado con huecos de escaleras o pasillos. El suelo debe ser plano y difícilmente combustible; en áreas de almacenamiento cerradas, la ventilación permanente exige aberturas de al menos 1/18 de la superficie.",
+      "src": "INSST, NTP 495, Normas de seguridad en el almacenamiento y la manipulación de botellas (fuente técnica, no normativa)"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e29-guia",
+      "title": "Especifico 29",
+      "d": "ESP",
+      "t": "Especifico 29",
+      "md": "En soldadura eléctrica al arco, el electrodo metálico forma un polo del arco y suministra el material de aporte.\nMMA/SMAW: soldadura manual por arco con electrodo revestido, que entra en el arco según controla el operador. La pinza de masa fija el cable de masa a la pieza y asegura buen contacto.\nMIG: hilo continuo con gas o mezcla de gases inertes. MAG: gas activo (anhídrido carbónico puro o mezclado).\nTIG: electrodo de wolframio no consumible y protección con gas inerte.\nLa intensidad de corriente se mide en amperios. El filtro debe corresponder al proceso y a la intensidad de trabajo.\nEn soldadura oxiacetilénica, el acetileno es combustible y el oxígeno comburente. Los manorreductores reducen la presión de la botella a la de trabajo.\nLas válvulas antirretroceso dejan pasar el gas en un solo sentido e impiden que la llama retroceda.\nMantén válvulas y manorreductores de oxígeno sin grasa ni aceite. Para detectar fugas no uses llamas: usa agua jabonosa.\nEn soldadura al arco, conserva secos electrodos y portaelectrodos; separa los puestos con mamparas opacas y capta el humo en el origen.\nProtege ojos y cara frente a la radiación y frente a las proyecciones al picar o cepillar la escoria.\nEn oxiacetilénica: ventilación general y extracción localizada suficientes.\nLas NTP 494 (arco) y 495 (oxiacetilénica) del INSST son guías técnicas de buenas prácticas, no vinculantes salvo que una disposición normativa las recoja.\nEl cebado del arco exige entre 40 y 110 V; ya establecido, se mantiene entre 15 y 35 V y la intensidad crece. Los equipos con protección electromecánica o electrónica limitan la tensión de vacío a 24 V, valor de seguridad.\nCualquier cable de soldadura con una ligadura o empalme a menos de 3 m del portaelectrodos se reemplaza.\nAl soldar cerca de cubas de desengrase cloradas o sobre piezas húmedas con esos productos se genera fosgeno, gas muy tóxico; en recintos cerrados sin ventilación hace falta equipo autónomo o aire del exterior.\nLas botellas de acetileno llenas se mantienen verticales al menos 12 horas antes de usarse. La NTP 495 prohíbe almacenarlas en sótanos o locales comunicados con escaleras y pasillos.\nEn el soplete se abre primero el oxígeno y se enciende después la mezcla; al apagar se cierra antes el acetileno. Ante un retorno de llama se corta primero el oxígeno, luego el acetileno y por último las botellas."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 29",
+      "cue": "¿Qué suministra el electrodo metálico en la soldadura eléctrica al arco?",
+      "ans": "Material de aporte, además de formar uno de los polos del arco.",
+      "trap": "La pinza de masa no aporta material: solo sujeta el cable a la pieza."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 29",
+      "cue": "¿MIG o MAG lleva CO₂?",
+      "ans": "MAG usa gas activo (CO₂ puro o mezclado); MIG usa gas inerte.",
+      "trap": "No es al revés."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 29",
+      "cue": "¿Qué hacen las válvulas antirretroceso en soldadura con llama?",
+      "ans": "Dejan pasar el gas en un sentido e impiden el retroceso de la llama.",
+      "trap": "No ajustan la presión: esa es la función del manorreductor."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 29",
+      "cue": "¿Qué no se debe hacer al sustituir electrodos?",
+      "ans": "Sustituirlos con guantes mojados o sobre una superficie mojada.",
+      "trap": "El riesgo que se previene es el contacto eléctrico."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 29",
+      "cue": "¿Qué nota técnica sirve de referencia para la seguridad en soldadura al arco?",
+      "ans": "La NTP 494 del INSST.",
+      "trap": "No es una norma obligatoria salvo que una disposición normativa la recoja."
+    },
+    {
+      "cue": "¿Cuál es la tensión de cebado del arco y la de mantenimiento?",
+      "ans": "Cebado entre 40 y 110 V; mantenimiento entre 15 y 35 V.",
+      "trap": "No al revés: la tensión baja cuando el arco se estabiliza y sube la intensidad.",
+      "d": "ESP",
+      "t": "Especifico 29"
+    },
+    {
+      "cue": "¿Cómo se apaga el soplete oxiacetilénico?",
+      "ans": "Primero la válvula del acetileno y después la del oxígeno.",
+      "trap": "Al encender se abre antes el oxígeno, pero al apagar se cierra antes el acetileno.",
+      "d": "ESP",
+      "t": "Especifico 29"
+    }
+  ]
+}

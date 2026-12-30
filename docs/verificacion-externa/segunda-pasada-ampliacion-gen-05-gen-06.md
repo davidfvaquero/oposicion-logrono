@@ -1,0 +1,26 @@
+# Segunda pasada: General 5 y General 6
+
+Consulta del texto consolidado oficial del BOE el 28-12-2026. La tabla distingue la regla y sus excepciones.
+
+| ID | Estado | Fuente oficial abierta (artículo) | Qué dice | Cambio hecho |
+| --- | --- | --- | --- | --- |
+| g05-q26 | Revisada | [BOE, art. 121.1.d](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Más de 75.000 habitantes y circunstancias especiales: decisión autonómica a iniciativa municipal. | Sustituidos los tres distractores por decisiones autonómicas o municipales sin el requisito correcto. |
+| g05-q27 | Revisada | [BOE, art. 121.3](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | El régimen permanece si baja la población oficial. | Comprobada; sin cambio en la pregunta. |
+| g05-q28 | Revisada | [BOE, art. 122.5](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | El secretario general redacta y custodia actas y asesora al Pleno. | Comprobada; sin cambio en la pregunta. |
+| g05-q29 | Revisada | [BOE, art. 123.1.c y 123.2](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Mayoría absoluta del número legal para reglamentos orgánicos. | Comprobada; sin cambio en la pregunta. |
+| g05-q30 | Revisada | [BOE, art. 124.4.g y 124.5](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Solo los bandos son indelegables dentro de esta atribución. | Separados bandos y decretos en opciones distintas: solo dictar bandos es indelegable. |
+| g05-q31 | Revisada | [BOE, art. 126.4](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Secretaría de la Junta: concejal miembro designado por el alcalde. | Comprobada; sin cambio en la pregunta. |
+| g05-q32 | Revisada | [BOE, art. 126.5](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Deliberaciones secretas; invitados previstos requieren convocatoria expresa. | Reformulados enunciado y opciones para preguntar por la convocatoria expresa del alcalde. |
+| g05-q33 | Revisada | [BOE, art. 127.1.i](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Nombramiento por la Junta, con salvedad de la disposición adicional octava. | Añadida al enunciado la salvedad de los funcionarios con habilitación nacional. |
+| g05-q34 | Revisada | [BOE, art. 128.2](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | El Pleno fija el porcentaje mínimo en norma orgánica para los distritos en conjunto. | Precisado en el enunciado que el porcentaje se fija en norma orgánica y para los distritos en conjunto. |
+| g05-q35 | Revisada | [BOE, art. 130.3](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Regla general: funcionarios de carrera A1, con posible excepción reglamentaria. | Comprobada; sin cambio en la pregunta. |
+| g06-q21 | Revisada | [BOE, art. 92 bis.1](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Funciones necesarias cuya responsabilidad se reserva, con regímenes especiales. | Precisada la reserva de responsabilidad administrativa y los regímenes especiales; reescritos opciones y explicación. |
+| g06-q22 | Revisada | [BOE, art. 104.2](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) | Nombramiento y cese libres por alcalde o presidente. | Atribución acotada al artículo 104.2; explicación corregida para incluir el cese de la autoridad. |
+| g06-q23 | Revisada | [BOE, art. 56.1.c y e](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | 16 años y titulación exigida, entre otros requisitos. | Comprobada; sin cambio en la pregunta. |
+| g06-q24 | Revisada | [BOE, art. 59.1](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | Reserva mínima del 7 %; al menos el 2 % de plazas ofertadas para discapacidad intelectual. | Enunciado y opciones precisan las dos reservas mínimas; además, corregida la trampa de la ficha para distinguir el 2 % de plazas ofertadas del objetivo del 2 % de efectivos. |
+| g06-q25 | Revisada | [BOE, art. 61.6](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | Oposición y concurso-oposición; concurso excepcional por ley. | Comprobada; sin cambio en la pregunta. |
+| g06-q26 | Revisada | [BOE, art. 87.1.f](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | El cargo electivo local retribuido y con dedicación exclusiva da lugar a servicios especiales. | Comprobada; sin cambio en la pregunta. |
+| g06-q27 | Revisada | [BOE, art. 89.2](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | Cinco años previos como mínimo; la ley de desarrollo puede reducirlos. | Añadida al enunciado la posible reducción por ley de desarrollo; opciones precisan servicios en cualquier Administración. |
+| g06-q28 | Revisada | [BOE, art. 90.1 y 98.3](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | Regla general: más de seis meses; excepción por determinadas medidas judiciales. | Añadida al enunciado y explicación la excepción del artículo 98.3; actualizada la cita para incluirlo. |
+| g06-q29 | Revisada | [BOE, art. 24.b](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) | Dificultad técnica, responsabilidad y dedicación son factores de retribuciones complementarias. | Comprobada; sin cambio en la pregunta. |
+| g06-q30 | Revisada | [BOE, art. 10](https://www.boe.es/buscar/act.php?id=BOE-A-1985-151) | Sin opción en plazo se opta por el puesto nuevo y excedencia en el anterior. | Precisado en el enunciado el plazo de toma de posesión y el acceso a otro puesto público incompatible. |

@@ -1,0 +1,378 @@
+{
+ "format": "cert-pack/1",
+ "id": "ejemplo-git",
+ "name": "Ejemplo · Git básico",
+ "short": "Git básico",
+ "vendor": "Ejemplo",
+ "version": "1",
+ "lang": "es",
+ "examDate": "2027-03-01",
+ "exam": {
+  "questions": 12,
+  "minutes": 20,
+  "pass": 65,
+  "target": 80,
+  "note": "Pack de ejemplo: los ajustes del examen son inventados."
+ },
+ "domains": [
+  {
+   "k": "BAS",
+   "n": "Conceptos básicos",
+   "w": 30
+  },
+  {
+   "k": "RAM",
+   "n": "Ramas y fusiones",
+   "w": 40
+  },
+  {
+   "k": "REM",
+   "n": "Repositorios remotos",
+   "w": 30
+  }
+ ],
+ "sets": [
+  {
+   "n": 1,
+   "label": "Simulacro 1",
+   "note": "Ejemplo",
+   "reserved": false
+  }
+ ],
+ "sources": {
+  "propio": {
+   "name": "Preguntas escritas para este ejemplo"
+  }
+ },
+ "guide": [
+  {
+   "id": "apuntes-bas",
+   "title": "Apuntes · Conceptos básicos",
+   "d": "BAS",
+   "md": "**Las tres zonas**\n- Directorio de trabajo: tus archivos.\n- Área de preparación (staging): lo que irá en el próximo commit (`git add`).\n- Repositorio: el historial de commits (`git commit`).\n\n| Quiero… | Comando |\n| --- | --- |\n| Ver el estado | `git status` |\n| Corregir el último commit | `git commit --amend` |\n| Dejar de seguir un archivo | `git rm --cached` |"
+  },
+  {
+   "id": "apuntes-ram",
+   "title": "Apuntes · Ramas y fusiones",
+   "d": "RAM",
+   "md": "**Merge o rebase**\n- Merge conserva la historia tal cual y puede crear un commit de merge.\n- Rebase la reescribe en línea: úsalo solo en ramas que no comparte nadie.\n\n**Conflictos**\n1. Edita el archivo y quita las marcas `<<<<<<<`, `=======` y `>>>>>>>`.\n2. `git add` del archivo.\n3. `git commit` (o `git rebase --continue`)."
+  },
+  {
+   "id": "apuntes-rem",
+   "title": "Apuntes · Repositorios remotos",
+   "d": "REM",
+   "md": "- `fetch` descarga; `pull` descarga e integra.\n- `push -u` enlaza la rama local con la remota.\n- En ramas compartidas, deshaz con `revert`, nunca con `reset` + `push --force`."
+  },
+  {
+   "id": "pistas",
+   "title": "Pistas del enunciado → respuesta",
+   "kind": "cues",
+   "md": "Parejas típicas. También están en Tarjetas."
+  }
+ ],
+ "cues": [
+  {
+   "d": "BAS",
+   "cue": "Corregir el mensaje del último commit sin subir",
+   "ans": "git commit --amend",
+   "trap": "git revert"
+  },
+  {
+   "d": "RAM",
+   "cue": "Historial lineal en una rama solo tuya",
+   "ans": "git rebase",
+   "trap": "merge --no-ff"
+  },
+  {
+   "d": "REM",
+   "cue": "Ver cambios del remoto sin tocar mi rama",
+   "ans": "git fetch",
+   "trap": "git pull"
+  },
+  {
+   "d": "REM",
+   "cue": "Deshacer un commit ya compartido",
+   "ans": "git revert",
+   "trap": "reset --hard + push --force"
+  }
+ ],
+ "plan": {
+  "weeks": [
+   {
+    "id": "w1",
+    "title": "Semana 1 · Conceptos básicos",
+    "start": "2027-02-01",
+    "end": "2027-02-07",
+    "tasks": [
+     {
+      "id": "w1-t1",
+      "text": "Leer los apuntes de conceptos básicos"
+     },
+     {
+      "id": "w1-t2",
+      "text": "Practicar el dominio Conceptos básicos"
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "title": "Semana 2 · Ramas y remotos",
+    "start": "2027-02-08",
+    "end": "2027-02-14",
+    "tasks": [
+     {
+      "id": "w2-t1",
+      "text": "Leer los apuntes de ramas y remotos"
+     },
+     {
+      "id": "w2-t2",
+      "text": "Practicar con las tarjetas"
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "title": "Semana 3 · Simulacro",
+    "start": "2027-02-15",
+    "end": "2027-02-28",
+    "tasks": [
+     {
+      "id": "w3-t1",
+      "text": "Hacer el Simulacro 1 cronometrado"
+     },
+     {
+      "id": "w3-t2",
+      "text": "Repasar los fallos"
+     }
+    ]
+   }
+  ],
+  "md": "| Resultado del simulacro | Decisión |\n| --- | --- |\n| ≥ 80 % | Mantener la fecha |\n| 65–79 % | Repasar los dominios en rojo |\n| < 65 % | Mover la fecha una semana |",
+  "checkpoints": [
+   {
+    "date": "2027-02-20",
+    "label": "Simulacro 1",
+    "set": 1
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "S1-BAS-01",
+   "s": 1,
+   "d": "BAS",
+   "t": "Staging",
+   "q": "Has modificado tres archivos y solo quieres incluir dos en el próximo commit. ¿Qué haces?",
+   "o": [
+    "git add de esos dos archivos y luego git commit",
+    "git commit -a",
+    "git stash y luego git commit",
+    "git push de los dos archivos"
+   ],
+   "a": [
+    0
+   ],
+   "e": "git add pasa al área de preparación solo lo que indiques; commit -a incluiría todos los modificados.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-BAS-02",
+   "s": 1,
+   "d": "BAS",
+   "t": "Deshacer",
+   "q": "Acabas de hacer un commit con un mensaje equivocado y aún no lo has subido. ¿Cuál es la forma más sencilla de corregir el mensaje?",
+   "o": [
+    "git revert HEAD",
+    "git commit --amend",
+    "git reset --hard HEAD~1",
+    "Borrar la carpeta .git"
+   ],
+   "a": [
+    1
+   ],
+   "e": "--amend reescribe el último commit; es seguro mientras no se haya compartido.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-BAS-03",
+   "s": 1,
+   "d": "BAS",
+   "t": "Estado",
+   "q": "¿Qué comando muestra qué archivos están modificados, preparados o sin seguimiento?",
+   "o": [
+    "git log",
+    "git diff --stat",
+    "git status",
+    "git show"
+   ],
+   "a": [
+    2
+   ],
+   "e": "git status resume el estado del directorio de trabajo y del área de preparación.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-BAS-04",
+   "s": 1,
+   "d": "BAS",
+   "t": "Ignorar",
+   "q": "Quieres que Git no siga nunca los archivos .env del proyecto. ¿Qué haces? (Elige 2)",
+   "o": [
+    "Añadir .env al archivo .gitignore",
+    "Si ya estaba seguido, ejecutar git rm --cached .env",
+    "Ejecutar git stash",
+    "Renombrarlo a .env.bak"
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": ".gitignore evita seguir archivos nuevos; si ya estaba en el repositorio hay que sacarlo del índice con rm --cached.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-RAM-05",
+   "s": 1,
+   "d": "RAM",
+   "t": "Crear rama",
+   "q": "¿Qué comando crea una rama nueva y te cambia a ella en un solo paso?",
+   "o": [
+    "git branch nueva",
+    "git switch -c nueva",
+    "git merge nueva",
+    "git checkout main"
+   ],
+   "a": [
+    1
+   ],
+   "e": "switch -c (o checkout -b) crea la rama y se cambia a ella; git branch solo la crea.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-RAM-06",
+   "s": 1,
+   "d": "RAM",
+   "t": "Conflictos",
+   "q": "Un merge se detiene con conflictos en un archivo. Tras editarlo y resolverlo, ¿qué haces?",
+   "o": [
+    "git merge --abort",
+    "git add del archivo y luego git commit",
+    "git push --force",
+    "git reset --hard"
+   ],
+   "a": [
+    1
+   ],
+   "e": "Se marca el conflicto como resuelto con git add y se completa el merge con commit; --abort cancelaría todo.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-RAM-07",
+   "s": 1,
+   "d": "RAM",
+   "t": "Rebase",
+   "q": "Quieres un historial lineal en tu rama local, que nadie más usa, antes de abrir el MR. ¿Qué usas?",
+   "o": [
+    "git rebase main",
+    "git merge --no-ff main",
+    "git cherry-pick main",
+    "git revert main"
+   ],
+   "a": [
+    0
+   ],
+   "e": "rebase reaplica tus commits encima de main y deja el historial lineal; no lo hagas sobre ramas compartidas.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-RAM-08",
+   "s": 1,
+   "d": "RAM",
+   "t": "Fast-forward",
+   "q": "¿Cuándo hace Git un merge fast-forward?",
+   "o": [
+    "Siempre que haya conflictos",
+    "Cuando la rama destino no tiene commits nuevos desde que se creó la otra",
+    "Solo con la opción --squash",
+    "Cuando las dos ramas tienen commits nuevos"
+   ],
+   "a": [
+    1
+   ],
+   "e": "Si main no ha avanzado, Git solo mueve el puntero y no crea commit de merge.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-REM-09",
+   "s": 1,
+   "d": "REM",
+   "t": "Fetch vs pull",
+   "q": "Quieres ver qué hay nuevo en el remoto sin tocar tu rama actual. ¿Qué comando usas?",
+   "o": [
+    "git pull",
+    "git fetch",
+    "git push",
+    "git clone"
+   ],
+   "a": [
+    1
+   ],
+   "e": "fetch descarga los cambios sin integrarlos; pull es fetch + merge (o rebase).",
+   "src": "propio"
+  },
+  {
+   "id": "S1-REM-10",
+   "s": 1,
+   "d": "REM",
+   "t": "Push rechazado",
+   "q": "Tu git push se rechaza porque el remoto tiene commits que tú no tienes. ¿Qué es lo correcto en una rama compartida?",
+   "o": [
+    "git push --force",
+    "git pull (o fetch + rebase) y volver a hacer push",
+    "Borrar la rama remota",
+    "Crear un repositorio nuevo"
+   ],
+   "a": [
+    1
+   ],
+   "e": "Hay que integrar primero los cambios remotos; --force sobrescribiría el trabajo de otros.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-REM-11",
+   "s": 1,
+   "d": "REM",
+   "t": "Upstream",
+   "q": "¿Qué hace git push -u origin mi-rama?",
+   "o": [
+    "Borra mi-rama en origin",
+    "Sube la rama y la deja enlazada con origin/mi-rama para futuros push y pull",
+    "Hace un rebase sobre origin",
+    "Sube solo el último commit"
+   ],
+   "a": [
+    1
+   ],
+   "e": "-u configura la rama de seguimiento (upstream), así luego basta con git push o git pull.",
+   "src": "propio"
+  },
+  {
+   "id": "S1-REM-12",
+   "s": 1,
+   "d": "REM",
+   "t": "Revert",
+   "q": "Un commit ya subido a main ha roto algo. ¿Cómo lo deshaces sin reescribir el historial compartido?",
+   "o": [
+    "git reset --hard y push --force",
+    "git revert del commit",
+    "git commit --amend",
+    "git rebase -i"
+   ],
+   "a": [
+    1
+   ],
+   "e": "revert crea un commit nuevo que deshace el anterior; es la opción segura en ramas compartidas.",
+   "src": "propio"
+  }
+ ]
+}

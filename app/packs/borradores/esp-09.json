@@ -1,0 +1,676 @@
+{
+  "sources": {
+    "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas": {
+      "name": "Real Decreto 2032/2009, de 30 de diciembre, por el que se establecen las unidades legales de medida",
+      "apartado": "anexo, capítulo II, tabla 3 (unidades SI derivadas con nombres especiales)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-927"
+    },
+    "Real Decreto 1890/2008, art. 3, definiciones": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "artículo 3, definiciones",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-01, apartado 1": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-01, apartado 1 (eficiencia energética de una instalación)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-01, apartado 2.4": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-01, apartado 2.4 (instalaciones de alumbrado festivo y navideño)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-01, apartado 3": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-01, apartado 3 (calificación energética de las instalaciones)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, art. 8, régimen de funcionamiento": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "artículo 8, régimen de funcionamiento, apartado 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-02, tabla 6, nota (2)": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-02, tabla 6 (series ME de clase de alumbrado), nota (2)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 486/2010, art. 2, definiciones": {
+      "name": "Real Decreto 486/2010, de 23 de abril, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición a radiaciones ópticas artificiales",
+      "apartado": "artículo 2, definiciones, letra a), apartado 2.º (radiación visible)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6485"
+    },
+    "Real Decreto 486/2010, art. 2, letra a), radiación óptica": {
+      "name": "Real Decreto 486/2010, de 23 de abril, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición a radiaciones ópticas artificiales",
+      "apartado": "artículo 2, letra a) (radiación óptica)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6485"
+    },
+    "Real Decreto 486/2010, art. 2, letra a), 1.º UVA": {
+      "name": "Real Decreto 486/2010, de 23 de abril, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición a radiaciones ópticas artificiales",
+      "apartado": "artículo 2, letra a), 1.º (radiación ultravioleta A)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6485"
+    },
+    "Real Decreto 1890/2008, ITC EA-02, apartado 2.1.1": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-02, apartado 2.1.1 (clasificación de las vías)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-03, tabla 2": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-03, tabla 2 (límites del flujo hemisférico superior instalado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-03, apartado 1.2": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-03, apartado 1.2 (lámparas en zona E1)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-03, tabla 3": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-03, tabla 3 (límites de la luz intrusa o molesta)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-04, apartado 2": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-04, apartado 2 (lámparas)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-04, apartado 5": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-04, apartado 5 (sistemas de accionamiento)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-07, apartado 2.3": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-07, apartado 2.3 (medida de iluminancias con luxómetro)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 1890/2008, ITC EA-07, apartado 2.4": {
+      "name": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07",
+      "apartado": "ITC EA-07, apartado 2.4 (comprobación de las mediciones)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+    },
+    "Real Decreto 486/2010, art. 2.g, exposición radiante": {
+      "name": "Real Decreto 486/2010, de 23 de abril, sobre radiaciones ópticas artificiales",
+      "apartado": "artículo 2.g (exposición radiante)",
+      "url": "https://www.boe.es/eli/es/rd/2010/04/23/486/con"
+    },
+    "Real Decreto 486/2010, art. 2.a.3, infrarroja": {
+      "name": "Real Decreto 486/2010, de 23 de abril, sobre radiaciones ópticas artificiales",
+      "apartado": "artículo 2.a.3.º (radiación infrarroja)",
+      "url": "https://www.boe.es/eli/es/rd/2010/04/23/486/con"
+    }
+  },
+  "questions": [
+    {
+      "id": "e09-q01",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué mide el flujo luminoso y en qué unidad se expresa?",
+      "o": [
+        "la luz emitida en una dirección, en candelas (cd)",
+        "el brillo aparente de una superficie, en cd/m²",
+        "la luz visible que emite una fuente, en lúmenes",
+        "la luz que llega a una superficie, en lux (lx)"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El lumen es la unidad del flujo luminoso: la cantidad de luz visible que emite una fuente en todas direcciones.",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q02",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué es el lux y a qué equivale?",
+      "o": [
+        "la iluminancia, y equivale a un lumen por metro cuadrado",
+        "la intensidad luminosa, y equivale a un lumen por estereorradián",
+        "la luminancia, y equivale a una candela por metro cuadrado",
+        "la eficacia luminosa, y equivale a un lumen por vatio consumido"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El lux es la unidad de iluminancia, el flujo luminoso incidente por unidad de superficie: 1 lx = 1 lm/m².",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q03",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué es la candela y a qué equivale?",
+      "o": [
+        "la iluminancia, y equivale a un lumen por metro cuadrado",
+        "la eficacia luminosa, y equivale a un lumen por vatio consumido",
+        "la luminancia, y equivale a una candela por metro cuadrado",
+        "la intensidad luminosa, un lumen por estereorradián"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La candela es la unidad de intensidad luminosa, el flujo emitido por unidad de ángulo sólido en una dirección dada: 1 cd = 1 lm/sr.",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q04",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué mide la luminancia y en qué unidad se expresa?",
+      "o": [
+        "el brillo aparente de una superficie, en cd/m²",
+        "la luz emitida en una dirección, en candelas (cd)",
+        "la luz que llega a una superficie, en lux (lx)",
+        "la luz total que emite la fuente, en lúmenes (lm)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La luminancia, en candelas por metro cuadrado, expresa el brillo aparente de una superficie o de una fuente tal como lo percibe el ojo.",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q05",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué expresa la eficacia luminosa de una fuente y en qué unidad?",
+      "o": [
+        "la potencia total consumida por la fuente, en vatios",
+        "la luz producida por cada vatio consumido, en lm/W",
+        "el brillo aparente de la fuente, en cd por metro cuadrado",
+        "la luz que llega a la superficie, en lux por metro"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La eficacia luminosa se mide en lúmenes por vatio (lm/W): cuanto mayor es, más eficiente es la fuente, porque da más luz con el mismo consumo.",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q06",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Si una lámpara de 1.000 lm ilumina de forma uniforme 10 m², ¿qué iluminancia media se obtiene?",
+      "o": [
+        "100 lux",
+        "10.000 lux",
+        "10 lux",
+        "1.000 lux"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Según el RD 1890/2008, la iluminancia es el flujo luminoso incidente dividido por el área: E = 1.000 lm / 10 m² = 100 lx.",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q07",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué es el factor de mantenimiento (fm) de una instalación de alumbrado exterior?",
+      "o": [
+        "la potencia máxima instalada por unidad de superficie, en W/m²",
+        "el flujo luminoso total emitido por la lámpara en todas las direcciones por cada vatio consumido, en lm/W",
+        "la relación entre la iluminancia que se pretende mantener durante la vida de la instalación y la inicial",
+        "la relación entre la iluminancia mínima y la máxima de la calzada"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El factor de mantenimiento (fm) es el cociente entre la iluminancia que se pretende mantener a lo largo de la vida de la instalación y la iluminancia inicial (ITC EA-01, apartado 1).",
+      "src": "Real Decreto 1890/2008, ITC EA-01, apartado 1"
+    },
+    {
+      "id": "e09-q08",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué es el rendimiento de una luminaria (η) y en qué unidad se expresa?",
+      "o": [
+        "el flujo luminoso por unidad de ángulo sólido, en candelas",
+        "la eficacia de la lámpara, en lm/W",
+        "la iluminancia media dividida por la potencia instalada, en lux/W",
+        "la relación entre el flujo luminoso total de la luminaria y el emitido por sus lámparas; sin unidades"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El rendimiento de una luminaria (η) es el cociente entre el flujo luminoso total que sale de la luminaria y el flujo emitido por las lámparas instaladas; carece de unidades (RD 1890/2008, art. 3, apartado 17).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q09",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿En qué unidad se expresa la eficiencia energética de una instalación de alumbrado exterior (ε)?",
+      "o": [
+        "lm/W, igual que la eficacia de una lámpara",
+        "m²·lux/W",
+        "W/m², la potencia instalada por superficie",
+        "lux por vatio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ε es la superficie iluminada por la iluminancia media en servicio, dividida por la potencia activa total instalada: se expresa en m²·lux/W (ITC EA-01, apartado 1).",
+      "src": "Real Decreto 1890/2008, ITC EA-01, apartado 1"
+    },
+    {
+      "id": "e09-q10",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Cómo se calcula la uniformidad global de luminancias (Uo) de la calzada?",
+      "o": [
+        "cociente entre la luminancia media y la luminancia mínima de la calzada, sin unidades",
+        "luminancia máxima menos luminancia mínima, en cd/m²",
+        "iluminancia mínima entre la iluminancia máxima de la calzada",
+        "luminancia mínima entre la luminancia media de la superficie de la calzada"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Uo es la relación entre la luminancia mínima y la media de la superficie de la calzada; carece de unidades (RD 1890/2008, art. 3, apartado 19).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q11",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Cómo se obtiene el índice de eficiencia energética (Iε) de una instalación de alumbrado exterior?",
+      "o": [
+        "producto de la eficiencia energética de la instalación por la potencia instalada",
+        "cociente entre la eficiencia de la lámpara (εL) y la de la instalación (ε)",
+        "cociente entre la eficiencia energética de la instalación (ε) y la de referencia (εR)",
+        "cociente entre la potencia instalada y la superficie iluminada"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Iε es el cociente entre la eficiencia energética de la instalación (ε) y la de referencia (εR) para la iluminancia media proyectada (ITC EA-01, apartado 3).",
+      "src": "Real Decreto 1890/2008, ITC EA-01, apartado 3"
+    },
+    {
+      "id": "e09-q12",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué intervalo de longitudes de onda corresponde aproximadamente a la luz visible?",
+      "o": [
+        "de 100 nm a 1 mm",
+        "de 380 a 780 nm",
+        "de 780 nm a 1 mm",
+        "de 100 a 380 nm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Real Decreto 486/2010, art. 2, letra a), 2.º, define la radiación visible como la de longitud de onda entre 380 nm y 780 nm.",
+      "src": "Real Decreto 486/2010, art. 2, definiciones"
+    },
+    {
+      "id": "e09-q13",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 1890/2008, ¿qué es la luz intrusa o molesta?",
+      "o": [
+        "luminancia de velo que produce el velado de la imagen en la retina",
+        "luz natural reflejada en fachadas de edificios de cristal",
+        "luz de emergencia que se enciende al producirse un corte de suministro",
+        "luz procedente de las instalaciones de alumbrado exterior que causa incomodidad, distracción o reducción de la capacidad para detectar información esencial"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La luz intrusa o molesta es la luz procedente de las instalaciones de alumbrado exterior que causa incomodidad, distracción o pérdida de capacidad para detectar información esencial (art. 3, apartado 15).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q14",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué símbolo y unidades tiene el incremento de umbral (TI) que mide el deslumbramiento perturbador?",
+      "o": [
+        "símbolo Lv, en cd/m²",
+        "símbolo TI, sin unidades",
+        "símbolo η, en lm/W",
+        "símbolo Em, y se expresa en lux"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El incremento de umbral TI mide el deslumbramiento perturbador; su símbolo es TI y carece de unidades (art. 3, apartado 1).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q15",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 1890/2008, ¿cuál es la potencia asignada máxima de las lámparas incandescentes en el alumbrado festivo y navideño?",
+      "o": [
+        "40 W",
+        "75 W",
+        "15 W",
+        "25 W"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En el alumbrado festivo y navideño, la potencia asignada de las lámparas incandescentes es igual o inferior a 15 W (ITC EA-01, apartado 2.4).",
+      "src": "Real Decreto 1890/2008, ITC EA-01, apartado 2.4"
+    },
+    {
+      "id": "e09-q16",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué relación define la uniformidad media de iluminancias (Um) de la superficie de la calzada?",
+      "o": [
+        "luminancia mínima entre la luminancia media de la calzada; sin unidades",
+        "iluminancia mínima entre la iluminancia media de la superficie; sin unidades",
+        "iluminancia mínima entre la iluminancia máxima de la superficie",
+        "iluminancia media entre la iluminancia mínima de la superficie"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Um es la relación entre la iluminancia mínima y la media de la superficie de la calzada; carece de unidades (art. 3, apartado 21).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q17",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 1890/2008, ¿qué lámparas de baja luminancia permiten un aumento del 5 % del incremento de umbral TI en la tabla 6 de la ITC EA-02?",
+      "o": [
+        "LED y halógenas",
+        "vapor de sodio a alta presión y de mercurio",
+        "fluorescentes y de vapor de sodio a baja presión",
+        "incandescentes y de vapor de mercurio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La nota (2) de la tabla 6 admite un aumento del 5 % del incremento de umbral TI con fuentes de luz de baja luminancia: lámparas fluorescentes y de vapor de sodio a baja presión.",
+      "src": "Real Decreto 1890/2008, ITC EA-02, tabla 6, nota (2)"
+    },
+    {
+      "id": "e09-q18",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 1890/2008, ¿qué es la luminancia de velo (Lv)?",
+      "o": [
+        "potencia activa consumida por la luminaria, en vatios",
+        "relación entre la luminancia mínima y la media de la calzada",
+        "luminancia uniforme equivalente que produce el velado de la imagen en la retina, en cd/m²",
+        "flujo luminoso que llega a la pupila, en lúmenes"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La luminancia de velo (Lv) es la luminancia uniforme equivalente que produce el velado de la imagen en la retina; se expresa en cd/m² (art. 3, apartado 11).",
+      "src": "Real Decreto 1890/2008, art. 3, definiciones"
+    },
+    {
+      "id": "e09-q19",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 1890/2008, ¿en qué periodo, como máximo, deben estar en funcionamiento las instalaciones de alumbrado exterior?",
+      "o": [
+        "entre las 22:00 y las 6:00 horas",
+        "las 24 horas del día",
+        "de forma permanente durante todo el año, sin horario ni excepción por luminosidad",
+        "entre la puesta de sol y su salida, o cuando la luminosidad ambiente lo requiera"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 8, apartado 3, establece que, salvo túneles y pasos inferiores, las instalaciones estarán en funcionamiento como máximo entre la puesta de sol y su salida, o cuando la luminosidad ambiente lo requiera.",
+      "src": "Real Decreto 1890/2008, art. 8, régimen de funcionamiento"
+    },
+    {
+      "id": "e09-q20",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué es el estereorradián?",
+      "o": [
+        "unidad de ángulo plano, en radianes",
+        "unidad de ángulo sólido, con símbolo sr",
+        "unidad de iluminancia, con símbolo lx",
+        "unidad de flujo luminoso, con símbolo lm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El estereorradián (sr) es la unidad SI derivada de ángulo sólido (RD 2032/2009, cap. II, tabla de unidades derivadas). Con 1 m de radio, 1 sr abarca 1 m² de la superficie de una esfera.",
+      "src": "Real Decreto 2032/2009, anexo, cap. II, tabla de unidades derivadas"
+    },
+    {
+      "id": "e09-q21",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué intervalo de longitudes de onda abarca la radiación óptica según el RD 486/2010?",
+      "o": [
+        "de 100 nm a 1 mm",
+        "de 380 a 780 nm",
+        "de 100 a 400 nm",
+        "de 780 nm a 1 mm"
+      ],
+      "e": "La radiación óptica se extiende de 100 nm a 1 mm e incluye la ultravioleta, la visible y la infrarroja.",
+      "src": "Real Decreto 486/2010, art. 2, letra a), radiación óptica",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e09-q22",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 486/2010, ¿qué banda corresponde a la radiación UVA?",
+      "o": [
+        "de 280 a 315 nm",
+        "de 100 a 280 nm",
+        "de 400 a 780 nm",
+        "de 315 a 400 nm"
+      ],
+      "e": "El RD 486/2010 divide la ultravioleta en UVA (315-400 nm), UVB (280-315 nm) y UVC (100-280 nm).",
+      "src": "Real Decreto 486/2010, art. 2, letra a), 1.º UVA",
+      "a": [
+        3
+      ]
+    },
+    {
+      "id": "e09-q23",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según la ITC EA-02, ¿qué velocidad del tráfico rodado define una vía de tipo B?",
+      "o": [
+        "más de 60 km/h",
+        "entre 5 y 30 km/h",
+        "5 km/h o menos",
+        "más de 30 y hasta 60 km/h"
+      ],
+      "e": "La ITC EA-02 clasifica las vías por velocidad: tipo A más de 60 km/h, tipo B más de 30 y hasta 60, tipo D más de 5 y hasta 30 y tipo E hasta 5.",
+      "src": "Real Decreto 1890/2008, ITC EA-02, apartado 2.1.1",
+      "a": [
+        3
+      ]
+    },
+    {
+      "id": "e09-q24",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Salvo alumbrado festivo y navideño, ¿qué flujo hemisférico superior instalado (FHSinst) admite como máximo la ITC EA-03 en zona E1?",
+      "o": [
+        "un 25 %",
+        "un 5 %",
+        "un 15 %",
+        "un 1 %"
+      ],
+      "e": "La tabla 2 de la ITC EA-03 limita el FHSinst al 1 % en E1, 5 % en E2, 15 % en E3 y 25 % en E4. Se exceptúa el alumbrado festivo y navideño.",
+      "src": "Real Decreto 1890/2008, ITC EA-03, tabla 2",
+      "a": [
+        3
+      ]
+    },
+    {
+      "id": "e09-q25",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "En zona E1, ¿qué lámparas deben emplearse y qué solución cabe si no es posible?",
+      "o": [
+        "vapor de sodio; si no, filtrar radiación de longitud de onda inferior a 440 nm",
+        "vapor de mercurio; si no, filtrar por debajo de 550 nm",
+        "halogenuros; si no, filtrar por encima de 550 nm",
+        "LED de luz blanca; si no, filtrar por encima de 440 nm"
+      ],
+      "e": "La ITC EA-03, apartado 1.2, pide vapor de sodio en zona E1 y, cuando no sea posible, filtrar la radiación inferior a 440 nm.",
+      "src": "Real Decreto 1890/2008, ITC EA-03, apartado 1.2",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e09-q26",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Salvo alumbrado festivo y navideño, ¿qué iluminancia vertical máxima admite la ITC EA-03 en las ventanas de una zona E3?",
+      "o": [
+        "10 lux",
+        "2 lux",
+        "25 lux",
+        "5 lux"
+      ],
+      "e": "La tabla 3 fija 2 lux en E1, 5 lux en E2, 10 lux en E3 y 25 lux en E4 para la iluminancia vertical en ventanas. Se exceptúa el alumbrado festivo y navideño.",
+      "src": "Real Decreto 1890/2008, ITC EA-03, tabla 3",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e09-q27",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 486/2010, ¿qué es la exposición radiante y en qué unidad se expresa?",
+      "o": [
+        "La irradiancia integrada respecto al tiempo, en J/m²",
+        "La potencia radiante incidente por unidad de área, en W/m²",
+        "El flujo luminoso por unidad de ángulo sólido, en cd",
+        "La potencia radiante por unidad de área y ángulo sólido, en W/(m²·sr)"
+      ],
+      "e": "La exposición radiante H es la irradiancia integrada respecto al tiempo y se expresa en julios por metro cuadrado.",
+      "src": "Real Decreto 486/2010, art. 2.g, exposición radiante",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e09-q28",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "Según el RD 486/2010, ¿qué intervalo de longitud de onda corresponde a la radiación infrarroja IRB?",
+      "o": [
+        "De 780 a 1.400 nm",
+        "De 1.400 a 3.000 nm",
+        "De 3.000 nm a 1 mm",
+        "De 380 a 780 nm"
+      ],
+      "e": "El RD 486/2010 divide la región infrarroja en IRA (780-1.400 nm), IRB (1.400-3.000 nm) e IRC (3.000 nm-1 mm).",
+      "src": "Real Decreto 486/2010, art. 2.a.3, infrarroja",
+      "a": [
+        1
+      ]
+    },
+    {
+      "id": "e09-q29",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Qué corrección angular debe tener el luxómetro empleado en las mediciones de la ITC EA-07?",
+      "o": [
+        "corrección del coseno hasta 85º",
+        "corrección del coseno hasta 75º",
+        "corrección del coseno hasta 60º",
+        "corrección del coseno hasta 90º"
+      ],
+      "e": "La ITC EA-07 exige luxómetro calibrado, con corrección cromática y corrección del coseno hasta un ángulo de 85º.",
+      "src": "Real Decreto 1890/2008, ITC EA-07, apartado 2.3",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e09-q30",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "q": "¿Cuánto pueden diferir los valores medios de las magnitudes medidas respecto a los valores de cálculo del proyecto, según la ITC EA-07?",
+      "o": [
+        "un 10 % como máximo",
+        "un 20 % como máximo",
+        "un 15 % como máximo",
+        "un 5 % como máximo"
+      ],
+      "e": "El apartado 2.4 de la ITC EA-07 tolera una diferencia de hasta el 10 % entre los valores medios medidos y los de cálculo.",
+      "src": "Real Decreto 1890/2008, ITC EA-07, apartado 2.4",
+      "a": [
+        0
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "e09-guia",
+      "title": "Especifico 9",
+      "d": "ESP",
+      "t": "Especifico 9",
+      "md": "Este tema cubre las unidades de la luz, la eficiencia de las instalaciones de alumbrado exterior y la radiación visible.\nLa radiación visible va de 380 a 780 nm (RD 486/2010, art. 2).\nEl lumen (lm) mide el flujo luminoso: la luz visible que emite una fuente.\nEl lux (lx) mide la iluminancia: 1 lx = 1 lm/m².\nLa candela (cd) mide la intensidad luminosa: 1 cd = 1 lm/sr.\nEl estereorradián (sr) es la unidad de ángulo sólido.\nLa luminancia se expresa en cd/m²; la eficacia luminosa de una lámpara, en lm/W.\nLa iluminancia media es el flujo entre la superficie: 1.000 lm en 10 m² dan 100 lx.\nLa eficiencia energética de una instalación (ε) se expresa en m²·lux/W; el índice Iε = ε / εR.\nEl factor de mantenimiento (fm) compara la iluminancia mantenida con la inicial.\nUo, Um y Ug son uniformidades: cociente de luminancias o iluminancias; carecen de unidades.\nEl incremento de umbral TI limita el deslumbramiento perturbador; carece de unidades.\nLa luz intrusa o molesta procede del alumbrado exterior y causa incomodidad o distracción.\nCon fuentes de baja luminancia (fluorescentes, vapor de sodio a baja presión) se admite +5 % de TI en la tabla 6 de la ITC EA-02.\nEn alumbrado festivo y navideño, las lámparas incandescentes van hasta 15 W.\nEn alumbrado vial funcional, las situaciones A y B atienden al tráfico rodado; en B la velocidad supera 30 y no pasa de 60 km/h (ITC EA-02, 2.1.1).\nLa radiación óptica va de 100 nm a 1 mm; la UVA ocupa de 315 a 400 nm (RD 486/2010).\nSalvo alumbrado festivo y navideño, el FHSinst máximo es 1 % en E1, 5 % en E2, 15 % en E3 y 25 % en E4; en E1 se usan lámparas de vapor de sodio.\nSalvo iluminación festiva y navideña, en alumbrado vial, específico y ornamental las lámparas superan 65 lm/W; en vigilancia y señales, 40 lm/W (ITC EA-04).\nLa medición usa luxómetro con corrección del coseno hasta 85º y no puede desviarse más del 10 % del proyecto (ITC EA-07)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Qué mide el lux y a qué equivale",
+      "ans": "la iluminancia: un lumen por metro cuadrado",
+      "trap": "La candela es intensidad luminosa (lm/sr)."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Iluminancia media de 1.000 lm en 10 m²",
+      "ans": "100 lux",
+      "trap": "E = flujo / superficie, no flujo × superficie."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Unidad de la eficacia luminosa",
+      "ans": "el lumen por vatio (lm/W)",
+      "trap": "El lux es iluminancia, no eficacia."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Unidad de la eficiencia energética de una instalación (ε)",
+      "ans": "m²·lux/W",
+      "trap": "lm/W es la eficacia de la lámpara, no de la instalación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Qué es el índice Iε de una instalación",
+      "ans": "el cociente entre ε y la eficiencia de referencia εR",
+      "trap": "No es el producto de ε por la potencia instalada."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "Intervalo de la radiación óptica",
+      "ans": "de 100 nm a 1 mm",
+      "trap": "La radiación visible es solo la franja de 380 a 780 nm."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 9",
+      "cue": "FHSinst máximo en zona E1",
+      "ans": "un 1 %",
+      "trap": "En E2 es 5 %, en E3 15 % y en E4 25 %."
+    }
+  ]
+}

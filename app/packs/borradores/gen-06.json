@@ -1,0 +1,689 @@
+{
+  "sources": {
+    "RDL 5/2015, de 30 de octubre (EBEP), BOE A-2015-11719, artículo único": {
+      "name": "RDL 5/2015, de 30 de octubre (EBEP), BOE A-2015-11719, artículo único",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.a)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.b)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.d)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.d)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.a)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.a)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.c)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.c)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 63.b) y 65": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 63.b) y 65",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 85.1.a) y 86.1 y 86.2": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 85.1.a) y 86.1 y 86.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III, Capítulo III (arts. 21 a 30)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III, Capítulo III (arts. 21 a 30)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 52": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 52",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64.1": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 67": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 67",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 22.2 y 23": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 22.2 y 23",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 1": {
+      "name": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 92 bis.1": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 92 bis.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 104.1 y 104.2": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 104.1 y 104.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 56.1": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 56.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 59.1": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 59.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 61.6": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 61.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 87.1.f)": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 87.1.f)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 89.2": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 89.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 24": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 24",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    },
+    "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 10": {
+      "name": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151"
+    },
+    "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 90.1 y 98.3": {
+      "name": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 90.1 y 98.3",
+      "apartado": "arts. 90.1 y 98.3: suspensión y excepción por medidas judiciales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+    }
+  },
+  "questions": [
+    {
+      "id": "g06-q01",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué norma aprueba el texto refundido del Estatuto Básico del Empleado Público?",
+      "o": [
+        "Real Decreto Legislativo 5/2015, de 30 de octubre",
+        "Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública",
+        "Ley 7/1985, de 2 de abril, de Bases del Régimen Local",
+        "Real Decreto Legislativo 781/1986, de 18 de abril"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Real Decreto Legislativo 5/2015, de 30 de octubre, aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (BOE A-2015-11719).",
+      "src": "RDL 5/2015, de 30 de octubre (EBEP), BOE A-2015-11719, artículo único"
+    },
+    {
+      "id": "g06-q02",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué artículo del EBEP regula la adquisición de la condición de funcionario de carrera?",
+      "o": [
+        "El artículo 14",
+        "El artículo 62",
+        "El artículo 52",
+        "El artículo 2"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 62 del EBEP regula la adquisición de la condición de funcionario de carrera.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62"
+    },
+    {
+      "id": "g06-q03",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Cuál es el primer requisito para adquirir la condición de funcionario de carrera?",
+      "o": [
+        "Toma de posesión",
+        "Nombramiento publicado en el Diario Oficial",
+        "Superación del proceso selectivo",
+        "Acatamiento de la Constitución"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 62.1.a): el primer requisito es la superación del proceso selectivo. Los requisitos se cumplen «sucesivamente».",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.a)"
+    },
+    {
+      "id": "g06-q04",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Dónde debe publicarse el nombramiento del funcionario de carrera?",
+      "o": [
+        "En el tablón de anuncios del ayuntamiento",
+        "En el registro de personal de la administración",
+        "En el periódico de mayor tirada de la provincia",
+        "En el Diario Oficial correspondiente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 62.1.b): el nombramiento lo hace el órgano o autoridad competente y debe publicarse en el Diario Oficial correspondiente.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.b)"
+    },
+    {
+      "id": "g06-q05",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Cuál es el último requisito para adquirir la condición de funcionario de carrera según el artículo 62.1 del EBEP?",
+      "o": [
+        "Tomar posesión dentro del plazo establecido",
+        "Acreditar el nivel de titulación exigido",
+        "Aprobar el curso selectivo de formación",
+        "Superar el período de prácticas retribuidas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 62.1.d): el último requisito es la toma de posesión dentro del plazo que se establezca. El acatamiento es el requisito c).",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.d)"
+    },
+    {
+      "id": "g06-q06",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué causa produce la pérdida de la condición de funcionario de carrera?",
+      "o": [
+        "La excedencia voluntaria por interés personal",
+        "La jubilación total del funcionario",
+        "El traslado a otra administración pública",
+        "La sanción firme por una falta leve"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 63.c): la jubilación total del funcionario es causa de pérdida de la condición de funcionario de carrera.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.c)"
+    },
+    {
+      "id": "g06-q07",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué artículo del EBEP enumera las causas de pérdida de la condición de funcionario de carrera?",
+      "o": [
+        "El artículo 62",
+        "El artículo 14",
+        "El artículo 63",
+        "El artículo 2"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 63 del EBEP enumera las causas de pérdida de la condición de funcionario de carrera.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63"
+    },
+    {
+      "id": "g06-q08",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué situación administrativa corresponde al funcionario que ocupa un puesto y ejerce sus funciones con plenitud de derechos y deberes?",
+      "o": [
+        "Servicios especiales",
+        "Excedencia voluntaria",
+        "Suspensión firme de funciones",
+        "Servicio activo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Arts. 85.1.a) y 86.1 y 86.2: el servicio activo es la situación del funcionario que presta servicios, con todos los derechos inherentes a su condición y sujeto a sus deberes.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 85.1.a) y 86.1 y 86.2"
+    },
+    {
+      "id": "g06-q09",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué regula el Título III del EBEP?",
+      "o": [
+        "Los derechos y deberes y el código de conducta",
+        "Las situaciones administrativas del personal",
+        "El régimen disciplinario y las faltas",
+        "La ordenación de la actividad profesional"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título III del EBEP se titula «Derechos y deberes. Código de conducta de los empleados públicos».",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III"
+    },
+    {
+      "id": "g06-q10",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué norma regula las incompatibilidades del personal al servicio de las Administraciones Públicas?",
+      "o": [
+        "Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública",
+        "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+        "Ley 7/1985, de 2 de abril, de Bases del Régimen Local",
+        "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La Ley 53/1984, de 26 de diciembre (BOE-A-1985-151), regula las incompatibilidades. El EBEP solo la modifica (disposición final tercera).",
+      "src": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 1"
+    },
+    {
+      "id": "g06-q11",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué artículo del EBEP regula la renuncia a la condición de funcionario?",
+      "o": [
+        "El artículo 62",
+        "El artículo 65",
+        "El artículo 64",
+        "El artículo 67"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 64 regula la renuncia a la condición de funcionario.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64"
+    },
+    {
+      "id": "g06-q12",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué debe hacer el funcionario para renunciar a su condición?",
+      "o": [
+        "Pedir el traslado a otro puesto de la misma administración",
+        "Dejar de acudir al puesto y comunicarlo al mes siguiente",
+        "Solicitar una excedencia voluntaria por interés particular",
+        "Manifestarla por escrito y que la Administración la acepte"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 64.1: la renuncia voluntaria debe manifestarse por escrito y ser aceptada expresamente por la Administración. El art. 64.2 impide aceptarla si hay expediente disciplinario o procesamiento.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 64.1"
+    },
+    {
+      "id": "g06-q13",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué capítulo del Título III del EBEP regula los derechos retributivos de los empleados públicos?",
+      "o": [
+        "Capítulo I: Derechos de los empleados públicos",
+        "Capítulo II: Derecho a la carrera profesional y a la promoción interna",
+        "Capítulo III: Derechos retributivos",
+        "Capítulo IV: Derecho a la negociación colectiva, representación y participación institucional"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Capítulo III del Título III, «Derechos retributivos», comprende los artículos 21 a 30.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, Título III, Capítulo III (arts. 21 a 30)"
+    },
+    {
+      "id": "g06-q14",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué regula el código de conducta de los empleados públicos?",
+      "o": [
+        "Los principios éticos y de conducta de los empleados públicos",
+        "La vestimenta obligatoria y la imagen corporativa",
+        "El horario de oficina y la jornada laboral del personal",
+        "La asignación de despachos y de medios materiales"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 52: el Código de Conducta está configurado por los principios éticos y de conducta de los arts. 53 y 54.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 52"
+    },
+    {
+      "id": "g06-q15",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué sucede si un funcionario de carrera pierde la nacionalidad que se tuvo en cuenta para nombrarlo y no adquiere simultáneamente otra de las admitidas por el artículo 65 del EBEP?",
+      "o": [
+        "Se le suspende el empleo de forma temporal",
+        "Pasa a ser personal laboral de la administración",
+        "Queda en excedencia forzosa hasta recuperarla",
+        "Pierde la condición de funcionario de carrera"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Arts. 63.b) y 65: la pérdida de la nacionalidad que se tuvo en cuenta para el nombramiento determina la pérdida de la condición de funcionario, salvo que se adquiera simultáneamente otra de las admitidas.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 63.b) y 65"
+    },
+    {
+      "id": "g06-q16",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué causa de pérdida de la condición de funcionario se contempla en el artículo 63 del EBEP?",
+      "o": [
+        "La renuncia a la condición de funcionario",
+        "La excedencia por cuidado de un familiar",
+        "La suspensión provisional de funciones",
+        "El nombramiento en otro puesto de trabajo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 63.a) contempla la renuncia a la condición de funcionario como causa de pérdida.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 63.a)"
+    },
+    {
+      "id": "g06-q17",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué artículo del EBEP regula la jubilación del funcionario?",
+      "o": [
+        "El artículo 62",
+        "El artículo 67",
+        "El artículo 14",
+        "El artículo 65"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 67 regula la jubilación: voluntaria, forzosa o por incapacidad permanente.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 67"
+    },
+    {
+      "id": "g06-q18",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Quién debe hacer el nombramiento del funcionario de carrera?",
+      "o": [
+        "Cualquier empleado público con antigüedad",
+        "El alcalde, en todo caso y sin excepción",
+        "El órgano o autoridad competente",
+        "Un miembro del tribunal calificador"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 62.1.b): el nombramiento lo hace el órgano o autoridad competente, y debe publicarse en el Diario Oficial correspondiente.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 62.1.b)"
+    },
+    {
+      "id": "g06-q19",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué principios inspiran el Código de Conducta de los empleados públicos?",
+      "o": [
+        "Preferencia por los contactos personales y afines",
+        "Objetividad, integridad, neutralidad e imparcialidad",
+        "Lealtad al partido político que sostiene al Gobierno",
+        "Obediencia debida a las órdenes de todo superior"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 52 enumera, entre otros, los principios de objetividad, integridad, neutralidad e imparcialidad.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 52"
+    },
+    {
+      "id": "g06-q20",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué conceptos integran las retribuciones básicas de los funcionarios según el artículo 23 del EBEP?",
+      "o": [
+        "Las pagas extraordinarias",
+        "El complemento de destino",
+        "Los incentivos de productividad",
+        "El sueldo y los trienios"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 23: las retribuciones básicas están integradas única y exclusivamente por el sueldo y los trienios. El art. 22.2 sitúa dentro de ellas los componentes de sueldo y trienios de las pagas extraordinarias.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 22.2 y 23"
+    },
+    {
+      "id": "g06-q21",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Según el artículo 92 bis.1 de la LBRL y sin perjuicio de los regímenes especiales, ¿qué funciones necesarias tienen su responsabilidad administrativa reservada a funcionarios con habilitación nacional?",
+      "o": [
+        "Secretaría y control y fiscalización económico-financiera y presupuestaria, contabilidad, tesorería y recaudación",
+        "Secretaría y dirección política, incluyendo la aprobación del presupuesto",
+        "Control económico-financiero y selección obligatoria de todo el personal laboral",
+        "Contabilidad y aprobación de ordenanzas por delegación del Pleno"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 92 bis.1: la reserva afecta a la responsabilidad administrativa de las funciones de secretaría y control, fiscalización, contabilidad, tesorería y recaudación, sin perjuicio de las especialidades indicadas en el propio artículo.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 92 bis.1"
+    },
+    {
+      "id": "g06-q22",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Según la regla del artículo 104.2 de la LBRL, ¿quién nombra y cesa al personal eventual de una entidad local?",
+      "o": [
+        "El Alcalde o Presidente, con carácter libre",
+        "El secretario general de la corporación",
+        "El Pleno, por mayoría absoluta",
+        "La Junta de Gobierno Local, a propuesta del secretario"
+      ],
+      "a": [
+        0
+      ],
+      "e": "LBRL art. 104.1 y 104.2: el Pleno fija número, características y retribuciones; el nombramiento y cese son libres y corresponden al Alcalde o Presidente. Cesan automáticamente cuando cese o expire el mandato de la autoridad a la que prestan su función.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 104.1 y 104.2"
+    },
+    {
+      "id": "g06-q23",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Cuál de estos requisitos generales exige el EBEP para participar en un proceso selectivo?",
+      "o": [
+        "Acreditar tres años de experiencia profesional previa",
+        "Tener cumplidos dieciocho años y residir en el término municipal",
+        "Estar en posesión de un máster oficial o título equivalente",
+        "Tener cumplidos dieciséis años y poseer la titulación exigida"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 56.1: nacionalidad española, capacidad funcional, dieciséis años sin exceder del máximo de jubilación forzosa, no haber sido separado o inhabilitado y poseer la titulación exigida.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 56.1"
+    },
+    {
+      "id": "g06-q24",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Cuál es la reserva mínima de vacantes y de plazas ofertadas para discapacidad intelectual prevista en el artículo 59.1 del EBEP?",
+      "o": [
+        "Al menos el 10 % de vacantes y el 3 % de plazas ofertadas",
+        "Al menos el 7 % de vacantes y el 1 % de plazas ofertadas",
+        "Al menos el 5 % de vacantes y el 2 % de plazas ofertadas",
+        "Al menos el 7 % de vacantes y el 2 % de plazas ofertadas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 59.1: cupo no inferior al 7 % de las vacantes, del que al menos el 2 % de las plazas ofertadas se reserva a personas con discapacidad intelectual y el resto a otros tipos de discapacidad.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 59.1"
+    },
+    {
+      "id": "g06-q25",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué sistemas selectivos se aplican con carácter general a los funcionarios de carrera?",
+      "o": [
+        "Concurso de méritos, valoración curricular y entrevista personal",
+        "Valoración curricular y período de prácticas",
+        "Oposición y concurso-oposición, con pruebas de capacidad",
+        "Oposición libre y libre designación"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 61.6: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición, con pruebas que determinen la capacidad y el orden de prelación. El concurso solo cabe por ley y con carácter excepcional.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 61.6"
+    },
+    {
+      "id": "g06-q26",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Un funcionario de carrera es elegido concejal de su municipio con dedicación exclusiva y retribuciones periódicas. ¿En qué situación administrativa queda?",
+      "o": [
+        "Excedencia voluntaria",
+        "Servicio activo",
+        "Servicios especiales",
+        "Suspensión provisional"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 87.1.f): son declarados en servicios especiales quienes desempeñan cargos electivos retribuidos y de dedicación exclusiva en las entidades locales, o responsabilidades de órganos superiores y directivos municipales.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 87.1.f)"
+    },
+    {
+      "id": "g06-q27",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Según el EBEP, ¿cuál es el periodo mínimo general de servicios efectivos inmediatamente anteriores para obtener la excedencia voluntaria por interés particular, sin perjuicio de una duración menor fijada por ley de desarrollo?",
+      "o": [
+        "Dos años en cualquier Administración pública",
+        "Cinco años en cualquier Administración pública",
+        "Tres años en cualquier Administración pública",
+        "Diez años en cualquier Administración pública"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 89.2: se exige un período mínimo de cinco años de servicios efectivos en cualquiera de las Administraciones Públicas inmediatamente anteriores. Las leyes de función pública pueden establecer un período menor.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 89.2"
+    },
+    {
+      "id": "g06-q28",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Según la regla general del EBEP, y sin considerar la excepción de las medidas judiciales del artículo 98.3, ¿cuándo determina la suspensión la pérdida del puesto de trabajo?",
+      "o": [
+        "Cuando la suspensión excede de seis meses",
+        "Cuando la suspensión excede de un año",
+        "Cuando la suspensión excede de dos años",
+        "Cuando la suspensión excede de tres meses completos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 90.1: la suspensión determina la pérdida del puesto cuando excede de seis meses. El art. 98.3 exceptúa la suspensión provisional mantenida por prisión provisional u otras medidas judiciales que impidan desempeñar el puesto.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, arts. 90.1 y 98.3"
+    },
+    {
+      "id": "g06-q29",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "¿Qué factor debe atender la ley de cada Administración al fijar las retribuciones complementarias?",
+      "o": [
+        "La especial dificultad técnica, responsabilidad o dedicación del puesto",
+        "La antigüedad del funcionario dentro del cuerpo o escala de adscripción",
+        "El número de cursos de formación realizados por el empleado",
+        "La revalorización anual prevista en los presupuestos generales"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 24: las complementarias atienden a la progresión en la carrera, la dificultad técnica, responsabilidad, dedicación o condiciones del puesto, el interés, iniciativa o rendimiento y los servicios extraordinarios.",
+      "src": "RDL 5/2015 (EBEP), BOE A-2015-11719, art. 24"
+    },
+    {
+      "id": "g06-q30",
+      "d": "GEN",
+      "t": "General 6",
+      "q": "Un funcionario accede a otro puesto público incompatible y no opta dentro del plazo de toma de posesión. ¿Qué ocurre según la Ley 53/1984?",
+      "o": [
+        "Se le declara en servicios especiales por el nuevo nombramiento",
+        "Se entiende que opta por el nuevo puesto y pasa a excedencia voluntaria",
+        "Queda en suspensión de funciones hasta que resuelva el Pleno",
+        "Se entiende que opta por el puesto anterior y renuncia de forma expresa al nuevo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Ley 53/1984, art. 10: quienes accedan a un puesto incompatible deben optar por uno de ellos dentro del plazo de toma de posesión; a falta de opción se entiende que optan por el nuevo y pasan a excedencia voluntaria en el anterior.",
+      "src": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (BOE-A-1985-151), art. 10"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g06-guia",
+      "title": "General 6",
+      "d": "GEN",
+      "t": "General 6",
+      "md": "**Función Pública Local**\n- Real Decreto Legislativo 5/2015, de 30 de octubre, texto refundido del Estatuto Básico del Empleado Público (BOE A-2015-11719).\n- Artículo 62: adquisición de la condición de funcionario de carrera (superación del proceso selectivo, nombramiento, acatamiento de la Constitución, toma de posesión).\n- Artículo 63: causas de pérdida de la condición (renuncia, pérdida de la nacionalidad, jubilación total, separación firme, inhabilitación firme).\n- Artículo 64: renuncia voluntaria, por escrito y aceptada por la Administración.\n- Situaciones administrativas (arts. 85 a 91): servicio activo, servicios especiales, servicio en otras Administraciones, excedencia, suspensión de funciones.\n- Título III: derechos y deberes y código de conducta (arts. 14 a 54); Capítulo III: derechos retributivos (arts. 21 a 30).\n- Incompatibilidades: Ley 53/1984, de 26 de diciembre (BOE-A-1985-151); el EBEP solo la modifica.\n| Elemento | Contenido |\n| --- | --- |\n| Adquisición | Art. 62 EBEP (proceso selectivo, nombramiento, acatamiento, toma de posesión) |\n| Pérdida | Art. 63 EBEP (renuncia, nacionalidad, jubilación, separación, inhabilitación) |\n| Derechos y deberes | Título III EBEP y código de conducta (art. 52) |\n| Incompatibilidades | Ley 53/1984 (BOE-A-1985-151) |\n\n- Acceso (arts. 55-61): requisitos del art. 56, cupo del 7 % para personas con discapacidad (art. 59.1) y sistemas de oposición y concurso-oposición (art. 61.6).\n- Servicios especiales (art. 87): cargos electivos retribuidos con dedicación exclusiva y órganos superiores o directivos municipales.\n- Excedencia por interés particular: cinco años de servicios efectivos (art. 89.2); la suspensión firme hace perder el puesto si excede de seis meses (art. 90.1).\n- Habilitación nacional (LBRL art. 92 bis): secretaría, fe pública y asesoramiento legal; control económico-financiero, contabilidad, tesorería y recaudación.\n- Personal eventual (LBRL art. 104): lo nombra y cesa libremente el Alcalde; cesa al expirar el mandato; número y retribuciones los fija el Pleno."
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si pregunta cómo se es funcionario de carrera",
+      "ans": "Superar proceso selectivo, nombramiento, acatar Constitución, tomar posesión",
+      "trap": "No basta con el examen solo"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si cita causas de pérdida",
+      "ans": "Artículo 63 EBEP",
+      "trap": "No es el artículo 62 de adquisición"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si habla de renuncia",
+      "ans": "Por escrito y aceptada por la Administración (art. 64.1)",
+      "trap": "No basta con no presentarse al trabajo"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si habla de derechos y deberes",
+      "ans": "Título III EBEP",
+      "trap": "No es el Título I de la Constitución"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si habla de incompatibilidades",
+      "ans": "Ley 53/1984, de 26 de diciembre",
+      "trap": "No es el EBEP: solo lo modifica (disposición final tercera)"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si pregunta por el cupo de discapacidad",
+      "ans": "7 % de vacantes, 2 % para discapacidad intelectual",
+      "trap": "El 2 % de plazas ofertadas para discapacidad intelectual no es el objetivo de alcanzar el 2 % de los efectivos totales de cada Administración"
+    },
+    {
+      "d": "GEN",
+      "t": "General 6",
+      "cue": "Si habla de excedencia por interés particular",
+      "ans": "Exige cinco años de servicios efectivos",
+      "trap": "No basta un año ni dos"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "sources": {
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 1 Objeto y campo de aplicación": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 1: objeto y campo de aplicación."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.5.3 Consumo unitario de combustible para el agua caliente sanitaria (Cuca)": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.5.3: volumen de agua para ACS (Va) medido con el contador de agua fría de la entrada de los acumuladores."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.2 Contadores de agua y tabla 1": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 2.2 y tabla 1: contadores de agua."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.3 Contadores de gas": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 2.3: contadores de gas."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.4 Contadores de gasóleo": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 2.4: contadores de gasóleo."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.5 Contadores eléctricos": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 2.5: contadores eléctricos."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.6 Contadores de energía térmica y tabla 2": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 2.6 y tabla 2: contadores de energía térmica."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.2 Rendimiento Estacional Anual corregido": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.2: Rendimiento Estacional Anual corregido (REAc)."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3 Rendimiento Estacional Anual": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.3: Rendimiento Estacional Anual (REA)."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3.1 Energía térmica útil (Eu)": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.3.1: energía térmica útil; contadores por subsistema y no por generador (fig. 9)."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3.2 Energía suministrada": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.3.2: energía suministrada y energía del combustible."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.4 Coeficiente de emisiones y tablas 6 y 7": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 3.4 y tablas 6 y 7: coeficiente de emisiones (Ke)."
+    },
+    "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 4.1 Registro Energético de la Central de Generación": {
+      "name": "Guía técnica de contabilización de consumos (IDAE, 2007). Apartado 4.1: Registro Energético de la Central de Generación."
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 2": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 2.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 1": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 1.",
+      "apartado": "IT 1.2.4.4, apartado 1: reparto de gastos entre usuarios; sistema en el tramo de acometida a cada unidad de consumo",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 3": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 3.",
+      "apartado": "IT 1.2.4.4, apartado 3: energía térmica generada o demandada en centrales de más de 70 kW",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 5": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 5.",
+      "apartado": "IT 1.2.4.4, apartado 5: horas de funcionamiento de generadores de calor y frío de más de 70 kW",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 4": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 4.",
+      "apartado": "IT 1.2.4.4, apartado 4: medida diferenciada del consumo eléctrico de la central frigorífica",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 6": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 6.",
+      "apartado": "IT 1.2.4.4, apartado 6: registro de horas de bombas y ventiladores de motor mayor de 20 kW",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "RITE (RD 1027/2007), IT 1.2.4.4, apartado 7": {
+      "name": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 7.",
+      "apartado": "IT 1.2.4.4, apartado 7: registro de arrancadas de compresores frigoríficos de más de 70 kW",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "RD 736/2020, artículo 6.5: ratio por superficie": {
+      "name": "RD 736/2020, artículo 6.5: ratio por superficie.",
+      "apartado": "Artículo 6, apartado 5: sin contador individual, mayor ratio de consumo por metro cuadrado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272"
+    },
+    "RD 736/2020, artículo 6.4: reparto de costes": {
+      "name": "RD 736/2020, artículo 6.4: reparto de costes.",
+      "apartado": "Artículo 6, apartado 4: coste variable y coste fijo en la liquidación individual",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272"
+    },
+    "RD 736/2020, artículo 6.1: lectura remota": {
+      "name": "RD 736/2020, artículo 6.1: lectura remota.",
+      "apartado": "Artículo 6, apartado 1: lectura remota de los sistemas de contabilización",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272"
+    },
+    "RD 736/2020, anexo I: instalaciones excluidas": {
+      "name": "RD 736/2020, anexo I: instalaciones excluidas.",
+      "apartado": "Anexo I: instalaciones térmicas excluidas de la contabilización individualizada",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272"
+    }
+  },
+  "questions": [
+    {
+      "id": "e30-q01",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿A partir de qué potencia recomienda la guía contabilizar los consumos de una instalación térmica?",
+      "o": [
+        "Más de 70 kW de potencia",
+        "Más de 100 kW de potencia",
+        "Más de 25 kW de potencia",
+        "Más de 50 kW de potencia"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La guía recomienda contabilizar consumos en todas las instalaciones térmicas de potencia superior a 70 kW, para poder seguir su eficiencia.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 1 Objeto y campo de aplicación"
+    },
+    {
+      "id": "e30-q02",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿cómo debe medirse la eficiencia energética de una instalación térmica?",
+      "o": [
+        "De forma estacional, en períodos anuales",
+        "Con una sola lectura del contador de gas",
+        "Solo con los datos que da el fabricante",
+        "De forma instantánea, en la puesta en marcha"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La eficiencia no se mide de forma instantánea: se mide de forma estacional, aconsejablemente durante períodos anuales, porque el rendimiento varía con la época del año.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 1 Objeto y campo de aplicación"
+    },
+    {
+      "id": "e30-q03",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué se mide con el contador de agua fría situado a la entrada de los acumuladores de ACS?",
+      "o": [
+        "El volumen de gas natural consumido por las calderas",
+        "La energía eléctrica consumida por las bombas",
+        "El volumen de agua consumida para el ACS",
+        "La energía térmica útil aportada a la calefacción"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El volumen de agua para producción de ACS se obtiene con las lecturas del contador de agua fría ubicado en la entrada de los acumuladores de ACS.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.5.3 Consumo unitario de combustible para el agua caliente sanitaria (Cuca)"
+    },
+    {
+      "id": "e30-q04",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la tabla de tipos de contador de agua, ¿qué intervalo de temperatura corresponde al contador de agua caliente?",
+      "o": [
+        "De 0 °C a 30 °C",
+        "De 20 °C a 60 °C",
+        "De 30 °C a 90 °C",
+        "De 50 °C a 120 °C"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 1 fija el agua fría entre 0 °C y 30 °C y el agua caliente entre 30 °C y 90 °C. Los contadores de ACS se usan cuando el agua puede superar los 30 °C.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.2 Contadores de agua y tabla 1"
+    },
+    {
+      "id": "e30-q05",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿cuándo hay que instalar un corrector de presión y temperatura en un contador de gas?",
+      "o": [
+        "Solo en contadores de turbina",
+        "Si la presión relativa supera 300 mbar",
+        "Si la presión relativa supera 5 mbar",
+        "Si la presión relativa supera 55 mbar"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Si el gas circula por el contador a una presión relativa superior a 55 mbar se debe instalar un corrector PT, para referir el volumen a condiciones normales.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.3 Contadores de gas"
+    },
+    {
+      "id": "e30-q06",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿a qué presión relativa y temperatura lleva el corrector PT el volumen de gas medido?",
+      "o": [
+        "A 0 mbar relativos y 273,15 K (0 °C)",
+        "A 1.013 mbar relativos y 273,15 K (0 °C)",
+        "A 55 mbar relativos y 288,15 K (15 °C)",
+        "A 0 mbar relativos y 293,15 K (20 °C)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El corrector lleva el volumen a las condiciones normales de referencia del documento: presión relativa 0 mbar y temperatura 273,15 K (0 °C).",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.3 Contadores de gas"
+    },
+    {
+      "id": "e30-q07",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué consumos deben medirse y registrarse separadamente de los demás usos del edificio, según el RITE, en calefacción o refrigeración de potencia útil nominal superior a 70 kW?",
+      "o": [
+        "Solo las horas de funcionamiento, sin medir energía",
+        "Solo el consumo eléctrico del alumbrado general",
+        "El consumo de combustible y de energía eléctrica de la instalación térmica",
+        "Solo el caudal de agua de reposición"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.2.4.4, apartado 2 exige dispositivos que midan y registren combustible y energía eléctrica separadamente de otros usos del edificio.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 2"
+    },
+    {
+      "id": "e30-q08",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿qué elemento hay que prever antes de un contador de gasóleo?",
+      "o": [
+        "Un reductor de presión a 55 mbar",
+        "Un filtro que retenga las partículas",
+        "Un corrector de presión y temperatura",
+        "Un contador divisionario de reserva"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Las partículas sólidas en suspensión del gasóleo producen errores de lectura y acortan la vida del contador, por lo que se instala un filtro antes del mismo.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.4 Contadores de gasóleo"
+    },
+    {
+      "id": "e30-q09",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿qué contadores eléctricos deben instalarse en las centrales de generación de frío y calor?",
+      "o": [
+        "Estáticos, solo de activa, clase 0,2 activa",
+        "Electromecánicos, de activa, clase 2 activa",
+        "Electromecánicos, combinados, clase 3 reactiva",
+        "Estáticos, combinados, clase 1 activa y 2 reactiva"
+      ],
+      "a": [
+        3
+      ],
+      "e": "En las centrales de frío y/o calor se instalan contadores estáticos y combinados (activa y reactiva), de clase 1 para activa y clase 2 para reactiva (tipo 4).",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.5 Contadores eléctricos"
+    },
+    {
+      "id": "e30-q10",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿a partir de qué intensidad nominal se recomienda la medida semi-indirecta en una central térmica?",
+      "o": [
+        "Más de 100 A en trifásica o 50 A en monofásica",
+        "Más de 80 A en trifásica o 60 A en monofásica",
+        "Más de 40 A en trifásica o 40 A en monofásica",
+        "Más de 60 A en trifásica o 80 A en monofásica"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Se recomienda medida semi-indirecta (con transformadores de intensidad) si la intensidad nominal supera 80 A en alimentación trifásica o 60 A en monofásica.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.5 Contadores eléctricos"
+    },
+    {
+      "id": "e30-q11",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué elementos componen un contador de energía térmica?",
+      "o": [
+        "Caudalímetro, dos sondas de temperatura e integrador",
+        "Contador de impulsos y corrector de presión",
+        "Integrador y caudalímetro de gas",
+        "Caudalímetro, una sonda de impulsión y un manómetro"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El contador de energía térmica se compone de caudalímetro con cable de señal, sonda de temperatura de impulsión, sonda de retorno e integrador (cabeza de medición).",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.6 Contadores de energía térmica y tabla 2"
+    },
+    {
+      "id": "e30-q12",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, en calefacción y producción de ACS, ¿en qué tubería se instala el caudalímetro?",
+      "o": [
+        "En la tubería de retorno del circuito",
+        "En el punto más alto de la instalación",
+        "En la tubería de impulsión al circuito",
+        "Indistintamente en impulsión o en retorno"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La guía sitúa el caudalímetro en la tubería más fría: retorno en calefacción y producción de ACS, impulsión en agua enfriada. El supuesto no comprende la contabilización solar.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.6 Contadores de energía térmica y tabla 2"
+    },
+    {
+      "id": "e30-q13",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "En el primer tramo de la tabla 2 de la guía IDAE de 2007 («Hasta 3.500 l/h»), ¿qué longitud recta mínima se deja antes del caudalímetro?",
+      "o": [
+        "Diez veces el diámetro nominal (10×DN)",
+        "Cinco veces el diámetro nominal (5×DN)",
+        "Tres veces el diámetro nominal (3×DN)",
+        "Ocho veces el diámetro nominal (8×DN)"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La primera fila especifica 3 veces el diámetro nominal del caudalímetro. La tabla también usa 3.500 l/h como inicio de la segunda fila.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.6 Contadores de energía térmica y tabla 2"
+    },
+    {
+      "id": "e30-q14",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿qué separación mínima debe haber entre los cables de control de un contador de energía térmica y los cables de tensión?",
+      "o": [
+        "Al menos 25 cm",
+        "Al menos 100 cm",
+        "Al menos 50 cm",
+        "Al menos 5 cm"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Para evitar inducciones, los cables de sondas y caudalímetro se instalan por separado, nunca en paralelo con cables de tensión, a 25 cm como mínimo.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 2.6 Contadores de energía térmica y tabla 2"
+    },
+    {
+      "id": "e30-q15",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿dónde se instalan los contadores de energía térmica de una central?",
+      "o": [
+        "En cada caldera y en cada enfriadora",
+        "Solo en la salida de la central térmica",
+        "Solo en el circuito primario solar",
+        "En cada subsistema, no en cada generador"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Los contadores se instalan en cada subsistema (calefacción, refrigeración, ACS y solar) y no por generador: en el ejemplo de la guía, dos calderas con solar para calefacción y ACS requieren 4 contadores.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3.1 Energía térmica útil (Eu)"
+    },
+    {
+      "id": "e30-q16",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Cómo se calcula el Rendimiento Estacional Anual (REA)?",
+      "o": [
+        "Energía suministrada dividida entre energía útil",
+        "Energía útil dividida entre el coeficiente Ke",
+        "Energía útil multiplicada por el coeficiente Ke",
+        "Energía útil dividida entre energía suministrada"
+      ],
+      "a": [
+        3
+      ],
+      "e": "REA = Eu / Es: energía térmica útil enviada al edificio durante un año entre la energía suministrada a la central en el mismo período.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3 Rendimiento Estacional Anual"
+    },
+    {
+      "id": "e30-q17",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Cómo se obtiene el Rendimiento Estacional Anual corregido (REAc)?",
+      "o": [
+        "Sumando el REA de cada tipo de energía",
+        "Dividiendo el REA entre el coeficiente Ke",
+        "Multiplicando el REA por el coeficiente Ke",
+        "Dividiendo el Ke entre el REA de la central"
+      ],
+      "a": [
+        1
+      ],
+      "e": "REAc = REA / Ke. Con varias energías suministradas se calcula como suma de Eu entre suma de (Es × Ke).",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.2 Rendimiento Estacional Anual corregido"
+    },
+    {
+      "id": "e30-q18",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, si el Ke del gas natural vale 1, ¿qué Ke corresponde a la electricidad convencional peninsular?",
+      "o": [
+        "2,5343",
+        "1,4069",
+        "4,8088",
+        "3,1814"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 7 da Ke = 3,1814 para la electricidad convencional peninsular; 1,4069 es el gasóleo C, 2,5343 la electricidad de valle nocturno peninsular y 4,8088 la extra-peninsular.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.4 Coeficiente de emisiones y tablas 6 y 7"
+    },
+    {
+      "id": "e30-q19",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿cómo se calcula la energía del combustible consumido (Eco)?",
+      "o": [
+        "Volumen consumido por el PCS del combustible",
+        "Volumen consumido por el PCI del combustible",
+        "Volumen consumido dividido entre el PCI",
+        "Lectura del contador de energía térmica"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Para gas o gasóleo, Eco = Vco × PCI, con volumen y PCI en unidades compatibles. Para gas natural la guía obtiene el PCI dividiendo por 1,11 el PCS comunicado por la comercializadora; para gasóleo C indica el PCI del distribuidor o, en su defecto, 10,14 kWh/L.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 3.3.2 Energía suministrada"
+    },
+    {
+      "id": "e30-q20",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la guía IDAE de 2007, ¿con qué periodicidad mínima se anotan los datos en el Registro Energético de la Central de Generación?",
+      "o": [
+        "Diaria",
+        "Mensual como mínimo",
+        "Anual, coincidiendo con el cierre del año",
+        "Trimestral, siempre"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El registro es como mínimo mensual; en instalaciones con energía solar se recomienda introducir datos y calcular ratios semanalmente, porque las averías pasan desapercibidas a los usuarios.",
+      "src": "Guía técnica de contabilización de consumos (IDAE, 2007), apartado 4.1 Registro Energético de la Central de Generación"
+    },
+    {
+      "id": "e30-q21",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "En una central térmica de más de 70 kW de potencia térmica nominal, ¿qué medición exige la IT 1.2.4.4?",
+      "o": [
+        "La energía térmica generada o demandada",
+        "La presión de cada manómetro del circuito",
+        "El caudal de agua de reposición del circuito",
+        "La humedad relativa de cada local climatizado"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.2.4.4, apartado 3, exige dispositivos para medir la energía térmica generada o demandada en centrales de más de 70 kW, en refrigeración o calefacción.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 3"
+    },
+    {
+      "id": "e30-q22",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según la IT 1.2.4.4, ¿desde dónde debe poder interrumpirse el servicio a cada unidad de consumo?",
+      "o": [
+        "Desde el propio local, mediante su termostato",
+        "Desde el exterior de los locales",
+        "Desde ningún punto: el servicio no puede interrumpirse",
+        "Desde la sala de máquinas, y solo por el mantenedor"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El sistema instalado en el tramo de acometida a cada unidad de consumo debe permitir interrumpir los servicios desde el exterior de los locales.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 1"
+    },
+    {
+      "id": "e30-q23",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué debe registrar el dispositivo exigido a los generadores de calor y de frío de más de 70 kW de potencia térmica nominal?",
+      "o": [
+        "El número de horas de funcionamiento del generador",
+        "El consumo de refrigerante repuesto",
+        "La temperatura de impulsión del agua",
+        "La energía eléctrica de la iluminación de la sala de máquinas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.2.4.4, apartado 5, exige registrar el número de horas de funcionamiento de los generadores de calor y de frío de más de 70 kW de potencia térmica nominal.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 5"
+    },
+    {
+      "id": "e30-q24",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Si un titular de una instalación no tiene contador individual, ¿qué le aplica como mínimo el RD 736/2020?",
+      "o": [
+        "Una cuota fija igual para todos los usuarios",
+        "La media de consumo de los contadores de la comunidad",
+        "La mayor ratio de consumo por metro cuadrado de las calculadas en las liquidaciones individuales",
+        "Un reparto según la potencia instalada en cada vivienda, sin consumo medido"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 6.5 aplica como mínimo la mayor ratio de consumo por metro cuadrado de superficie de las calculadas en el proceso de elaboración de las liquidaciones individuales.",
+      "src": "RD 736/2020, artículo 6.5: ratio por superficie"
+    },
+    {
+      "id": "e30-q25",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "En una central frigorífica de más de 70 kW, ¿qué debe medirse de forma diferenciada según la IT 1.2.4.4?",
+      "o": [
+        "La humedad relativa de cada local climatizado",
+        "El caudal de agua de reposición del circuito",
+        "La temperatura de retorno de cada fancoil",
+        "El consumo eléctrico de la central frigorífica"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 4 exige medir de forma diferenciada la electricidad de la maquinaria frigorífica, las torres y las bombas de agua refrigerada, en instalaciones de refrigeración de más de 70 kW.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 4"
+    },
+    {
+      "id": "e30-q26",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿A partir de qué potencia eléctrica del motor exige la IT 1.2.4.4 registrar las horas de funcionamiento de bombas y ventiladores?",
+      "o": [
+        "Más de 50 kW",
+        "Más de 70 kW",
+        "Más de 20 kW",
+        "Más de 100 kW"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El umbral es 20 kW de potencia eléctrica del motor (apartado 6). Los generadores y compresores se miden por potencia térmica nominal de 70 kW.",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 6"
+    },
+    {
+      "id": "e30-q27",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué debe registrar el dispositivo exigido a los compresores frigoríficos de más de 70 kW?",
+      "o": [
+        "El consumo de refrigerante repuesto",
+        "El número de arrancadas del compresor",
+        "La potencia eléctrica absorbida en cada arranque",
+        "La temperatura de impulsión del agua"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 1.2.4.4, apartado 7, exige registrar el número de arrancadas de los compresores de más de 70 kW de potencia térmica nominal. Las horas de funcionamiento se exigen a los generadores (apartado 5) y a bombas y ventiladores de más de 20 kW (apartado 6).",
+      "src": "RITE (RD 1027/2007), IT 1.2.4.4, apartado 7"
+    },
+    {
+      "id": "e30-q28",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "Según el RD 736/2020, ¿en qué horquilla debería situarse el coste variable en la liquidación individual?",
+      "o": [
+        "Entre el 10 % y el 25 % del coste total",
+        "Entre el 80 % y el 90 % del coste total",
+        "Entre el 60 % y el 75 % del coste total",
+        "Entre el 30 % y el 45 % del coste total"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El RD 736/2020 fija esa orientación y deja la decisión al titular, oyendo el criterio técnico del mantenedor; el resto es coste fijo de mantenimiento y zonas comunes.",
+      "src": "RD 736/2020, artículo 6.4: reparto de costes"
+    },
+    {
+      "id": "e30-q29",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué plazo da el RD 736/2020 a los sistemas de contabilización ya instalados para permitir la lectura remota?",
+      "o": [
+        "En los seis meses siguientes a la entrada en vigor",
+        "Antes del 1 de enero de 2027",
+        "Antes del 31 de diciembre de 2030",
+        "Antes del 1 de enero de 2026"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Los equipos anteriores al real decreto deben permitir lectura remota o sustituirse antes de esa fecha; mientras tanto se admite la autolectura periódica del usuario.",
+      "src": "RD 736/2020, artículo 6.1: lectura remota"
+    },
+    {
+      "id": "e30-q30",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "q": "¿Qué instalaciones de calefacción quedan excluidas de los repartidores de costes según el anexo I del RD 736/2020?",
+      "o": [
+        "Las calderas individuales de cada vivienda",
+        "Los suelos radiantes con sonda exterior",
+        "Los radiadores con válvula termostática",
+        "Los ventiloconvectores y los aerotermos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo I, letra a, excluye de los repartidores de costes de calefacción los ventiloconvectores y los aerotermos, así como los monotubos en serie en columna. La letra b excluye la calefacción en las zonas α, A y B por falta de rentabilidad.",
+      "src": "RD 736/2020, anexo I: instalaciones excluidas"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e30-guia",
+      "title": "Especifico 30",
+      "d": "ESP",
+      "t": "Especifico 30",
+      "md": "Los criterios y coeficientes siguientes se refieren a la guía IDAE de 2007; no sustituyen al RITE vigente.\nContabilización de consumos: se recomienda medir en instalaciones térmicas de más de 70 kW y valorar la eficiencia de forma estacional, en períodos anuales, nunca con una lectura instantánea.\nCada energía tiene su contador: agua fría y caliente (0-30 °C y 30-90 °C), gas (con corrector PT si la presión relativa pasa de 55 mbar), gasóleo (la guía prevé filtro y precinto) y electricidad.\nEn las centrales se usan contadores eléctricos estáticos y combinados, clase 1 activa y clase 2 reactiva; con más de 80 A trifásicos o 60 A monofásicos, medida semi-indirecta con transformadores.\nEl contador de energía térmica lleva caudalímetro, sonda de impulsión, sonda de retorno e integrador; el caudalímetro va en el tubo más frío y con un tramo recto de 3 a 10 veces el diámetro.\nEu es la diferencia de lecturas de los contadores de cada subsistema respecto a la misma fecha del año anterior; los contadores van por subsistema, no por generador.\nREA = Eu / Es y REAc = REA / Ke; con varias energías, REAc = suma de Eu entre suma de (Es × Ke).\nEco = Vco × PCI para combustible medido en volumen; en gas natural, la guía deriva PCI = PCS / 1,11 a partir del PCS de la factura.\nKe toma como referencia el gas natural (1,0000); el gasóleo C vale 1,4069 y la electricidad peninsular 3,1814.\nEl registro energético de la central es mensual como mínimo (semanal recomendado con solar) y el de consumos individuales, también mensual, sirve para facturar a cada usuario.\nNo se mide el alumbrado de la central ni el sistema de emergencias; en combustibles sólidos vale el dato del suministrador en kg, con su PCI acreditado.\nEl RITE, IT 1.2.4.4, apartado 2, exige medir y registrar combustible y electricidad separadamente de otros usos del edificio en instalaciones de calefacción o refrigeración de potencia térmica nominal superior a 70 kW.\nLa IT 1.2.4.4 exige un sistema de reparto de gastos (calor, frío y ACS) en el tramo de acometida de cada unidad de consumo, que permita regular, medir e interrumpir el servicio desde el exterior de los locales.\nEn centrales de más de 70 kW se mide la energía térmica generada o demandada; en refrigeración de más de 70 kW, la electricidad de la maquinaria, torres y bombas de agua refrigerada.\nCon potencia térmica nominal de más de 70 kW se registran las horas de los generadores de calor y frío y las arrancadas de los compresores frigoríficos; las bombas y ventiladores de motor mayor de 20 kW registran sus horas.\nEl RD 736/2020 obliga a contadores individuales en calefacción y refrigeración si es viable y rentable; solo para calefacción admite repartidores de costes. La liquidación debe ser gratuita cada dos meses (mensual con lectura remota) y la facturación, al menos anual.\nEl coste variable debería pesar entre el 60 % y el 75 %; quien no instale contabilización individual paga al menos la mayor ratio por metro cuadrado. Los equipos ya existentes deben admitir lectura remota antes del 1 de enero de 2027."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 30",
+      "cue": "¿Cuándo se mide la eficiencia?",
+      "ans": "La guía IDAE de 2007 recomienda una evaluación estacional, preferiblemente anual, y contabilizar consumos por encima de 70 kW.",
+      "trap": "Una lectura instantánea no sirve: el rendimiento varía con la época del año."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 30",
+      "cue": "Según IDAE (2007), ¿cuándo se prevé un corrector PT?",
+      "ans": "Cuando la presión relativa pasa de 55 mbar; corrige a 0 mbar y 273,15 K.",
+      "trap": "El corrector no es un reductor de presión: solo corrige el volumen leído."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 30",
+      "cue": "¿Qué lleva un contador de energía térmica?",
+      "ans": "Caudalímetro, sonda de impulsión, sonda de retorno e integrador.",
+      "trap": "El caudalímetro va en el tubo más frío, no en el de impulsión de calefacción."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 30",
+      "cue": "Según IDAE (2007), ¿cómo se relacionan REA y REAc?",
+      "ans": "REA = Eu / Es; REAc = REA / Ke, con Ke del gas natural igual a 1.",
+      "trap": "No se multiplica por Ke: se divide, y el Ke eléctrico peninsular es 3,1814."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 30",
+      "cue": "¿Cada cuánto se anota el registro?",
+      "ans": "Mensual como mínimo; se recomienda semanal si la instalación tiene energía solar.",
+      "trap": "En solar la avería no se nota: el registro semanal la descubre antes."
+    },
+    {
+      "cue": "¿Qué mide la IT 1.2.4.4 en centrales de más de 70 kW?",
+      "ans": "La energía térmica generada o demandada, que también puede servir para modular la producción.",
+      "trap": "El umbral 70 kW sí vale para esta medida: el error es creer que solo se exige por encima de 400 kW.",
+      "d": "ESP",
+      "t": "Especifico 30"
+    },
+    {
+      "cue": "¿Qué porcentaje del coste debe ser variable en el RD 736/2020?",
+      "ans": "Entre el 60 % y el 75 % del coste total de la liquidación.",
+      "trap": "El coste fijo cubre mantenimiento y zonas comunes; no desaparece.",
+      "d": "ESP",
+      "t": "Especifico 30"
+    }
+  ]
+}

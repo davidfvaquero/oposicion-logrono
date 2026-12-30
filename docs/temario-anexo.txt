@@ -1,0 +1,71 @@
+RESUMEN DEL ANEXO: TEMARIO (no es copia del texto oficial)
+
+Fuente: Boletín Oficial de La Rioja, número 239, 14 de diciembre de 2026.
+Código de verificación: BOR-A-20261214-II--1384.
+Texto completo: publicación oficial citada en `bases-bor-2026-12-14.txt`.
+
+Bloque I. Parte general
+1. La Constitución de 1978: estructura, derechos y deberes, Tribunal
+   Constitucional y Defensor del Pueblo.
+2. Organización del Estado: Corona, Cortes Generales, Poder Judicial,
+   organización territorial y comunidades autónomas.
+3. Estatuto de Autonomía de La Rioja.
+4. Las entidades locales y el municipio: organización y competencias.
+5. Órganos de gobierno de los municipios de gran población.
+6. Función pública local: acceso, situaciones, derechos, deberes,
+   régimen económico e incompatibilidades.
+7. Procedimiento administrativo y potestad sancionadora.
+8. Prevención de riesgos laborales: conceptos, obligaciones, emergencias y
+   vigilancia de la salud.
+
+Bloque II. Parte específica
+1. Mantenimiento de instalaciones: objetivos, funciones, tipos, fiabilidad,
+   fases, normativa y gestión de la calidad.
+2. Instalaciones eléctricas de interior: cuadro de mando, circuitos,
+   canalizaciones, protecciones, puesta a tierra y REBT (ITC-BT-18).
+3. Baja tensión en locales de pública concurrencia (ITC-BT-28).
+4. Instalaciones solares fotovoltaicas: tipos, equipos, montaje y
+   mantenimiento.
+5. Infraestructura de telecomunicaciones, telefonía interior, control de
+   accesos, megafonía, audiovisuales y ofimática.
+6. Generación de electricidad: grupos generadores y electrógenos, pruebas y
+   mantenimiento (ITC-BT-40).
+7. Componentes eléctricos: cables, conductores y aparamenta de baja tensión.
+8. Medida de parámetros eléctricos: equipos, tipos y funcionamiento.
+9. Instalaciones de iluminación: naturaleza de la luz, fuentes y medición.
+10. Alumbrado interior y exterior: tipos, eficiencia, sensores y
+    mantenimiento.
+11. Acumuladores, baterías y pilas; sistemas de alimentación ininterrumpida.
+12. Aparatos elevadores: ascensores y montacargas, seguridad, pruebas e
+    inspecciones (RD 355/2024, ITC-AEM 1).
+13. CTE, Documento Básico de Seguridad de Utilización y Accesibilidad (DB SU).
+14. Agua de consumo humano: características, contaminantes y tratamientos.
+15. Redes de suministro y evacuación de aguas en edificios; exigencias HS-4
+    y HS-5 del CTE.
+16. Calefacción y agua caliente: calderas, circuitos, regulación, salas de
+    máquinas y ahorro energético.
+17. Mantenimiento de calefacción, climatización y ACS; IT.3 del RITE.
+18. Instalaciones solares térmicas: tipos, equipos, montaje y mantenimiento.
+19. RD 487/2022 de prevención y control de la legionelosis.
+20. Aire climatizado: confort, psicrometría y filtración.
+21. Instalaciones de climatización y ventilación: ciclo frigorífico, bombas
+    de calor, climatizadores y recuperadores.
+22. Combustibles gaseosos y líquidos: redes, instalaciones y seguridad.
+23. Equipos a presión (RD 809/2021): componentes, seguridad, inspecciones y
+    documentación.
+24. Riesgos laborales: Ley 31/1995 y RD 614/2001 sobre riesgo eléctrico.
+25. RD 524/2023 de protección civil y Orden INT/1068/2026 sobre planes de
+    autoprotección.
+26. RD 513/2017 de instalaciones de protección contra incendios: empresas,
+    anexos I y II.
+27. CTE DB SI: secciones SI 3 (evacuación) y SI 4 (protección contra
+    incendios).
+28. Mecánica general, cerrajería y metalistería: herramientas, materiales,
+    tratamientos y reparación de herrajes.
+29. Soldadura eléctrica y con llama: procesos, gases, electrodos y seguridad.
+30. Contabilización de consumos: equipos de medida, contadores, REAC, REA,
+    KE y registro de consumo.
+31. Sistemas de automatización, regulación y control de edificios; autómatas
+    programables.
+32. Informática aplicada al mantenimiento (GMAO), ofimática, CAD y gestión de
+    presupuestos.

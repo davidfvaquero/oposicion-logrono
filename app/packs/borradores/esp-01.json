@@ -1,0 +1,750 @@
+{
+  "sources": {
+    "Real Decreto 1027/2007, RITE, art. 1": {
+      "name": "Real Decreto 1027/2007, RITE",
+      "apartado": "art. 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820#a1"
+    },
+    "Real Decreto 1027/2007, RITE, art. 26.4": {
+      "name": "Real Decreto 1027/2007, RITE",
+      "apartado": "art. 26.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820#a26"
+    },
+    "Real Decreto 1027/2007, RITE, IT 3.2.a": {
+      "name": "Real Decreto 1027/2007, RITE",
+      "apartado": "IT 3.2.a",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820#it3-2"
+    },
+    "Real Decreto 1027/2007, RITE, IT 3.3, apartado 1 y tabla 3.1": {
+      "name": "Real Decreto 1027/2007, RITE",
+      "apartado": "IT 3.3, apartado 1 y tabla 3.1 (uso del edificio, tipo de aparatos y potencia)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820#it3-2"
+    },
+    "Orden EFD/206/2026, anexo XXIII, ECP0837_2, IC3.3–3.4": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXIII, ECP0837_2, IC3.3–3.4",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXIII, ECP0837_2, IC3.2 e IC3.5": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXIII, ECP0837_2, IC3.2 e IC3.5",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Ley 31/1995 de Prevención de Riesgos Laborales, art. 15.1.a": {
+      "name": "Ley 31/1995 de Prevención de Riesgos Laborales",
+      "apartado": "art. 15.1.a",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a15"
+    },
+    "Ley 31/1995 de Prevención de Riesgos Laborales, arts. 1 y 14": {
+      "name": "Ley 31/1995 de Prevención de Riesgos Laborales",
+      "apartado": "arts. 1 y 14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a1"
+    },
+    "REBT (RD 842/2002), artículo único": {
+      "name": "Real Decreto 842/2002, REBT",
+      "apartado": "artículo único",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#au"
+    },
+    "Ley 21/1992, de Industria, art. 8.4": {
+      "name": "Ley 21/1992, de Industria",
+      "apartado": "art. 8.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-17363#a8"
+    },
+    "Ley 21/1992, de Industria, art. 8.3": {
+      "name": "Ley 21/1992, de Industria",
+      "apartado": "art. 8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-17363#a8"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.1": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.1",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC4.1": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC4.1",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "NASA Reliability-Centered Maintenance Guide, §14.3, Maintainability, Reliability, and Availability": {
+      "name": "NASA Reliability-Centered Maintenance Guide",
+      "apartado": "§14.3, Maintainability, Reliability, and Availability",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.3 e IC3.7": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.3 e IC3.7",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC2.2–2.4": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC2.2–2.4",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "NASA Reliability-Centered Maintenance Guide, §14.7, First Principles of Maintainability Design": {
+      "name": "NASA Reliability-Centered Maintenance Guide",
+      "apartado": "§14.7, First Principles of Maintainability Design",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf"
+    },
+    "NASA Reliability-Centered Maintenance Guide, §4.1.5, Failure Characteristics": {
+      "name": "NASA Reliability-Centered Maintenance Guide",
+      "apartado": "§4.1.5, Failure Characteristics",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC2.1": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC2.1",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.2": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.2",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.4": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.4",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.5": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.5",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.8": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC3.8",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC4.7": {
+      "name": "Orden EFD/206/2026",
+      "apartado": "anexo XXVII, ECP0845_3, IC4.7",
+      "url": "https://www.boe.es/eli/es/o/2026/02/27/efd206/dof/spa/xml"
+    },
+    "INSST, NTP 316, «Fiabilidad e infiabilidad» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 316, «Fiabilidad e infiabilidad»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/9-serie-ntp-numeros-296-a-330-ano-1994/ntp-316-fiabilidad-de-componentes-la-distribucion-exponencial"
+    },
+    "INSST, NTP 460, «Mantenimiento correctivo» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, «Mantenimiento correctivo»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 316, «La curva de la bañera» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 316, «La curva de la bañera»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/9-serie-ntp-numeros-296-a-330-ano-1994/ntp-316-fiabilidad-de-componentes-la-distribucion-exponencial"
+    },
+    "INSST, NTP 460, «Mantenimiento preventivo» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, «Mantenimiento preventivo»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 460, «Mantenimiento predictivo» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, «Mantenimiento predictivo»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 460, «Administración del mantenimiento» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, «Administración del mantenimiento»",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 460, «Formas de realizar el mantenimiento preventivo» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, Formas de realizar el mantenimiento preventivo",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 460, «Control de piezas de recambio» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, Administración del mantenimiento, Control de piezas de recambio",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "INSST, NTP 460, «Observaciones del trabajo» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, Inspecciones y revisiones, Observaciones del trabajo",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    },
+    "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.6": {
+      "name": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.6.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-5872"
+    },
+    "INSST, NTP 460, «Diseño de las instalaciones» (fuente tecnica (no normativa))": {
+      "name": "INSST",
+      "apartado": "NTP 460, Diseño para facilitar el mantenimiento",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/13-serie-ntp-numeros-436-a-470-ano-1998/ntp-460-mantenimiento-preventivo-de-las-instalaciones-peligrosas"
+    }
+  },
+  "questions": [
+    {
+      "id": "e01-q01",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "¿Qué exigencias establece el RITE para las instalaciones térmicas destinadas al bienestar e higiene de las personas?",
+      "o": [
+        "Calidad del agua de consumo",
+        "Eficiencia energética y resistencia estructural del edificio",
+        "Seguridad eléctrica de las centrales de generación",
+        "Eficiencia energética y seguridad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El RITE establece exigencias de eficiencia energética y seguridad, y procedimientos para acreditar su cumplimiento.",
+      "src": "Real Decreto 1027/2007, RITE, art. 1"
+    },
+    {
+      "id": "e01-q02",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según el RITE, ¿qué debe incluir el Manual de Uso y Mantenimiento de una instalación térmica?",
+      "o": [
+        "Únicamente el plano final de la instalación",
+        "Solo el calendario de inspección administrativa",
+        "Solo la relación de piezas y proveedores",
+        "Instrucciones de seguridad, manejo y maniobra, y programas de funcionamiento, mantenimiento preventivo y gestión energética"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 26.4 exige instrucciones de seguridad y manejo, además de programas de funcionamiento, mantenimiento preventivo y gestión energética.",
+      "src": "Real Decreto 1027/2007, RITE, art. 26.4"
+    },
+    {
+      "id": "e01-q03",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Qué programa exige la IT 3.2 del RITE para mantener una instalación térmica:",
+      "o": [
+        "Programa de inspección ajeno al uso de la instalación",
+        "Programa preventivo conforme a IT 3.3",
+        "Programa anual fijado por el titular sin criterios técnicos",
+        "Programa de reparación solo tras una avería"
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 3.2.a dispone que la instalación se mantenga con programa preventivo conforme al apartado IT 3.3.",
+      "src": "Real Decreto 1027/2007, RITE, IT 3.2.a"
+    },
+    {
+      "id": "e01-q04",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según el artículo 1 del RITE, en qué etapas deben atenderse sus exigencias:",
+      "o": [
+        "Diseño, ejecución, mantenimiento y uso",
+        "Diseño y mantenimiento, pero no durante el uso",
+        "Solo durante la puesta en servicio",
+        "Solo durante el diseño y cálculo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1 incluye diseño y dimensionado, ejecución, mantenimiento y uso.",
+      "src": "Real Decreto 1027/2007, RITE, art. 1"
+    },
+    {
+      "id": "e01-q05",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "De qué depende la periodicidad mínima del mantenimiento preventivo que fija la IT 3.3 del RITE:",
+      "o": [
+        "Únicamente del criterio del propietario y del contrato de mantenimiento",
+        "De la potencia térmica nominal, sin mirar el uso ni los aparatos",
+        "Del uso del edificio, del tipo de aparatos y de la potencia nominal",
+        "Solo de la antigüedad del edificio y del número de usuarios"
+      ],
+      "a": [
+        2
+      ],
+      "e": "IT 3.3, apartado 1: las periodicidades son al menos las de la tabla 3.1, que las fija según el uso del edificio (viviendas o restantes usos), el tipo de aparatos y la potencia útil nominal. Hasta 70 kW con supervisión remota continua se amplía a 2 años.",
+      "src": "Real Decreto 1027/2007, RITE, IT 3.3, apartado 1 y tabla 3.1"
+    },
+    {
+      "id": "e01-q06",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "En el mantenimiento predictivo, ¿qué se busca con la detección temprana de datos anómalos?",
+      "o": [
+        "Reducir costes y prolongar la vida útil",
+        "Sustituir los planes de mantenimiento",
+        "Determinar por sí sola la potencia nominal",
+        "Fijar la periodicidad legal de inspección"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Detectar anomalías permite intervenir antes de que el daño sea permanente, reduciendo costes y prolongando la vida útil.",
+      "src": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.1"
+    },
+    {
+      "id": "e01-q07",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Cuál de estas es una función técnica del servicio de mantenimiento:",
+      "o": [
+        "elaborar los presupuestos anuales",
+        "gestionar los contratos de mantenimiento",
+        "reparar elementos deteriorados",
+        "controlar los inventarios del almacén"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Reparar elementos deteriorados es función técnica; las otras son organizativas o administrativas.",
+      "src": "Orden EFD/206/2026, anexo XXIII, ECP0837_2, IC3.3–3.4"
+    },
+    {
+      "id": "e01-q08",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "¿Cuál es una función administrativa de la gestión del mantenimiento?",
+      "o": [
+        "comprobar sistemas de protección",
+        "Organizar albaranes, facturas, pedidos y partes de trabajo",
+        "reparar elementos deteriorados",
+        "realizar inspecciones periódicas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Organizar la documentación de compras y trabajos es una tarea administrativa, no una operación técnica sobre los equipos.",
+      "src": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC4.1"
+    },
+    {
+      "id": "e01-q09",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Qué indica el indicador MTBF en mantenimiento:",
+      "o": [
+        "tiempo medio entre fallos",
+        "número de averías",
+        "tiempo medio de reparación",
+        "porcentaje de tiempo operativo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "MTBF es Mean Time Between Failures, tiempo medio entre fallos.",
+      "src": "NASA Reliability-Centered Maintenance Guide, §14.3, Maintainability, Reliability, and Availability"
+    },
+    {
+      "id": "e01-q10",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Qué indica el indicador MTTR:",
+      "o": [
+        "tiempo medio entre fallos",
+        "porcentaje de tiempo operativo",
+        "coste de mantenimiento",
+        "tiempo medio de reparación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "MTTR es Mean Time To Repair, tiempo medio de reparación.",
+      "src": "NASA Reliability-Centered Maintenance Guide, §14.3, Maintainability, Reliability, and Availability"
+    },
+    {
+      "id": "e01-q11",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "¿Cómo se expresa la disponibilidad inherente de un equipo reparable en el modelo simplificado?",
+      "o": [
+        "MTBF + MTTR",
+        "MTBF / (MTBF + MTTR)",
+        "MTTR / (MTBF + MTTR)",
+        "MTBF * MTTR"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La disponibilidad inherente es MTBF / (MTBF + MTTR). Este cálculo no incluye las paradas por mantenimiento preventivo ni las demoras logísticas.",
+      "src": "NASA Reliability-Centered Maintenance Guide, §14.3, Maintainability, Reliability, and Availability"
+    },
+    {
+      "id": "e01-q12",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Dos intervenciones logran restablecer el mismo servicio con igual calidad. ¿Qué distingue a la más eficiente?",
+      "o": [
+        "Logra el mismo resultado con menos tiempo o recursos",
+        "Emplea más recursos sin cambiar el resultado",
+        "Deja parte de la función sin restablecer",
+        "Evita medir el tiempo y los recursos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Ambas son eficaces al lograr el objetivo; la más eficiente emplea menos recursos para lograr el mismo resultado.",
+      "src": "Orden EFD/206/2026, anexo XXIII, ECP0837_2, IC3.2 e IC3.5"
+    },
+    {
+      "id": "e01-q13",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la competencia ECP0845_3 del anexo XXVII, ¿dónde se trasladan los resultados de pruebas, inspecciones y gamas de mantenimiento?",
+      "o": [
+        "En la memoria verbal del técnico, sin registrarlos",
+        "En registros en papel o electrónico, dentro del archivo documental histórico de la instalación",
+        "Se descartan tras la puesta en servicio",
+        "En el presupuesto que se entrega al cliente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El criterio IC3.7 indica que los resultados se trasladan a registros, en papel o en medio electrónico, que forman parte del archivo documental histórico de la instalación.",
+      "src": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.3 e IC3.7"
+    },
+    {
+      "id": "e01-q14",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según el artículo 15 de la Ley 31/1995, ¿qué principio debe aplicar el empresario ante un riesgo laboral?",
+      "o": [
+        "Aceptar el riesgo si la obra es urgente",
+        "Esperar a que el daño aparezca para actuar",
+        "Trasladar el riesgo al trabajador sin medidas",
+        "Evitar los riesgos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 15.1.a de la Ley 31/1995 enumera como primer principio de la acción preventiva evitar los riesgos.",
+      "src": "Ley 31/1995 de Prevención de Riesgos Laborales, art. 15.1.a"
+    },
+    {
+      "id": "e01-q15",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la competencia ECP0845_3 del anexo XXVII de la Orden EFD/206/2026, ¿qué se comprueba al supervisar los trabajos de mantenimiento o reparación?",
+      "o": [
+        "Únicamente el coste de los repuestos empleados.",
+        "Solo el número de horas extra del personal.",
+        "Que cumplen las medidas de seguridad, el nivel de calidad y los plazos previstos.",
+        "Que el trabajo lo haga siempre el mismo operario."
+      ],
+      "a": [
+        2
+      ],
+      "e": "IC3.6: los trabajos de mantenimiento o reparaciones se supervisan comprobando que cumplen las medidas de seguridad, el nivel de calidad y los plazos previstos.",
+      "src": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC3.6"
+    },
+    {
+      "id": "e01-q16",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Cuál de estas normas es de prevención de riesgos laborales aplicable al mantenimiento:",
+      "o": [
+        "Ley 7/2022, de residuos y suelos contaminados",
+        "Ley 31/1995, de Prevención de Riesgos Laborales",
+        "Real Decreto 842/2002, que aprueba el REBT",
+        "Real Decreto 1027/2007, que aprueba el RITE y sus IT"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La Ley 31/1995 es la norma principal de PRL aplicable al mantenimiento.",
+      "src": "Ley 31/1995 de Prevención de Riesgos Laborales, arts. 1 y 14"
+    },
+    {
+      "id": "e01-q17",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Qué real decreto aprueba el Reglamento Electrotécnico para Baja Tensión (REBT):",
+      "o": [
+        "Real Decreto 1027/2007",
+        "Real Decreto 513/2017",
+        "Real Decreto 842/2002",
+        "Real Decreto 355/2024"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El REBT es el RD 842/2002 con sus ITC-BT.",
+      "src": "REBT (RD 842/2002), artículo único"
+    },
+    {
+      "id": "e01-q18",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la Ley 21/1992, de Industria, ¿qué es un reglamento técnico?",
+      "o": [
+        "Recomendación voluntaria de un organismo sin efectos legales",
+        "Contrato de mantenimiento entre empresa y cliente",
+        "Informe anual de inspección de una instalación",
+        "Especificación técnica obligatoria por disposición"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Según el artículo 8.4 de la Ley 21/1992, el reglamento técnico es una especificación técnica relativa a productos, procesos o instalaciones industriales, establecida con carácter obligatorio por una disposición.",
+      "src": "Ley 21/1992, de Industria, art. 8.4"
+    },
+    {
+      "id": "e01-q19",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la Ley 21/1992, de Industria, ¿qué significa que una norma técnica sea voluntaria?",
+      "o": [
+        "Es obligatoria siempre para todas las empresas",
+        "Su observancia no es obligatoria por sí misma",
+        "No puede aplicarse nunca en los trabajos de mantenimiento",
+        "Se aplica únicamente en instalaciones del extranjero"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 8.3 define la norma como una especificación técnica de aplicación repetida o continuada cuya observancia no es obligatoria. Si una disposición la incorpora, pasa a ser exigible.",
+      "src": "Ley 21/1992, de Industria, art. 8.3"
+    },
+    {
+      "id": "e01-q20",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "¿Qué herramienta permite fijar criterios de control de calidad para las fases del mantenimiento?",
+      "o": [
+        "Número de serie de las herramientas",
+        "Catálogo de precios de los proveedores",
+        "Indicadores de proceso (KPI)",
+        "Fecha de compra de cada equipo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Los KPI permiten medir el proceso por fases y detectar desviaciones y oportunidades de mejora.",
+      "src": "Orden EFD/206/2026, anexo XXVII, ECP0845_3, IC2.2–2.4"
+    },
+    {
+      "id": "e01-q21",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 316 del INSST, ¿qué expresa la fiabilidad R(t) de un componente utilizado en el medio especificado?",
+      "o": [
+        "La probabilidad de que funcione satisfactoriamente hasta ese instante",
+        "El número de averías que tuvo desde su puesta en servicio",
+        "El tiempo medio empleado para sustituir todos sus componentes",
+        "La proporción de intervenciones preventivas realizadas en plazo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP define R(t) como probabilidad de resultados satisfactorios en t.",
+      "src": "INSST, NTP 316, «Fiabilidad e infiabilidad» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q22",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué caracteriza al mantenimiento correctivo?",
+      "o": [
+        "Intervención programada a partir de mediciones antes de que llegue el fallo",
+        "Sustitución a intervalos prefijados sin atender al estado del componente",
+        "Intervención tras una avería para restablecer el estado operativo habitual",
+        "Inspección preventiva efectuada a intervalos de horas de servicio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Se realiza cuando la avería ya ocurrió y busca restablecer el servicio.",
+      "src": "INSST, NTP 460, «Mantenimiento correctivo» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q23",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la curva de bañera descrita en la NTP 316 del INSST, ¿cómo evoluciona la tasa de fallos en la primera etapa?",
+      "o": [
+        "Permanece constante durante toda la vida del componente",
+        "Desaparece hasta que comienza la etapa de desgaste",
+        "Empieza elevada y disminuye con el tiempo",
+        "Empieza baja y aumenta continuamente desde el arranque"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Los fallos iniciales tienen tasa superior a la normal, que baja.",
+      "src": "INSST, NTP 316, «La curva de la bañera» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q24",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué caracteriza el mantenimiento preventivo por intervalos predeterminados?",
+      "o": [
+        "Intervenciones programadas por intervalos de tiempo o uso",
+        "Reparación realizada solo después de producirse una avería",
+        "Intervención activada únicamente por una alarma de emergencia",
+        "Sustitución decidida solo cuando el equipo deja de funcionar"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Se programa por intervalos predeterminados de tiempo o espacios regulares.",
+      "src": "INSST, NTP 460, «Mantenimiento preventivo» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q25",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué forma de mantenimiento preventivo es apropiada para componentes eléctricos y electrónicos e instrumentos de control?",
+      "o": [
+        "Sustituirlos siempre al mismo intervalo sin observar su estado",
+        "Revisarlos periódicamente y sustituirlos según su estado si exceden sus límites de operación",
+        "Esperar siempre a que fallen para intervenir en una parada programada",
+        "Revisarlos solo tras modificarse el proceso"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP identifica la revisión periódica con sustitución según el estado cuando se exceden los límites de operación como apropiada para esos componentes.",
+      "src": "INSST, NTP 460, «Formas de realizar el mantenimiento preventivo» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q26",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 316 del INSST, ¿qué representa la infiabilidad Q(t) de un componente?",
+      "o": [
+        "La duración media de la reparación después de un fallo",
+        "La probabilidad de que siga funcionando sin fallar hasta el instante t",
+        "La frecuencia de las inspecciones preventivas",
+        "La probabilidad de que ocurra un fallo antes del instante t"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La infiabilidad Q(t) es la probabilidad contraria a la fiabilidad R(t): Q(t) = 1 − R(t).",
+      "src": "INSST, NTP 316, «Fiabilidad e infiabilidad» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q27",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué datos forman parte de la programación del mantenimiento?",
+      "o": [
+        "Costes históricos y vida útil, sin establecer fechas ni recursos",
+        "Solo las frecuencias y los resultados de inspecciones ya ejecutadas",
+        "Únicamente motivo, método, lugar y responsable de cada intervención",
+        "Prioridades, fechas, mano de obra y materiales disponibles"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Enumera prioridad, cuándo hacer cada trabajo, mano de obra y materiales.",
+      "src": "INSST, NTP 460, «Administración del mantenimiento» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q28",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué pauta se propone para las existencias de piezas de recambio?",
+      "o": [
+        "Mantener en general las piezas más necesarias, salvo las compradas para uso inmediato",
+        "Conservar todas las piezas posibles, incluso las adquiridas para uso inmediato",
+        "Comprar todas las piezas únicamente después de producirse un fallo",
+        "Mantener existencias solo de piezas sin relación con las intervenciones previstas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP propone en general existencias de las piezas más necesarias, salvo las que se compran para uso inmediato.",
+      "src": "INSST, NTP 460, «Control de piezas de recambio» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q29",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué analizan las observaciones del trabajo?",
+      "o": [
+        "La resistencia eléctrica de los circuitos mediante un ensayo reglamentario",
+        "El coste de adquisición de los componentes sin examinar su uso",
+        "Las actuaciones inseguras de los trabajadores para incorporar mejoras",
+        "La tasa de fallos exclusivamente durante el periodo de desgaste"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP describe las observaciones del trabajo como análisis de actuaciones inseguras para incorporar las mejoras oportunas.",
+      "src": "INSST, NTP 460, «Observaciones del trabajo» (fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e01-q30",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "q": "Según la NTP 460 del INSST, ¿qué medida de diseño facilita el mantenimiento de una máquina?",
+      "o": [
+        "Exigir ajustes de precisión tras cada sustitución de componentes",
+        "Facilitar el acceso para intervenir y obtener información del estado",
+        "Ubicar los elementos de diagnóstico en zonas inaccesibles durante el mantenimiento",
+        "Evitar el uso de herramientas normalizadas durante la intervención"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP propone accesibilidad, información del estado y registro/análisis de defectos.",
+      "src": "INSST, NTP 460, «Diseño de las instalaciones» (fuente tecnica (no normativa))"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e01-guia",
+      "title": "Especifico 1",
+      "d": "ESP",
+      "t": "Especifico 1",
+      "md": "El mantenimiento conserva o restituye la función requerida de los equipos e instalaciones.\nEl preventivo reduce la probabilidad de avería antes del fallo; el correctivo restituye la función después del fallo.\nEl predictivo es mantenimiento basado en la condición que emplea el análisis de mediciones para anticipar la degradación.\nEl mantenimiento técnico-legal atiende las operaciones e inspecciones exigidas reglamentariamente; las mejoras buscan optimizar el equipo.\nEntre los objetivos están seguridad, disponibilidad, vida útil y control de costes.\nLas tareas abarcan trabajos técnicos, planificación, administración documental y prevención de riesgos.\nMTBF es el tiempo medio entre fallos; MTTR, el tiempo medio de reparación.\nLa disponibilidad inherente simplificada es MTBF / (MTBF + MTTR); no equivale a la disponibilidad operativa.\nEficacia es alcanzar el objetivo; eficiencia, alcanzarlo usando adecuadamente los recursos.\nComo secuencia orientativa: detección, diagnóstico, planificación, control de riesgos, ejecución, pruebas, entrega y documentación.\nLa orden de trabajo y el histórico permiten comprobar lo hecho y detectar averías repetitivas.\nLos indicadores de proceso permiten evaluar la calidad por fases y revisar procedimientos para mejorar.\nLas normas técnicas no son obligatorias por sí mismas; una disposición normativa puede hacerlas exigibles.\nSegún la instalación se aplican reglamentos sectoriales como el RITE o el REBT, junto con la normativa de prevención de riesgos.\nLa fiabilidad es la probabilidad de cumplir la función durante un tiempo y unas condiciones dadas; la mantenibilidad, la facilidad de conservar o restituir esa función en un plazo.\nEn la curva de bañera la tasa de fallos empieza alta por mortalidad infantil, se estabiliza y crece al final por desgaste.\nEn equipos complejos predominan los fallos aleatorios y una revisión general programada puede introducir fallos de montaje y subir la tasa.\nEl plan de mantenimiento fija tareas, procedimientos, gamas de chequeo, tiempos y recursos; la periodicidad se apoya en el fabricante y en la experiencia.\nLas tareas se priorizan por producción, seguridad, medio ambiente y calidad; los cambios de procedimiento pasan por el sistema de gestión del cambio y la calidad se audita interna y externamente.\nLa NTP 460 del INSST distingue mantenimiento correctivo (tras avería), preventivo (intervalos programados) y predictivo (estado medido). La programación registra prioridades, fechas, mano de obra y materiales; planificar concreta motivo, responsable, tarea, método, lugar y calendario."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Tipo de mantenimiento que busca reducir la probabilidad de fallo antes de que ocurra",
+      "ans": "Preventivo",
+      "trap": "Confundirlo con el correctivo, que repara después de la avería."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Tipo de mantenimiento basado en la condición que analiza tendencias para anticipar fallos",
+      "ans": "Predictivo",
+      "trap": "Medir una vez no equivale a predecir: se analiza la evolución de la condición."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Indicador que mide el tiempo medio entre fallos de un equipo",
+      "ans": "MTBF",
+      "trap": "No confundir con MTTR, que es el tiempo medio de reparación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Fase en la que se registran los trabajos realizados y se cierra la orden de trabajo",
+      "ans": "Documentación y cierre",
+      "trap": "No es la puesta en servicio, que viene antes de documentar."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Real decreto que aprueba el Reglamento Electrotécnico para Baja Tensión",
+      "ans": "RD 842/2002",
+      "trap": "El RITE (RD 1027/2007) es de instalaciones térmicas, no el REBT."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Mantenimiento programado por intervalos de tiempo o uso",
+      "ans": "Mantenimiento preventivo sistemático",
+      "trap": "No confundir con reparar tras avería ni con desgaste final."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 1",
+      "cue": "Etapa inicial de la curva de bañera",
+      "ans": "Fallos iniciales: tasa alta que disminuye",
+      "trap": "No confundir con reparar tras avería ni con desgaste final."
+    }
+  ]
+}

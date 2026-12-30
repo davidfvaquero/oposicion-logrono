@@ -1,0 +1,847 @@
+{
+  "sources": {
+    "e11 RD 106/2008 art. 3 a) y b)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 3, letras a) y b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 3 h)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 3, letra h)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 3 c) y d)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 3, letras c) y d)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 3 e)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 3, letra e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 3 f) y g)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 3, letras f) y g)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 4.3 b)": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 4, apartado 3, letra b)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 4.6": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 4, apartado 6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 10.1": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 10, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 16.3": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 16, apartado 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 16.7": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 16, apartado 7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 21": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 21",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 ITC-BT-28 apartado 2 (corte)": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 2 (Alimentación de los servicios de seguridad), tipos de conmutación",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 ITC-BT-28 apartado 2.2": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 2.2 (Fuentes propias de energía)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 ITC-BT-28 apartado 2.3": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 2.3 (Suministros complementarios o de seguridad)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 ITC-BT-28 apartado 3": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 3 (Alumbrado de emergencia)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 ITC-BT-28 apartado 3.1.1": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 3.1.1 (Alumbrado de evacuación)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 ITC-BT-28 apartado 3.3.1": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 3.3.1, letra a) (Con alumbrado de seguridad)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "e11 UCO Tema 6 Acumuladores 6.1.1": {
+      "name": "Universidad de Córdoba, Tema 6: Acumuladores (J. Morales), apartado 6.1.1 Componentes de la celda — Fuente tecnica (no normativa)",
+      "apartado": "6.1.1, apartado e) Electrolito (densidad y concentración de ácido)",
+      "url": "https://www.uco.es/~iq2sagrl/Fuentes%20energia/TranspTema6.pdf"
+    },
+    "e11 UVa Tecnologias de Baterias 3.3.2": {
+      "name": "Universidad de Valladolid, Tecnologías de Baterías (trabajo de fin de grado), apartado 3.3.2 SAI o UPS — Fuente tecnica (no normativa)",
+      "apartado": "3.3.2 SAI o UPS, y glosario de siglas",
+      "url": "https://uvadoc.uva.es/handle/10324/37778"
+    },
+    "e11 FD-113 hidrogeno": {
+      "name": "Ficha divulgativa FD-113, «Seguridad en los locales de carga de baterías de acumuladores eléctricos de plomo-ácido sulfúrico» (resumen de la NTP 617 del INSST; ISSL de la Región de Murcia)",
+      "apartado": "Desprendimiento de gas hidrógeno",
+      "url": "https://issl.carm.es/wp-content/uploads/fd-113.pdf"
+    },
+    "e11 FD-113 locales de carga": {
+      "name": "Ficha divulgativa FD-113, «Seguridad en los locales de carga de baterías de acumuladores eléctricos de plomo-ácido sulfúrico» (resumen de la NTP 617 del INSST; ISSL de la Región de Murcia)",
+      "apartado": "Seguridad en los locales de carga",
+      "url": "https://issl.carm.es/wp-content/uploads/fd-113.pdf"
+    },
+    "e11 FD-113 modo de carga": {
+      "name": "Ficha divulgativa FD-113, «Seguridad en los locales de carga de baterías de acumuladores eléctricos de plomo-ácido sulfúrico» (resumen de la NTP 617 del INSST; ISSL de la Región de Murcia)",
+      "apartado": "Modo de realizar la carga",
+      "url": "https://issl.carm.es/wp-content/uploads/fd-113.pdf"
+    },
+    "e11 NTP 617 introduccion": {
+      "name": "NTP 617 (INSST), Locales de carga de baterías de acumuladores eléctricos de plomo-ácido sulfúrico — Fuente tecnica (no normativa)",
+      "apartado": "Introducción",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/18-serie-ntp-numeros-611-a-645-ano-2003/ntp-617-locales-de-carga-de-baterias-de-acumuladores-electricos-de-plomo-acido-sulfurico"
+    },
+    "e11 Winercon clasificacion IEC 62040-3": {
+      "name": "Winercon, «Tipos de SAI: online, interactivo u offline» (guía comercial que cita la clasificación IEC 62040-3) — Fuente tecnica (no normativa)",
+      "apartado": "Tabla comparativa (VFD, VI, VFI)",
+      "url": "https://winercon.es/guias/tipos-de-sai/"
+    },
+    "e11 Salicru manual SLC CUBE3+": {
+      "name": "Salicru, Manual de usuario SAI SLC CUBE 3+ (edición en inglés; copia en Internet Archive) — Fuente del fabricante (no normativa)",
+      "apartado": "Bypass estático, rectificador, paralelo y modo Smart ECO",
+      "url": "https://archive.org/details/manualzilla-id-7321451"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.2": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.1": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 3.1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2 (corte)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 2 (corte)"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 3"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.3.1": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 3.3.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.3": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-28, 2.3"
+    },
+    "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores (BOE-A-2008-2387), artículo 4.3.b": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos, artículo 4.3.b.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    },
+    "e11 RD 106/2008 art. 17.1": {
+      "name": "Real Decreto 106/2008, de 1 de febrero, sobre pilas y acumuladores y la gestión ambiental de sus residuos (BOE-A-2008-2387)",
+      "apartado": "artículo 17, apartado 1 (extracción fácil de las pilas del aparato)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2387"
+    }
+  },
+  "questions": [
+    {
+      "id": "e11-q01",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué diferencia a una pila de un acumulador según el RD 106/2008?",
+      "o": [
+        "la pila se monta en serie y el acumulador en paralelo",
+        "la pila es para vehículos y el acumulador para uso industrial",
+        "la pila es recargable y el acumulador no admite recarga",
+        "la pila no es recargable y el acumulador es recargable"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La pila es un elemento primario, no recargable; el acumulador es un elemento secundario, recargable (artículo 3, letras a y b).",
+      "src": "e11 RD 106/2008 art. 3 a) y b)"
+    },
+    {
+      "id": "e11-q02",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según el RD 106/2008, ¿qué es una batería?",
+      "o": [
+        "un conjunto de celdas de combustible alimentadas con hidrógeno",
+        "un conjunto de paneles solares conectados entre sí en serie",
+        "un conjunto de pilas o acumuladores conectados entre sí, en una carcasa cerrada",
+        "un conjunto de condensadores de alta capacidad en una carcasa abierta para su desmontaje"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Batería es el conjunto de pilas o acumuladores conectados entre sí, formando una unidad integrada y cerrada que el usuario final no abre (artículo 3, letra h).",
+      "src": "e11 RD 106/2008 art. 3 h)"
+    },
+    {
+      "id": "e11-q03",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué pila es de forma redonda, con diámetro mayor que su altura, destinada a audífonos o relojes?",
+      "o": [
+        "pila de automoción",
+        "pila estándar",
+        "pila botón",
+        "batería industrial"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Pila botón: pequeña, portátil, de forma redonda y diámetro mayor que su altura, destinada a aparatos como audífonos o relojes (artículo 3, letra c).",
+      "src": "e11 RD 106/2008 art. 3 c) y d)"
+    },
+    {
+      "id": "e11-q04",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué pila pesa menos de 1 kg, no es botón y se destina a productos de gran consumo o profesionales?",
+      "o": [
+        "pila botón",
+        "pila de automoción",
+        "acumulador industrial de plomo",
+        "pila estándar"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Pila estándar: pila de peso inferior a 1 kg, distinta de las pilas botón, destinada a productos de gran consumo o profesionales (artículo 3, letra d).",
+      "src": "e11 RD 106/2008 art. 3 c) y d)"
+    },
+    {
+      "id": "e11-q05",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué pilas o acumuladores portátiles tienen prohibida su puesta en el mercado por su contenido de cadmio?",
+      "o": [
+        "los que contengan más de 0,002 % de cadmio en peso",
+        "los que contengan más de 0,002 % de plomo en peso",
+        "los que contengan más de 0,004 % de cadmio en peso",
+        "los de automoción con cualquier contenido de cadmio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 4.3, letra b): se prohíbe poner en el mercado pilas o acumuladores portátiles con más de 0,002 % de cadmio en peso; el apartado 5 fija excepciones.",
+      "src": "e11 RD 106/2008 art. 4.3 b)"
+    },
+    {
+      "id": "e11-q06",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué residuos de pilas y acumuladores no pueden incinerarse ni eliminarse en vertedero, salvo tras tratamiento y reciclaje?",
+      "o": [
+        "los de pilas botón y estándar de consumo doméstico",
+        "los de pilas que contengan mercurio en cualquier proporción",
+        "los de acumuladores portátiles de teléfonos móviles",
+        "los de pilas y acumuladores industriales y de automoción"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 4, apartado 6: se prohíbe incinerar y eliminar en vertedero los residuos de pilas y acumuladores industriales y de automoción, salvo lo tratado según el artículo 12.",
+      "src": "e11 RD 106/2008 art. 4.6"
+    },
+    {
+      "id": "e11-q07",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Dónde deben figurar los símbolos de marcado de un aparato que lleva pilas incorporadas?",
+      "o": [
+        "en la factura de venta",
+        "en la publicidad del fabricante",
+        "en el certificado de garantía y en las instrucciones",
+        "en la etiqueta del distribuidor que lo vende en la tienda física"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 16, apartado 7: los símbolos deben figurar también en el certificado de garantía y en las instrucciones de uso de los aparatos.",
+      "src": "e11 RD 106/2008 art. 16.7"
+    },
+    {
+      "id": "e11-q08",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Dónde deben entregar los usuarios finales las pilas y acumuladores usados?",
+      "o": [
+        "en el contenedor amarillo de envases ligeros que hay en la calle, junto a casa",
+        "en el contenedor marrón de materia orgánica",
+        "en el contenedor azul de papel y cartón",
+        "en puntos de recogida selectiva o en establecimientos de distribuidores o vendedores"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 21: los usuarios finales o poseedores deben entregarlos en los puntos de recogida selectiva o en los correspondientes establecimientos de los distribuidores o vendedores.",
+      "src": "e11 RD 106/2008 art. 21"
+    },
+    {
+      "id": "e11-q09",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué coste tiene para el poseedor entregar pilas portátiles usadas en un punto de recogida?",
+      "o": [
+        "sin coste: la entrega es gratuita y no obliga a comprar pilas nuevas",
+        "una tasa fija de un euro por cada pila entregada en el punto de recogida",
+        "la compra obligatoria de una pila nueva equivalente",
+        "el pago de la tasa de basuras del municipio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 10, apartado 1: la entrega por el poseedor o el usuario final es sin coste alguno y no le obliga a adquirir pilas o acumuladores portátiles nuevos.",
+      "src": "e11 RD 106/2008 art. 10.1"
+    },
+    {
+      "id": "e11-q10",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Para qué se usa una pila o acumulador de automoción según el RD 106/2008?",
+      "o": [
+        "para alimentar teléfonos móviles y videocámaras",
+        "para alimentar herramientas portátiles de jardinería",
+        "para el arranque, encendido o alumbrado de vehículos",
+        "para dar energía de reserva a los edificios"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 3, letra f): la pila o acumulador de automoción es el utilizado para el arranque, encendido o alumbrado de vehículos.",
+      "src": "e11 RD 106/2008 art. 3 f) y g)"
+    },
+    {
+      "id": "e11-q11",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según el RD 106/2008, ¿qué es una pila o acumulador portátil?",
+      "o": [
+        "el que va fijo en un vehículo y pesa más de un kilo",
+        "el diseñado solo para uso industrial o profesional",
+        "el precintado, transportable en la mano y no industrial ni de automoción",
+        "el que se conecta de forma permanente a la red eléctrica del edificio y no se retira"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 3, letra e): es el precintado, que puede llevarse en la mano y no es industrial ni de automoción, como las pilas botón y estándar o los acumuladores de móviles.",
+      "src": "e11 RD 106/2008 art. 3 e)"
+    },
+    {
+      "id": "e11-q12",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué pila o acumulador es industrial según el RD 106/2008?",
+      "o": [
+        "el de un teléfono móvil de uso doméstico",
+        "el de una linterna de bolsillo de consumo",
+        "el de un reloj de pulsera que funciona con una pila botón de óxido de plata y de uso doméstico",
+        "el de uso exclusivamente industrial o profesional, o de vehículos eléctricos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 3, letra g): pila o acumulador industrial es el diseñado exclusivamente para uso industrial o profesional, o utilizado en cualquier tipo de vehículo eléctrico.",
+      "src": "e11 RD 106/2008 art. 3 f) y g)"
+    },
+    {
+      "id": "e11-q13",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué pilas y acumuladores deben llevar marcado el símbolo químico del metal que contienen?",
+      "o": [
+        "si superan 0,0005 % de mercurio, 0,002 % de cadmio o 0,004 % de plomo en peso",
+        "todos los que contengan litio o níquel, sin importar el porcentaje de metal que tengan en peso",
+        "solo las pilas botón con más de 2 % de mercurio en peso, sin otros límites",
+        "las de automoción con contenido de zinc o cobre, aunque no lleven plomo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 16, apartado 3: se marcan con Hg, Cd o Pb las pilas, acumuladores y pilas botón que superen esos porcentajes en peso del metal correspondiente.",
+      "src": "e11 RD 106/2008 art. 16.3"
+    },
+    {
+      "id": "e11-q14",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué fuentes propias de energía admite la ITC-BT-28 para alimentar los servicios de seguridad?",
+      "o": [
+        "paneles solares sin baterías ni regulador de carga",
+        "pilas botón de uso doméstico conectadas en serie",
+        "baterías de acumuladores, aparatos autónomos o grupos electrógenos",
+        "un transformador conectado a la red general del edificio, sin batería alguna"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-28, apartado 2.2: fuente propia de energía es la constituida por baterías de acumuladores, aparatos autónomos o grupos electrógenos.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.2"
+    },
+    {
+      "id": "e11-q15",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según el RD 106/2008, los fabricantes de aparatos que llevan pilas o acumuladores deben diseñarlos para que:",
+      "o": [
+        "Las pilas vayan soldadas al aparato para evitar robos y pérdidas.",
+        "Un profesional cualificado e independiente del fabricante pueda extraerlas siempre, aunque no se entreguen instrucciones de extracción.",
+        "Las pilas se puedan extraer con facilidad, salvo por razones de seguridad, rendimiento, médicas o de integridad de datos.",
+        "Solo el servicio técnico del fabricante pueda abrir el compartimento."
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 17.1: los fabricantes deben diseñar los aparatos para que las pilas o acumuladores se extraigan con facilidad, salvo que la continuidad de la alimentación sea necesaria por seguridad, rendimiento, orden médico o integridad de datos y exija una conexión permanente.",
+      "src": "e11 RD 106/2008 art. 17.1"
+    },
+    {
+      "id": "e11-q16",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Cuánto tiempo mínimo debe poder funcionar el alumbrado de evacuación al fallar la alimentación normal?",
+      "o": [
+        "como mínimo quince minutos",
+        "como mínimo treinta segundos",
+        "como mínimo dos horas",
+        "como mínimo una hora"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-28, apartado 3.1.1: el alumbrado de evacuación debe poder funcionar como mínimo durante una hora, proporcionando la iluminancia prevista.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.1"
+    },
+    {
+      "id": "e11-q17",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según la ITC-BT-28, ¿en cuánto tiempo máximo debe estar disponible la alimentación automática con corte muy breve?",
+      "o": [
+        "0,15 segundos",
+        "0,5 segundos como máximo",
+        "15 segundos como máximo",
+        "más de 15 segundos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-28, apartado 2: con corte muy breve, la alimentación automática está disponible en 0,15 segundos como máximo; con corte breve, en 0,5 segundos.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 (corte)"
+    },
+    {
+      "id": "e11-q18",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según la ITC-BT-28, ¿qué alimentación debe tener el alumbrado de emergencia?",
+      "o": [
+        "manual, con puesta en servicio por un operador",
+        "automática, con corte largo de más de 15 segundos",
+        "automática, con corte breve",
+        "sin corte, alimentada siempre por la red normal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-28, apartado 3: la alimentación del alumbrado de emergencia será automática con corte breve.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3"
+    },
+    {
+      "id": "e11-q19",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según la ITC-BT-28, ¿desde qué ocupación de un recinto de pública concurrencia es obligatorio el alumbrado de seguridad?",
+      "o": [
+        "ocupación mayor de 50 personas",
+        "ocupación mayor de 300 personas",
+        "ocupación mayor de 100 personas",
+        "ocupación mayor de 500 personas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-28, apartado 3.3.1, letra a): es obligatorio en todos los recintos cuya ocupación sea mayor de 100 personas.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.3.1"
+    },
+    {
+      "id": "e11-q20",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según la ITC-BT-28, ¿desde qué ocupación prevista deben disponer de suministro de socorro los locales de reunión, trabajo y usos sanitarios?",
+      "o": [
+        "más de 100 personas",
+        "más de 50 personas",
+        "más de 500 personas",
+        "más de 300 personas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-28, apartado 2.3: los locales de reunión, trabajo y usos sanitarios con ocupación prevista de más de 300 personas deben disponer de suministro de socorro.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.3"
+    },
+    {
+      "id": "e11-q21",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Cuántas celdas de plomo-ácido de unos 2 V hay que conectar en serie para obtener un bloque de 12 V?",
+      "o": [
+        "tres celdas en serie",
+        "seis celdas en serie",
+        "doce celdas en paralelo",
+        "cuatro celdas en serie"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Las baterías de 12 V se obtienen conectando elementos en serie (NTP 617). Cada celda de plomo-ácido ronda los 2 V (UCO Tema 6: 2,15 V cargada y 1,98 V descargada), así que 6 × 2 V = 12 V.",
+      "src": "e11 NTP 617 introduccion"
+    },
+    {
+      "id": "e11-q22",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "En una batería de plomo-ácido abierta, ¿qué indica una densidad del electrolito muy inferior a la de referencia?",
+      "o": [
+        "que el electrolito está limpio y el nivel es correcto",
+        "que la batería está descargada y hay que reponer carga",
+        "que el electrolito tiene exceso de ácido y hay que diluirlo",
+        "que el vaso está lleno y la batería trabaja en flotación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La densidad depende de la concentración de ácido: con la batería cargada ronda 1,27–1,30 kg/L y baja al descargarse (UCO Tema 6, apartado e, electrolito). Una densidad muy baja indica batería descargada.",
+      "src": "e11 UCO Tema 6 Acumuladores 6.1.1"
+    },
+    {
+      "id": "e11-q23",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué debe tener el suelo de un local de carga de baterías?",
+      "o": [
+        "de madera, con cámara de aire ventilada bajo el suelo",
+        "impermeable, resistente a ácidos y con pendiente para derrames",
+        "de moqueta antiestática para evitar cualquier chispa",
+        "de hormigón pulido, sin pendiente, para limpiarlo con agua"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ficha FD-113 (resumen de la NTP 617) pide un suelo impermeable, resistente a ácidos y con pendiente para eliminar los derrames de ácido. Los materiales de construcción deben ser incombustibles.",
+      "src": "e11 FD-113 locales de carga"
+    },
+    {
+      "id": "e11-q24",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿En qué momento se genera más gas hidrógeno al cargar una batería de plomo-ácido?",
+      "o": [
+        "durante la descarga profunda y con baja temperatura",
+        "al final de la carga y, sobre todo, si la batería se sobrecarga",
+        "durante el reposo, con la batería desconectada",
+        "al principio de la carga, cuando la corriente es máxima"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ficha FD-113 (resumen de la NTP 617) indica que el gas se genera débilmente al inicio de la carga o en reposo, y que aumenta hacia el final de la carga, sobre todo si la batería se sobrecarga.",
+      "src": "e11 FD-113 hidrogeno"
+    },
+    {
+      "id": "e11-q25",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué concentración de hidrógeno en el aire marca el límite inferior de explosividad en un local de carga de baterías?",
+      "o": [
+        "20 % en volumen de aire",
+        "1 % en volumen de aire",
+        "4 % en volumen de aire",
+        "10 % en volumen de aire"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ficha FD-113 (resumen de la NTP 617) fija el límite inferior de explosividad del hidrógeno en el 4 % en volumen de aire, y el superior en el 79 %. Hay que evitar llegar al inferior en los locales de carga.",
+      "src": "e11 FD-113 hidrogeno"
+    },
+    {
+      "id": "e11-q26",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Al terminar la carga de una batería, ¿qué se desconecta primero?",
+      "o": [
+        "los conectores de la batería",
+        "el cargador de la corriente eléctrica",
+        "los tapones de ventilación de los vasos",
+        "las pinzas de cocodrilo del cargador"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Según la ficha FD-113 (resumen de la NTP 617), primero se desconecta el cargador de la red, después los conectores de la batería y, por último, se vuelven a colocar los tapones si se quitaron.",
+      "src": "e11 FD-113 modo de carga"
+    },
+    {
+      "id": "e11-q27",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué caracteriza a una batería VRLA de tipo AGM frente a una de plomo-ácido abierta?",
+      "o": [
+        "el electrolito va retenido en un fieltro de fibra de vidrio",
+        "necesita respiraderos en cada vaso y solo va en vertical",
+        "el electrolito es líquido y se rellena con agua destilada cada mes",
+        "las placas son de níquel-cadmio y admiten más descargas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "AGM son las siglas de «Absorbed Glass Mat»: el electrolito queda absorbido en una esterilla de fibra de vidrio. Es una VRLA, batería de plomo-ácido sellada y regulada por válvula (glosario del trabajo de la Universidad de Valladolid).",
+      "src": "e11 UVa Tecnologias de Baterias 3.3.2"
+    },
+    {
+      "id": "e11-q28",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "En un SAI off-line, ¿cómo se alimenta la carga mientras la red es correcta?",
+      "o": [
+        "siempre a través del inversor, con doble conversión",
+        "directamente de la red, y el inversor entra al fallar",
+        "a través del rectificador y del bus de continua",
+        "de la batería, que se recarga en los huecos de onda"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En el SAI off-line la corriente de red pasa a los equipos sin filtrar, y la batería entra casi instantáneamente cuando se detecta un corte (trabajo de la Universidad de Valladolid, apartado 3.3.2).",
+      "src": "e11 UVa Tecnologias de Baterias 3.3.2"
+    },
+    {
+      "id": "e11-q29",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué elemento incorpora un SAI interactivo para corregir variaciones de tensión sin descargar la batería?",
+      "o": [
+        "un grupo electrógeno integrado en el armario",
+        "un regulador automático de tensión (AVR)",
+        "un banco de condensadores conmutado por tiristores",
+        "un rectificador y un inversor en doble conversión"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El SAI interactivo lleva un AVR integrado que regula la tensión (efecto buck/boost) ante fluctuaciones de la red de ±15 %, sin que entren a funcionar las baterías (trabajo de la Universidad de Valladolid, apartado 3.3.2).",
+      "src": "e11 UVa Tecnologias de Baterias 3.3.2"
+    },
+    {
+      "id": "e11-q30",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "En la clasificación IEC 62040-3, ¿qué significan las siglas VFI de un SAI?",
+      "o": [
+        "tensión de salida independiente y frecuencia tomada de la red",
+        "tensión y frecuencia de salida independientes de la entrada",
+        "tensión y frecuencia de salida tomadas de la red de entrada",
+        "tensión de salida tomada de la red y frecuencia independiente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "VFI: tensión y frecuencia de salida independientes de la entrada. Es el SAI de doble conversión (on-line): la carga se alimenta siempre desde el inversor. Según la guía comercial, VFD es el off-line y VI el interactivo.",
+      "src": "e11 Winercon clasificacion IEC 62040-3"
+    },
+    {
+      "id": "e11-q31",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Cuándo pasa un SAI a alimentar la carga por el bypass estático?",
+      "o": [
+        "ante sobrecarga, cortocircuito o fallo del inversor",
+        "cuando la batería llega al final de su vida útil",
+        "al abrir el interruptor de bypass manual",
+        "cuando la red recupera la tensión tras el corte"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Si el ondulador no puede mantener la tensión para las cargas por sobrecargas, cortocircuitos, límite de corriente o fallos, el bypass estático alimenta la carga directamente desde la red (manual del SAI SLC CUBE3+).",
+      "src": "e11 Salicru manual SLC CUBE3+"
+    },
+    {
+      "id": "e11-q32",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "Según el manual del SAI SLC CUBE3+, ¿cuántas unidades pueden conectarse en paralelo como máximo?",
+      "o": [
+        "hasta cuatro unidades del mismo modelo",
+        "hasta dos unidades de modelos distintos",
+        "hasta diez unidades, sin importar el modelo",
+        "una sola unidad, porque el paralelo no está permitido"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El manual indica que se pueden conectar en paralelo hasta cuatro unidades, siempre del mismo modelo (misma configuración, tensión, potencia y frecuencia), sin hardware adicional.",
+      "src": "e11 Salicru manual SLC CUBE3+"
+    },
+    {
+      "id": "e11-q33",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "¿Qué ocurre con la estabilidad de la salida en el modo Smart ECO del SAI SLC CUBE3+?",
+      "o": [
+        "es idéntica a la del modo On Line, en todos los casos y sin excepción",
+        "no asegura estabilidad perfecta de tensión, frecuencia u onda",
+        "entrega siempre onda cuadrada para ahorrar energía",
+        "corta la salida cada vez que el modo se activa"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En Smart ECO la estabilidad depende de la línea de bypass estático y de sus márgenes programados, por eso no se garantiza igual que en On Line. Este modo viene desactivado de fábrica.",
+      "src": "e11 Salicru manual SLC CUBE3+"
+    },
+    {
+      "id": "e11-q34",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "En un SAI con red presente, ¿qué alimenta el rectificador?",
+      "o": [
+        "el inversor y el cargador de baterías",
+        "solo la carga de salida, sin pasar por el bus de continua",
+        "directamente el bypass estático",
+        "la red de comunicaciones Ethernet"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Con red presente, el rectificador convierte la tensión de entrada en continua, y esa continua alimenta el inversor y el cargador de baterías (manual del SAI SLC CUBE3+).",
+      "src": "e11 Salicru manual SLC CUBE3+"
+    },
+    {
+      "id": "e11-q35",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "q": "En modo Smart ECO, ¿cuánto puede tardar el SAI en detectar que los parámetros de la red salen de su margen?",
+      "o": [
+        "hasta 3 milisegundos",
+        "hasta 3 segundos",
+        "hasta 30 milisegundos",
+        "hasta 3 minutos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El manual indica que la detección de esos parámetros puede tardar hasta 3 ms; por eso el modo Smart ECO debe valorarse según el nivel de protección que requieran las cargas.",
+      "src": "e11 Salicru manual SLC CUBE3+"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e11-guia",
+      "title": "Especifico 11",
+      "d": "ESP",
+      "t": "Especifico 11",
+      "md": "Este tema cubre las pilas y acumuladores (Real Decreto 106/2008) y la alimentación de los servicios de seguridad (ITC-BT-28 del Reglamento electrotécnico para baja tensión).\nPila: elemento primario, no recargable. Acumulador: elemento secundario, recargable. Batería: conjunto de pilas o acumuladores conectados entre sí, en una carcasa cerrada (artículo 3).\nPila botón: pequeña, redonda, con diámetro mayor que su altura. Pila estándar: menos de 1 kg, no botón, para gran consumo o uso profesional.\nPortátil: precintada y transportable en la mano. Automoción: arranque, encendido o alumbrado de vehículos. Industrial: uso profesional o vehículos eléctricos (artículo 3).\nSe prohíbe el mercurio por encima de 0,0005 % en todas las pilas y el cadmio por encima de 0,002 % en las portátiles (artículo 4.3).\nMarcado químico Hg, Cd o Pb si se superan 0,0005 %, 0,002 % o 0,004 % en peso (artículo 16.3).\nEl usuario entrega las pilas usadas sin coste en puntos de recogida selectiva o en establecimientos de distribuidores o vendedores (artículos 10.1 y 21).\nITC-BT-28: fuentes propias de energía son baterías de acumuladores, aparatos autónomos o grupos electrógenos; entran con falta de tensión o por debajo del 70 % del valor nominal (apartado 2.2).\nCorte muy breve: 0,15 s como máximo; corte breve: 0,5 s; corte mediano: 15 s (apartado 2).\nEl alumbrado de emergencia es automático con corte breve y el de evacuación dura como mínimo una hora (apartado 3).\nAlumbrado de seguridad en recintos de más de 100 personas y suministro de socorro con más de 300 (apartados 2.3 y 3.3.1).\nCelda de plomo-ácido: unos 2 V; un bloque de 12 V lleva seis celdas en serie y la capacidad se mide en amperios-hora (Ah).\nLa densidad del electrolito baja al descargarse la batería y sube al cargarla; por eso sirve para estimar el estado de carga de los vasos abiertos.\nLos gases salen sobre todo al final de la carga y en la sobrecarga. El hidrógeno tiene su límite inferior de explosividad en el 4 % en volumen y el superior en el 79 %: hay que ventilar y evitar llamas (NTP 617).\nAl terminar la carga se desconecta primero el cargador de la red, después los conectores de la batería (ficha FD-113).\nLocales de carga: suelo impermeable, resistente a ácidos y con pendiente; materiales incombustibles y ventilación adecuada (ficha FD-113).\nVRLA: electrolito inmovilizado y batería sellada con válvula. AGM es la variante con fibra de vidrio (glosario del trabajo de la Universidad de Valladolid).\nSAI: off-line (red directa sin filtrar, la batería entra al fallar), interactivo (AVR, regula la tensión sin usar la batería) y doble conversión (VFI, carga siempre desde el inversor).\nBypass estático: si el ondulador no puede mantener la tensión por sobrecarga, cortocircuito, límite de corriente o fallo, alimenta la carga directamente desde la red.\nParalelo: hasta cuatro SAI del mismo modelo, sin hardware adicional. Smart ECO: no asegura estabilidad perfecta y la detección puede tardar hasta 3 ms (manual del fabricante)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Diferencia entre pila y acumulador",
+      "ans": "la pila no es recargable y el acumulador es recargable",
+      "trap": "Ambos son fuentes de energía eléctrica obtenidas de energía química."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Pila con forma redonda para audífonos o relojes",
+      "ans": "pila botón",
+      "trap": "La pila estándar pesa menos de 1 kg y no es botón."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Límite de cadmio en pilas y acumuladores portátiles",
+      "ans": "más de 0,002 % de cadmio en peso",
+      "trap": "El límite del mercurio es 0,0005 %, no 0,002 %."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Cuándo marcar el símbolo químico Hg, Cd o Pb",
+      "ans": "si se superan 0,0005 % de mercurio, 0,002 % de cadmio o 0,004 % de plomo",
+      "trap": "El contenedor con cruz no es el símbolo químico del metal."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Fuente propia de energía de los servicios de seguridad",
+      "ans": "baterías de acumuladores, aparatos autónomos o grupos electrógenos",
+      "trap": "Las baterías de arranque de vehículos no cumplen en general estas prescripciones."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Puesta en funcionamiento de la fuente propia de energía",
+      "ans": "falta de tensión o caída por debajo del 70 % del valor nominal",
+      "trap": "No espera a caer al 50 %."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Duración mínima del alumbrado de evacuación",
+      "ans": "como mínimo una hora",
+      "trap": "No basta con quince minutos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Tensión de una celda de plomo-ácido",
+      "ans": "unos 2 V; seis celdas forman un bloque de 12 V",
+      "trap": "La capacidad se mide en Ah, no en voltios."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Qué indica una densidad baja del electrolito",
+      "ans": "batería descargada",
+      "trap": "No es exceso de ácido: al descargarse el ácido se consume."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Límite inferior de explosividad del hidrógeno",
+      "ans": "4 % en volumen en aire",
+      "trap": "El rango explosivo llega hasta el 79 %, no solo el 4 %."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 11",
+      "cue": "Clasificación EN 62040-3 del SAI de doble conversión",
+      "ans": "VFI: tensión y frecuencia independientes",
+      "trap": "VI es la línea interactiva y VFD la de espera pasiva."
+    }
+  ]
+}

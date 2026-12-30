@@ -1,0 +1,669 @@
+{
+  "sources": {
+    "Real Decreto 346/2011, título del reglamento ICT": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "título y artículo único"
+    },
+    "Orden ITC/1644/2011, artículo 1 Objeto y definiciones": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 1"
+    },
+    "Orden ITC/1644/2011, artículo 2 Proyecto técnico": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 2"
+    },
+    "Orden ITC/1644/2011, artículo 3 Proceso de consulta": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 3"
+    },
+    "Orden ITC/1644/2011, artículo 4 Entidades de verificación": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 4"
+    },
+    "Orden ITC/1644/2011, artículo 6 Ejecución del proyecto técnico": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 6"
+    },
+    "Orden ITC/1644/2011, artículo 7 Manual de usuario": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículo 7"
+    },
+    "Orden ITC/1644/2011, anexo V Protocolo de pruebas": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "anexo V"
+    },
+    "Real Decreto 346/2011, artículo 2 Definiciones": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "artículo 2.1 a) y b)"
+    },
+    "Real Decreto 346/2011, anexo III red de dispersión": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 3, Distribución interior de la edificación"
+    },
+    "Orden ITC/1644/2011, anexo VI Manual de usuario": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "anexo VI"
+    },
+    "Orden ITC/1644/2011, artículos 1.2.c y 3.3": {
+      "name": "Orden ITC/1644/2011, de 10 de junio, que desarrolla el Reglamento de ICT (RD 346/2011)",
+      "apartado": "artículos 1.2.c y 3.3"
+    },
+    "Real Decreto 346/2011, anexo III topología de la ICT": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo III arqueta de entrada": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo III recinto único RITU": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 4.5.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo III canalización externa": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 5.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo III dimensiones de los recintos": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo III, apartado 5.5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo II previsión de demanda de fibra óptica": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo II, apartado 3.1.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo I niveles de calidad en toma": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo I, apartado 4.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, anexo I red interior de usuario": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "anexo I, apartado 3.5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    },
+    "Real Decreto 346/2011, artículo 5.4 retirada de cableado": {
+      "name": "Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones",
+      "apartado": "artículo 5.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834"
+    }
+  },
+  "questions": [
+    {
+      "id": "e05-q01",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué real decreto aprobó el Reglamento regulador de las infraestructuras comunes de telecomunicaciones (ICT)?",
+      "o": [
+        "el Real Decreto 346/2011, de 11 de marzo",
+        "el Real Decreto 842/2002, de 2 de agosto",
+        "el Real Decreto 1644/2011, de 10 de junio",
+        "el Real Decreto 1/1998, de 27 de febrero"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Reglamento de ICT se aprobó por el Real Decreto 346/2011, de 11 de marzo. La Orden ITC/1644/2011 lo desarrolla y cita ese real decreto en todo su texto.",
+      "src": "Real Decreto 346/2011, título del reglamento ICT"
+    },
+    {
+      "id": "e05-q02",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué orden ministerial desarrolla el Reglamento de infraestructuras comunes de telecomunicaciones?",
+      "o": [
+        "la Orden ITC/346/2011, de 11 de marzo",
+        "la Orden ITC/1644/2002, de 10 de junio",
+        "la Orden ITC/1072/2019, de 3 de octubre",
+        "la Orden ITC/1644/2011, de 10 de junio"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La Orden ITC/1644/2011, de 10 de junio, publicada en el BOE de 16 de junio de 2011, desarrolla el Reglamento aprobado por el RD 346/2011.",
+      "src": "Orden ITC/1644/2011, artículo 1 Objeto y definiciones"
+    },
+    {
+      "id": "e05-q03",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cuál de estas materias regula la Orden ITC/1644/2011?",
+      "o": [
+        "las tarifas de los servicios de telefonía fija y banda ancha",
+        "el contenido del proyecto técnico de la ICT y el manual de usuario",
+        "el régimen de licencias de los operadores de cable locales",
+        "la potencia y el aislamiento de los cuadros eléctricos del edificio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La orden aprueba el contenido del proyecto técnico, regula la consulta a operadores, la verificación de proyectos, las obligaciones del director de obra, los modelos de acta y certificados y el manual de usuario.",
+      "src": "Orden ITC/1644/2011, artículo 1 Objeto y definiciones"
+    },
+    {
+      "id": "e05-q04",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Quién es el proyectista de la ICT según la Orden ITC/1644/2011?",
+      "o": [
+        "el técnico del operador que conecta la fibra en el recinto",
+        "el arquitecto municipal que concede la licencia de obras del edificio",
+        "el profesional que designa el promotor con la titulación exigida",
+        "el instalador que ejecuta la obra y firma el boletín eléctrico"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1.2.a define al proyectista como el profesional encargado por el promotor para el diseño de la ICT, con la titulación del artículo 3 del Real Decreto-ley 1/1998.",
+      "src": "Orden ITC/1644/2011, artículo 1 Objeto y definiciones"
+    },
+    {
+      "id": "e05-q05",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué es el director de obra de la ICT?",
+      "o": [
+        "el agente de la dirección facultativa que dirige la obra de la ICT",
+        "el presidente de la comunidad que contrata la instalación",
+        "el técnico del ayuntamiento que revisa el proyecto técnico",
+        "el operador que despliega la red hasta la arqueta de entrada"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1.2.b lo define como el agente que, formando parte de la dirección facultativa, dirige el desarrollo de la obra en los aspectos técnicos conforme al proyecto.",
+      "src": "Orden ITC/1644/2011, artículo 1 Objeto y definiciones"
+    },
+    {
+      "id": "e05-q06",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cómo se incorporan los operadores al proceso de consulta e intercambio de información?",
+      "o": [
+        "de forma voluntaria, mediante convenio con la Administración",
+        "de forma automática, al publicarse la licencia de obras",
+        "de forma obligatoria, si tienen red en la zona del edificio",
+        "de forma subsidiaria, si lo pide la comunidad de vecinos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1.2.c define a los operadores con red como los que despliegan red hasta las edificaciones y se adhieren de forma voluntaria al proceso de consulta. El artículo 3.3 exige para ello suscribir un convenio con la Administración.",
+      "src": "Orden ITC/1644/2011, artículos 1.2.c y 3.3"
+    },
+    {
+      "id": "e05-q07",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Quién elabora y firma el proyecto técnico de la ICT?",
+      "o": [
+        "la empresa instaladora, en coordinación con el operador de la zona",
+        "la entidad de verificación, en coordinación con el ayuntamiento",
+        "el director de obra, en coordinación con el promotor del edificio",
+        "el proyectista de la ICT, en coordinación con el autor del proyecto de edificación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 2.1 exige que el proyecto técnico lo elabore y firme el proyectista de la ICT, que en todo caso actúa en coordinación con el autor del proyecto de edificación.",
+      "src": "Orden ITC/1644/2011, artículo 2 Proyecto técnico"
+    },
+    {
+      "id": "e05-q08",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cuándo se presume que el proyecto técnico de la ICT cumple la normativa aplicable?",
+      "o": [
+        "cuando lo ha firmado el director de obra de la ICT",
+        "cuando lo ha verificado una entidad que cumple el artículo 4 de la orden",
+        "cuando lo ha informado el operador de telecomunicaciones de la zona",
+        "cuando lo ha aprobado la comunidad de propietarios"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 2.1 presume el cumplimiento cuando el proyecto ha sido verificado por una entidad que cumpla los requisitos del artículo 4 de la orden.",
+      "src": "Orden ITC/1644/2011, artículo 2 Proyecto técnico"
+    },
+    {
+      "id": "e05-q09",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué organismo concede las acreditaciones a las entidades de verificación de proyectos de ICT?",
+      "o": [
+        "la Entidad Nacional de Acreditación (ENAC)",
+        "la Secretaría de Estado de Telecomunicaciones e Infraestructuras",
+        "la Comisión Nacional de los Mercados y la Competencia",
+        "el Instituto para la Diversificación y Ahorro de la Energía"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.1 dispone que la Entidad Nacional de Acreditación (ENAC) concede las acreditaciones a las entidades de verificación de proyectos técnicos de ICT.",
+      "src": "Orden ITC/1644/2011, artículo 4 Entidades de verificación"
+    },
+    {
+      "id": "e05-q10",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué cuantía mínima debe cubrir el seguro de responsabilidad civil de una entidad de verificación?",
+      "o": [
+        "300.000 euros por los daños de su actividad",
+        "150.000 euros por los daños de su actividad",
+        "600.000 euros por los daños de su actividad",
+        "500.000 euros por los daños de su actividad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 4.2.d exige un seguro de responsabilidad civil que cubra los daños derivados de la verificación de proyectos de ICT por una cuantía mínima de 500.000 euros.",
+      "src": "Orden ITC/1644/2011, artículo 4 Entidades de verificación"
+    },
+    {
+      "id": "e05-q11",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Entre quiénes se establece el proceso de consulta e intercambio de información?",
+      "o": [
+        "entre los instaladores de telecomunicación y los usuarios finales",
+        "entre los proyectistas de ICT y los operadores con red en la zona",
+        "entre las entidades de verificación y los colegios profesionales",
+        "entre los promotores de la obra y los ayuntamientos afectados"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3 establece el proceso entre los proyectistas de las ICT y los operadores de telecomunicaciones con red presente o prevista en la zona donde se va a construir.",
+      "src": "Orden ITC/1644/2011, artículo 3 Proceso de consulta"
+    },
+    {
+      "id": "e05-q12",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cuándo se realiza el replanteo de la obra de la ICT y quién lo firma?",
+      "o": [
+        "al final de los trabajos, firmado por el autor y por el promotor",
+        "al final de los trabajos, firmado por el director y el operador",
+        "al inicio de los trabajos, firmado por su autor y el promotor",
+        "al inicio de los trabajos, firmado por el autor y el instalador"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 6.1 encarga el replanteo al inicio de los trabajos y exige un acta firmada por su autor y por el promotor de la edificación, con declaración de validez del proyecto.",
+      "src": "Orden ITC/1644/2011, artículo 6 Ejecución del proyecto técnico"
+    },
+    {
+      "id": "e05-q13",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿En qué plazo se presenta la copia del acta de replanteo en el registro electrónico?",
+      "o": [
+        "en 30 días naturales desde la firma del acta",
+        "en 15 días naturales desde la firma del acta",
+        "en 10 días naturales desde la firma del acta",
+        "en 20 días naturales desde la firma del acta"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.1 exige presentar una copia del acta de replanteo de forma electrónica en un plazo no superior a 15 días naturales a partir de la fecha de su firma.",
+      "src": "Orden ITC/1644/2011, artículo 6 Ejecución del proyecto técnico"
+    },
+    {
+      "id": "e05-q14",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué umbral en la variación del número de puntos de acceso a usuarios obliga a redactar un proyecto técnico modificado de la ICT?",
+      "o": [
+        "más del 3 %",
+        "más del 20 %",
+        "más del 50 %",
+        "más del 12 %"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 6.2 exige proyecto modificado cuando aumentan o disminuyen más del 12 % los puntos de acceso a usuarios, entre otros supuestos.",
+      "src": "Orden ITC/1644/2011, artículo 6 Ejecución del proyecto técnico"
+    },
+    {
+      "id": "e05-q15",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué umbral de ocupación del ancho de banda de un cable de distribución por nuevos canales de TV obliga a modificar el proyecto ICT?",
+      "o": [
+        "más del 12 % del ancho de banda de cualquier cable",
+        "más del 3 % del ancho de banda de cualquier cable",
+        "más del 6 % del ancho de banda de cualquier cable",
+        "más del 1 % del ancho de banda de cualquier cable"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.2.c exige proyecto modificado cuando la incorporación de nuevos canales de televisión supone una ocupación superior al 3 % del ancho de banda de cualquiera de los cables de distribución.",
+      "src": "Orden ITC/1644/2011, artículo 6 Ejecución del proyecto técnico"
+    },
+    {
+      "id": "e05-q16",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Quién entrega a la propiedad el manual de usuario de la ICT ejecutada?",
+      "o": [
+        "el promotor o, en su defecto, el ayuntamiento del municipio",
+        "el director de obra o, en su defecto, la empresa instaladora",
+        "el operador o, en su defecto, la comunidad de propietarios",
+        "el proyectista o, en su defecto, la entidad de verificación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 7 encarga la entrega del manual de usuario, ajustado al anexo VI, al director de obra de la ICT o, en su defecto, a la empresa instaladora de telecomunicaciones.",
+      "src": "Orden ITC/1644/2011, artículo 7 Manual de usuario"
+    },
+    {
+      "id": "e05-q17",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cómo debe estar redactado el manual de usuario de una ICT según el anexo VI?",
+      "o": [
+        "en lenguaje asequible y con el pliego de condiciones del proyecto",
+        "en lenguaje técnico y con los planos de planta del edificio",
+        "en lenguaje asequible y con descripciones visuales, como croquis o fotografías",
+        "en lenguaje técnico y con los cálculos de atenuación de la red"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo VI pide un lenguaje adaptado y asequible para el usuario no experto, con descripciones visuales que pueden incluir croquis, dibujos y fotografías.",
+      "src": "Orden ITC/1644/2011, anexo VI Manual de usuario"
+    },
+    {
+      "id": "e05-q18",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué modelo de documento recoge el anexo V de la Orden ITC/1644/2011?",
+      "o": [
+        "la certificación de fin de obra de la ICT",
+        "el acta de replanteo de la obra de la ICT",
+        "el manual de usuario de la instalación ejecutada",
+        "el protocolo de pruebas para una ICT"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo V de la orden es el protocolo de pruebas para una ICT. El anexo III es el modelo de acta de replanteo, y el anexo IV, los modelos de certificación de fin de obra.",
+      "src": "Orden ITC/1644/2011, anexo V Protocolo de pruebas"
+    },
+    {
+      "id": "e05-q19",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "Según el Reglamento ICT, ¿cuál es una de las funciones mínimas que debe cumplir una infraestructura común de telecomunicaciones?",
+      "o": [
+        "el suministro de agua caliente y calefacción de las viviendas",
+        "la producción de energía eléctrica para las zonas comunes",
+        "la captación y adaptación de señales de radiodifusión sonora y televisión",
+        "el control de accesos y alarmas de seguridad del portal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 2.1 del Reglamento ICT fija como funciones mínimas la captación y adaptación de señales de radiodifusión sonora y televisión, con su distribución hasta los puntos de conexión de las viviendas, y el acceso a la telefonía disponible al público y a la banda ancha.",
+      "src": "Real Decreto 346/2011, artículo 2 Definiciones"
+    },
+    {
+      "id": "e05-q20",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué red de la ICT lleva las señales de los distintos servicios dentro de cada planta hasta los PAU?",
+      "o": [
+        "la red de dispersión de cada planta",
+        "la canalización principal de la edificación",
+        "la canalización externa de la edificación",
+        "la red interior de usuario de cada vivienda"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo III, apartado 3, atribuye esa función a la red de dispersión. Los registros secundarios y la canalización secundaria son parte de la infraestructura que la soporta.",
+      "src": "Real Decreto 346/2011, anexo III red de dispersión"
+    },
+    {
+      "id": "e05-q21",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "En una ICT, ¿cómo se denomina el punto donde se unen las redes de alimentación de los operadores con la red de distribución del edificio?",
+      "o": [
+        "el punto de acceso al usuario, dentro del registro de terminación",
+        "el punto de distribución, dentro de los registros secundarios de planta",
+        "el punto de interconexión, dentro del recinto de telecomunicaciones",
+        "la base de acceso terminal, dentro de los registros de toma"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo III, apartado 3, sitúa el punto de interconexión o de terminación de red en el interior de los recintos de telecomunicaciones, donde las redes de los operadores se unen a la red de distribución de la ICT.",
+      "src": "Real Decreto 346/2011, anexo III topología de la ICT"
+    },
+    {
+      "id": "e05-q22",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Dónde se encuentra habitualmente el punto de distribución de la ICT?",
+      "o": [
+        "en el interior de los registros de toma",
+        "en el interior de los registros de enlace",
+        "en el interior de la arqueta de entrada",
+        "en el interior de los registros secundarios"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El punto de distribución une la red de distribución con la de dispersión y suele alojarse en los registros secundarios, según el anexo III, apartado 3.",
+      "src": "Real Decreto 346/2011, anexo III topología de la ICT"
+    },
+    {
+      "id": "e05-q23",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Qué dimensiones interiores mínimas tiene la arqueta de entrada de un edificio de hasta 20 PAU?",
+      "o": [
+        "800 x 700 x 820 mm",
+        "600 x 600 x 800 mm",
+        "400 x 600 x 300 mm",
+        "400 x 400 x 600 mm"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla del anexo III, apartado 5.1, fija 400 x 400 x 600 mm hasta 20 PAU; las medidas mayores corresponden a edificios con más puntos de acceso.",
+      "src": "Real Decreto 346/2011, anexo III arqueta de entrada"
+    },
+    {
+      "id": "e05-q24",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "Según el anexo III, 4.5.3.i del RD 346/2011, ¿cuáles son los límites exactos para construir un RITU, no ampliado, en un edificio o conjunto inmobiliario, sin considerar el supuesto específico de conjuntos de viviendas unifamiliares?",
+      "o": [
+        "en edificios de cualquier altura con 30 PAU como máximo",
+        "en edificios de hasta cinco alturas y planta baja con 20 PAU como máximo",
+        "en edificios de hasta tres alturas y planta baja con 16 PAU como máximo",
+        "en edificios de hasta tres alturas y planta baja con 30 PAU como máximo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo III, apartado 4.5.3, admite el RITU en edificios de hasta tres alturas más planta baja y 16 PAU, además de los conjuntos de viviendas unifamiliares.",
+      "src": "Real Decreto 346/2011, anexo III recinto único RITU"
+    },
+    {
+      "id": "e05-q25",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cuántos tubos y de qué diámetro exterior como mínimo lleva la canalización externa de un edificio de 5 a 20 PAU?",
+      "o": [
+        "tres tubos de 63 mm de diámetro exterior",
+        "cuatro tubos de 63 mm de diámetro exterior",
+        "cinco tubos de 63 mm de diámetro exterior",
+        "cuatro tubos de 40 mm de diámetro exterior"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo III, apartado 5.2, exige tubos de 63 mm: tres hasta 4 PAU, cuatro de 5 a 20, cinco de 21 a 40 y seis por encima de 40 PAU.",
+      "src": "Real Decreto 346/2011, anexo III canalización externa"
+    },
+    {
+      "id": "e05-q26",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "Según la tabla general del anexo III, sin aplicar las tablas especiales de RITU y RITU-A, ¿qué dimensiones de referencia corresponden al RITI de un edificio de hasta 20 PAU (altura, anchura y profundidad)?",
+      "o": [
+        "2.000 mm de altura, 1.000 mm de anchura y 500 mm de profundidad",
+        "2.000 mm de altura, 1.500 mm de anchura y 500 mm de profundidad",
+        "1.000 mm de altura, 1.000 mm de anchura y 500 mm de profundidad",
+        "2.300 mm de altura, 2.000 mm de anchura y 1.000 mm de profundidad"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla general del apartado 5.5.1 indica 2.000 x 1.000 x 500 mm. Las tablas de RITU y RITU-A son distintas; el proyectista puede variar altura y anchura si conserva la superficie accesible y la profundidad mínima.",
+      "src": "Real Decreto 346/2011, anexo III dimensiones de los recintos"
+    },
+    {
+      "id": "e05-q27",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "Si existen operadores de servicio, ¿cuántas fibras forman cada acometida óptica y cuántas se prevén por vivienda?",
+      "o": [
+        "dos fibras por acometida y una acometida por vivienda",
+        "cuatro fibras por acometida y una acometida por vivienda",
+        "dos fibras por acometida y dos acometidas por vivienda",
+        "una fibra por acometida y dos acometidas por vivienda"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo II, apartado 3.1.4, define cada acometida óptica con dos fibras y prevé una acometida por vivienda cuando hay operadores de servicio.",
+      "src": "Real Decreto 346/2011, anexo II previsión de demanda de fibra óptica"
+    },
+    {
+      "id": "e05-q28",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Entre qué valores debe quedar el nivel de señal de la televisión digital terrestre (COFDM) en cada toma de usuario?",
+      "o": [
+        "entre 47 y 70 dBµV",
+        "entre 30 y 70 dBµV",
+        "entre 57 y 80 dBµV",
+        "entre 40 y 70 dBµV"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla de niveles de calidad del anexo I, apartado 4.5, fija para COFDM-TV una horquilla de 47 a 70 dBµV en la banda de 47 a 694 MHz.",
+      "src": "Real Decreto 346/2011, anexo I niveles de calidad en toma"
+    },
+    {
+      "id": "e05-q29",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "¿Cuántas tomas de televisión debe tener como mínimo una vivienda y en qué estancias se colocan?",
+      "o": [
+        "una por estancia, incluidos baños y trasteros, con un mínimo de tres",
+        "dos en la estancia principal y una en cada uno de los dormitorios",
+        "una por estancia, sin contar baños ni trasteros, con un mínimo de dos",
+        "una por vivienda, situada en el salón o en la estancia principal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo I, apartado 3.5.1, pide una toma por estancia excluyendo baños y trasteros, con un mínimo de dos por vivienda.",
+      "src": "Real Decreto 346/2011, anexo I red interior de usuario"
+    },
+    {
+      "id": "e05-q30",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "q": "Cuando un abonado causa baja, ¿en qué plazo debe el operador retirar el cableado que dejó en la ICT del edificio?",
+      "o": [
+        "en un plazo no superior a 90 días desde el fin del contrato",
+        "en un plazo no superior a 30 días desde el fin del contrato",
+        "en un plazo no superior a 15 días desde el fin del contrato",
+        "en un plazo no superior a 60 días desde el fin del contrato"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 5.4 del reglamento da al operador 30 días desde que termina el contrato; pasado ese plazo, la propiedad puede retirar el cableado o darlo por integrado.",
+      "src": "Real Decreto 346/2011, artículo 5.4 retirada de cableado"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e05-guia",
+      "title": "Especifico 5",
+      "d": "ESP",
+      "t": "Especifico 5",
+      "md": "Este tema cubre las infraestructuras comunes de telecomunicaciones (ICT) en edificios.\nEl Reglamento ICT es el Real Decreto 346/2011, de 11 de marzo, y lo desarrolla la Orden ITC/1644/2011, de 10 de junio.\nLa orden regula el proyecto técnico, la consulta a operadores, la verificación y el manual de usuario.\nEl proyectista lo designa el promotor con la titulación del Real Decreto-ley 1/1998, y el director de obra dirige la ejecución.\nLos operadores con red se adhieren de forma voluntaria, mediante convenio con la Administración, al proceso de consulta.\nEl proyecto técnico lo firma el proyectista en coordinación con el autor del proyecto de edificación.\nENAC acredita a las entidades de verificación, que deben tener un seguro de 500.000 euros.\nAl inicio de la obra se firma el acta de replanteo, que se presenta en 15 días naturales.\nHace falta proyecto modificado si los puntos de acceso cambian más del 12 % o los nuevos canales de TV ocupan más del 3 % del ancho de banda de algún cable.\nEl manual de usuario se entrega al terminar la obra y debe estar en lenguaje asequible.\nLa ICT capta y adapta señales de radio y TV y da acceso a telefonía y banda ancha; la red de dispersión lleva las señales de cada planta hasta los PAU.\nLa ICT se ordena en alimentación, distribución, dispersión e interior de usuario, con puntos de interconexión, distribución, PAU y BAT.\nLa arqueta de entrada mide 400 x 400 x 600 mm hasta 20 PAU y la canalización externa usa tubos de 63 mm.\nLos recintos RITI y RITS se pueden sustituir por un RITU en edificios de hasta tres alturas y planta baja con 16 PAU como máximo.\nLa tabla general del RITI hasta 20 PAU indica 2.000 x 1.000 x 500 mm, con reglas especiales para RITU y RITU-A y su ventilación renueva el aire dos veces por hora.\nCada acometida de fibra lleva dos fibras y, si existen operadores de servicio, se prevé una por vivienda.\nEn la toma, la TDT COFDM debe llegar entre 47 y 70 dBµV, y cada vivienda tiene una toma por estancia, sin baños ni trasteros, con un mínimo de dos.\nSi un abonado causa baja, el operador retira su cableado en un plazo no superior a 30 días."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Real decreto que aprueba el Reglamento de ICT",
+      "ans": "el Real Decreto 346/2011, de 11 de marzo",
+      "trap": "El 1644/2011 es la orden que lo desarrolla."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Quién es el proyectista de la ICT",
+      "ans": "el profesional que designa el promotor con la titulación exigida",
+      "trap": "No es el instalador ni el técnico del operador."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Plazo para presentar el acta de replanteo",
+      "ans": "15 días naturales desde su firma",
+      "trap": "No son 10, 20 ni 30 días."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Variación de puntos de acceso que obliga a proyecto modificado",
+      "ans": "más del 12 % de los puntos de acceso",
+      "trap": "El 3 % se refiere al ancho de banda de TV, no a los puntos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Qué parte lleva las señales de cada planta hasta los PAU",
+      "ans": "la red de dispersión",
+      "trap": "La canalización principal une recintos con los registros secundarios, no con los PAU."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Punto donde se unen las redes de los operadores con la red de distribución",
+      "ans": "el punto de interconexión, en el recinto de telecomunicaciones",
+      "trap": "El punto de distribución une distribución y dispersión, en los registros secundarios."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 5",
+      "cue": "Dimensiones de referencia del RITI de hasta 20 PAU en la tabla general",
+      "ans": "2.000 x 1.000 x 500 mm",
+      "trap": "La arqueta de entrada mide 400 x 400 x 600 mm hasta 20 PAU."
+    }
+  ]
+}

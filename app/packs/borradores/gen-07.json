@@ -1,0 +1,672 @@
+{
+  "sources": {
+    "Constitución Española (BOE-A-1978-31229), art. 103.1": {
+      "name": "Constitución Española (BOE-A-1978-31229), art. 103.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), Título IV, Capítulo II, art. 54": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), Título IV, Capítulo II, art. 54"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 14.1 y 14.2.a)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 14.1 y 14.2.a)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.3": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.3"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 24.1 y 24.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 24.1 y 24.2"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 40.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 40.2"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.1.e)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.1.e)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.2.b)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.2.b)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 71.1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 71.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 75.1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 75.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 82.1, 82.2 y 82.4": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 82.1, 82.2 y 82.4"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 84.1 y 84.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 84.1 y 84.2"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 88.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 88.2"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 25.1": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 25.1"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 29.3": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 29.3"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 3.1.e)": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 3.1.e)"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 31.1": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 31.1"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 25.1 y 27.1": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 25.1 y 27.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 22.1.d)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 22.1.d)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 30.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 30.2"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 35.1.a)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 35.1.a)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 39.3": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 39.3"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 47.1.b)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 47.1.b)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 68.1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 68.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 63.1": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 63.1"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 30.1": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 30.1"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 25.1.b)": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 25.1.b)"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 47.1.b) y 48.2-3": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 47.1.b) y 48.2-3"
+    },
+    "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 30.1 y 30.2": {
+      "name": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 30.1 y 30.2"
+    },
+    "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 68.1 y 68.2": {
+      "name": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 68.1 y 68.2"
+    }
+  },
+  "questions": [
+    {
+      "id": "g07-q01",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué ley regula el Procedimiento Administrativo Común de las Administraciones Públicas?",
+      "o": [
+        "Ley 7/1985, de 2 de abril",
+        "Ley 30/1992, de 26 de noviembre",
+        "Ley 39/2015, de 1 de octubre",
+        "Ley 40/2015, de 1 de octubre"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La Ley 39/2015 regula el procedimiento administrativo común (art. 1). La Ley 40/2015 regula el régimen jurídico del sector público; la Ley 30/1992 ya no está vigente.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 1"
+    },
+    {
+      "id": "g07-q02",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué principio obliga a la Administración a actuar de acuerdo con la ley?",
+      "o": [
+        "Principio de oportunidad",
+        "Principio de publicidad",
+        "Principio de legalidad",
+        "Principio de economía procesal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 103.1 de la Constitución dice que la Administración actúa con sometimiento pleno a la ley y al Derecho: es el principio de legalidad, que el artículo 9.3 garantiza expresamente.",
+      "src": "Constitución Española (BOE-A-1978-31229), art. 103.1"
+    },
+    {
+      "id": "g07-q03",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Cuál es la primera fase del procedimiento administrativo?",
+      "o": [
+        "La instrucción",
+        "La iniciación",
+        "La terminación",
+        "La notificación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El procedimiento empieza por la iniciación (Título IV, Capítulo II, art. 54). Después vienen la ordenación (Capítulo III), la instrucción (Capítulo IV) y la finalización (Capítulo V).",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), Título IV, Capítulo II, art. 54"
+    },
+    {
+      "id": "g07-q04",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 71 de la Ley 39/2015, ¿cómo se impulsa la tramitación de un procedimiento administrativo?",
+      "o": [
+        "De oficio en todos sus trámites y por medios electrónicos, con celeridad",
+        "Una vez dictada la resolución que pone fin",
+        "A instancia del interesado en cada trámite",
+        "Por escrito en papel, con registro de entrada"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 71.1 dice que el procedimiento, sometido al principio de celeridad, se impulsa de oficio en todos sus trámites y a través de medios electrónicos, respetando la transparencia y la publicidad.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 71.1"
+    },
+    {
+      "id": "g07-q05",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 3.1.e) de la Ley 40/2015, ¿qué principios van junto a la buena fe?",
+      "o": [
+        "Confianza legítima y lealtad institucional",
+        "Oportunidad y discrecionalidad administrativa",
+        "Legalidad y tipicidad sancionadora",
+        "Economía procesal y gratuidad del procedimiento"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 3.1.e) de la Ley 40/2015 incluye la buena fe, la confianza legítima y la lealtad institucional.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 3.1.e)"
+    },
+    {
+      "id": "g07-q06",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 53.1.e) de la Ley 39/2015, ¿qué derecho tiene el interesado respecto a las alegaciones y los documentos que aporte?",
+      "o": [
+        "Aportarlos solo si el órgano instructor se lo requiere expresamente",
+        "Aportarlos en cualquier fase anterior al trámite de audiencia",
+        "Aportarlos únicamente durante el trámite de audiencia, sin poder hacerlo antes",
+        "Aportarlos solo después de dictada la resolución, mediante recurso"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 53.1.e) reconoce el derecho a formular alegaciones, utilizar los medios de defensa admitidos y aportar documentos en cualquier fase anterior al trámite de audiencia; el órgano competente debe tenerlos en cuenta al redactar la propuesta de resolución.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.1.e)"
+    },
+    {
+      "id": "g07-q07",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 25.1 de la Ley 40/2015, ¿cuándo puede ejercer la Administración la potestad sancionadora?",
+      "o": [
+        "Cuando lo decide el órgano instructor sin norma previa",
+        "Cuando lo prevé un reglamento aprobado por el Consejo de Ministros",
+        "Cuando el interesado la solicita por escrito",
+        "Cuando una norma con rango de ley la reconoce expresamente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 25.1 exige que la potestad sancionadora haya sido expresamente reconocida por una norma con rango de ley y que se ejerza con el procedimiento previsto.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 25.1"
+    },
+    {
+      "id": "g07-q08",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué principio impide volver a sancionar hechos ya sancionados por vía penal o administrativa si coinciden el sujeto, el hecho y el fundamento?",
+      "o": [
+        "Principio de legalidad",
+        "Principio de non bis in idem",
+        "Principio de proporcionalidad",
+        "Principio de presunción de inocencia"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 31.1 de la Ley 40/2015 prohíbe sancionar de nuevo hechos ya sancionados penal o administrativamente cuando hay identidad de sujeto, hecho y fundamento.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 31.1"
+    },
+    {
+      "id": "g07-q09",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué principio exige que la sanción sea proporcionada a la gravedad de la infracción?",
+      "o": [
+        "Principio de oportunidad",
+        "Principio de legalidad",
+        "Principio de proporcionalidad",
+        "Principio de economía procesal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 29.3 de la Ley 40/2015 exige que la sanción sea idónea, necesaria y adecuada a la gravedad del hecho constitutivo de la infracción.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), art. 29.3"
+    },
+    {
+      "id": "g07-q10",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 53.2.b) de la Ley 39/2015, ¿qué derecho tiene el presunto responsable en un procedimiento sancionador?",
+      "o": [
+        "Ser presumido no responsable hasta que se demuestre lo contrario",
+        "Que la Administración no necesite probar la infracción que imputa",
+        "Que la sanción se imponga de forma automática sin prueba alguna",
+        "Ser declarado responsable desde el acuerdo de inicio del expediente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 53.2.b) reconoce al presunto responsable la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 53.2.b)"
+    },
+    {
+      "id": "g07-q11",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 71.1 de la Ley 39/2015, ¿a qué principio está sometido el procedimiento administrativo?",
+      "o": [
+        "Oportunidad",
+        "Celeridad",
+        "Legalidad y tipicidad",
+        "Confianza legítima"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 71.1 dice que el procedimiento está sometido al principio de celeridad y se impulsa de oficio en todos sus trámites.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 71.1"
+    },
+    {
+      "id": "g07-q12",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 75.1 de la Ley 39/2015, ¿qué son los actos de instrucción?",
+      "o": [
+        "Los que inician el expediente y lo registran",
+        "Los que notifican la resolución al interesado",
+        "Los que ejecutan la sanción ya impuesta",
+        "Los que sirven para determinar y comprobar los hechos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 75.1 define los actos de instrucción como los necesarios para determinar, conocer y comprobar los hechos en que debe basarse la resolución.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 75.1"
+    },
+    {
+      "id": "g07-q13",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué actuación, además de la resolución, pone fin al procedimiento según el artículo 84 de la Ley 39/2015?",
+      "o": [
+        "El acuerdo de iniciación",
+        "La apertura del trámite de audiencia",
+        "El desistimiento",
+        "La solicitud de un informe"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 84.1 incluye el desistimiento, junto con la renuncia (si no está prohibida) y la declaración de caducidad. El artículo 84.2 añade la imposibilidad material de continuar.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 84.1 y 84.2"
+    },
+    {
+      "id": "g07-q14",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 82 de la Ley 39/2015, ¿qué puede hacer el interesado en el trámite de audiencia, antes de que se redacte la propuesta de resolución?",
+      "o": [
+        "Que se dicte la resolución sin trámite alguno",
+        "Ser oído y presentar alegaciones y documentos",
+        "Recurrir directamente ante el juez sin audiencia",
+        "Que no se le notifique la resolución"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 82.1 y 82.2 reconoce el derecho a ser oído y presentar alegaciones y documentos en un plazo no inferior a diez días ni superior a quince. El artículo 82.4 permite prescindir del trámite en los supuestos que prevé.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 82.1, 82.2 y 82.4"
+    },
+    {
+      "id": "g07-q15",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Si las normas de un procedimiento no fijan plazo máximo para resolver, ¿cuál es ese plazo?",
+      "o": [
+        "Un mes",
+        "Seis meses",
+        "Un año",
+        "Tres meses"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 21.3 fija tres meses cuando la norma reguladora no establece plazo máximo. El artículo 21.2 limita el plazo a seis meses salvo que una ley fije uno mayor o lo prevea el Derecho de la Unión Europea.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.3"
+    },
+    {
+      "id": "g07-q16",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué principio garantiza que nadie sea sancionado sin una norma previa que lo tipifique?",
+      "o": [
+        "Principio de legalidad y tipicidad",
+        "Principio de economía procesal",
+        "Principio de oportunidad",
+        "Principio de proporcionalidad"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Los artículos 25.1 y 27.1 exigen habilitación legal y tipificación en una ley.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 25.1 y 27.1"
+    },
+    {
+      "id": "g07-q17",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 88.2 de la Ley 39/2015, ¿cómo debe ser la resolución en un procedimiento iniciado a solicitud del interesado?",
+      "o": [
+        "Ampliar lo pedido por el interesado sin límite",
+        "Resolver solo las cuestiones que elija la Administración",
+        "Agravar la situación inicial si lo estima oportuno",
+        "Congruente con lo pedido, sin agravar su situación inicial"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 88.2 exige que la resolución sea congruente con las peticiones del interesado y que no agrave su situación inicial.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 88.2"
+    },
+    {
+      "id": "g07-q18",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 14.2 de la Ley 39/2015, ¿qué colectivo está obligado en todo caso a relacionarse por medios electrónicos?",
+      "o": [
+        "Las personas físicas en todo caso",
+        "Los extranjeros residentes en España",
+        "Los menores de edad en todo caso",
+        "Las personas jurídicas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 14.2.a) obliga en todo caso a las personas jurídicas a relacionarse por medios electrónicos. Las personas físicas pueden elegir el medio (art. 14.1), salvo que estén obligadas.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 14.1 y 14.2.a)"
+    },
+    {
+      "id": "g07-q19",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Según el artículo 40.2 de la Ley 39/2015, ¿qué debe contener toda notificación?",
+      "o": [
+        "El texto íntegro de la resolución y los recursos que procedan",
+        "El nombre del órgano que la dicta y la fecha",
+        "Un extracto de la resolución, sin indicar recursos",
+        "Una comunicación verbal de la decisión"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 40.2 exige que la notificación contenga el texto íntegro de la resolución, con indicación de si pone fin a la vía administrativa, los recursos que procedan, el órgano ante el que presentarlos y el plazo.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 40.2"
+    },
+    {
+      "id": "g07-q20",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué efecto tiene, como regla general, el silencio administrativo en los procedimientos iniciados a solicitud del interesado?",
+      "o": [
+        "El procedimiento caduca y debe iniciarse de nuevo",
+        "La solicitud se entiende desestimada en todo caso",
+        "La solicitud se entiende estimada por silencio positivo",
+        "La Administración no puede ya dictar resolución"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 24.1 establece como regla general la estimación, con las excepciones previstas en una norma con rango de ley o en el Derecho de la Unión Europea o internacional aplicable, y las enumeradas en el propio artículo. La estimación es acto finalizador (24.2); la desestimación permite recurrir.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 24.1 y 24.2"
+    },
+    {
+      "id": "g07-q21",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Con carácter general, ¿en qué procedimientos está obligada la Administración a dictar resolución expresa y notificarla?",
+      "o": [
+        "En los iniciados a solicitud de un interesado particular",
+        "Cuando el interesado reclama tras vencer el plazo",
+        "En los sancionadores y de responsabilidad patrimonial",
+        "En todos, cualquiera que sea su forma de iniciación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 21.1 impone resolver y notificar en todos los procedimientos, sea cual sea su iniciación, con las únicas excepciones de los procedimientos terminados por pacto o convenio y los relativos al ejercicio de derechos sometidos únicamente a declaración responsable o comunicación.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 21.1"
+    },
+    {
+      "id": "g07-q22",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Si se suspende el plazo para resolver por solicitar un informe preceptivo a otra Administración, ¿cuál es la duración máxima de esa suspensión?",
+      "o": [
+        "Un mes, como máximo",
+        "Seis meses, como máximo",
+        "Dos meses, como máximo",
+        "Tres meses, como máximo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 22.1.d) permite suspender el plazo mientras se recibe el informe preceptivo, pero la suspensión no puede pasar de tres meses; si no llega, el procedimiento continúa.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 22.1.d)"
+    },
+    {
+      "id": "g07-q23",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Salvo que una ley o el Derecho de la Unión Europea establezcan otro cómputo, ¿qué días se excluyen de un plazo expresado en días?",
+      "o": [
+        "Los domingos y festivos, pero no los sábados",
+        "Los festivos de la localidad del interesado únicamente",
+        "Los domingos, pero no los sábados ni los festivos",
+        "Los sábados, los domingos y los días festivos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 30.2 dice que los plazos por días son hábiles y excluye sábados, domingos y festivos, salvo que una ley o el Derecho de la Unión Europea digan otra cosa.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 30.2"
+    },
+    {
+      "id": "g07-q24",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué acto administrativo debe motivarse con sucinta referencia de hechos y fundamentos de derecho?",
+      "o": [
+        "El que estime una solicitud sin afectar a terceros",
+        "El acto reglado que concede lo solicitado sin afectar derechos de terceros",
+        "El que limite derechos subjetivos o intereses legítimos",
+        "El acto que sigue un criterio anterior sin limitar derechos ni intereses legítimos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 35.1.a) exige motivar los actos que limitan derechos subjetivos o intereses legítimos. También se motivan los que se separan de criterios previos o resuelven recursos, entre otros.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 35.1.a)"
+    },
+    {
+      "id": "g07-q25",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Cuándo puede concederse excepcionalmente eficacia retroactiva a un acto administrativo?",
+      "o": [
+        "Cuando lo solicite el interesado aunque los hechos aún no existieran",
+        "Al sustituir un acto anulado o producir efectos favorables, si los hechos ya existían y no lesiona derechos o intereses legítimos de terceros",
+        "Cuando el órgano superior lo acuerde, aunque lesione intereses legítimos de terceros",
+        "Cuando el acto sea desfavorable, si está motivado"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 39.3 admite excepcionalmente la retroactividad al sustituir actos anulados o producir efectos favorables, siempre que los supuestos de hecho existieran en la fecha de retroacción y no se lesionen derechos o intereses legítimos de otras personas.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 39.3"
+    },
+    {
+      "id": "g07-q26",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Cuál de estos actos administrativos es nulo de pleno derecho?",
+      "o": [
+        "El dictado por órgano manifiestamente incompetente por materia o territorio",
+        "El que carece de motivación y no tiene otros defectos",
+        "El que se aparta del criterio seguido en actuaciones administrativas previas",
+        "El dictado fuera del plazo máximo establecido para resolver y notificar"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 47.1.b) declara nulos los actos de órgano manifiestamente incompetente por materia o territorio. Según el artículo 48.2 y 3, los defectos de forma o actuaciones fuera de plazo solo causan anulabilidad en los casos que allí se establecen.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 47.1.b) y 48.2-3"
+    },
+    {
+      "id": "g07-q27",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Si una solicitud no reúne los requisitos exigidos, ¿qué plazo inicial se concede para subsanar?",
+      "o": [
+        "Quince días, con aviso de que se archivará el expediente",
+        "Veinte días, sin consecuencia si no subsana la falta",
+        "Diez días, con aviso de que se le tendrá por desistido",
+        "Treinta días, previa apertura del trámite de audiencia"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 68.1 concede diez días para subsanar o aportar documentos, avisando de que, si no lo hace, se le tendrá por desistido mediante resolución. El apartado 2 permite ampliar el plazo en las condiciones previstas.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), arts. 68.1 y 68.2"
+    },
+    {
+      "id": "g07-q28",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "¿Qué exige la Ley 39/2015 para iniciar un procedimiento de naturaleza sancionadora?",
+      "o": [
+        "Inicio a instancia de parte y una única fase decisoria posterior",
+        "Inicio de oficio por acuerdo del órgano competente y separación de instrucción y resolución en órganos distintos",
+        "Inicio por denuncia y acumulación de instrucción y resolución",
+        "Inicio de oficio con instructor y órgano resolutor que pueden coincidir"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 63.1 exige iniciar siempre de oficio por acuerdo del órgano competente y separar las fases instructora y sancionadora, encomendándolas a órganos distintos.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 63.1"
+    },
+    {
+      "id": "g07-q29",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "Si la ley aplicable no fija plazo y no hay interrupción, ¿cuándo prescribe una infracción leve cometida en un solo acto?",
+      "o": [
+        "A los dos años desde que se cometió",
+        "A los seis meses de cometerse",
+        "A los tres años de cometerse",
+        "Al año de cometerse"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Los artículos 30.1 y 30.2 de la Ley 40/2015 establecen, en defecto de plazo legal específico, seis meses desde la comisión para las infracciones leves; la iniciación conocida del procedimiento sancionador interrumpe la prescripción.",
+      "src": "Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público (BOE-A-2015-10566), arts. 30.1 y 30.2"
+    },
+    {
+      "id": "g07-q30",
+      "d": "GEN",
+      "t": "General 7",
+      "q": "En un procedimiento sancionador iniciado de oficio, ¿qué sucede al vencer el plazo máximo sin haber dictado y notificado resolución expresa?",
+      "o": [
+        "La caducidad, con archivo de las actuaciones",
+        "La suspensión del plazo hasta una nueva resolución",
+        "La nulidad de pleno derecho de todo el expediente",
+        "La estimación de la pretensión por silencio positivo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 25.1.b) prevé la caducidad cuando vence el plazo sin dictar y notificar resolución expresa en procedimientos de oficio que ejercen potestad sancionadora. La resolución que la declara ordena archivar lo actuado.",
+      "src": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (BOE-A-2015-10565), art. 25.1.b)"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g07-guia",
+      "title": "General 7",
+      "d": "GEN",
+      "t": "General 7",
+      "md": "**El Procedimiento Administrativo**\n- Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: regula el procedimiento común (art. 1).\n- Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público: principios de actuación (art. 3.1) y potestad sancionadora (arts. 25 a 31).\n- Principios de actuación (art. 3.1 Ley 40/2015): eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Constitución, la ley y el Derecho; junto a la buena fe, la confianza legítima y la lealtad institucional (art. 3.1.e).\n- Título IV de la Ley 39/2015: iniciación (cap. II, art. 54), ordenación (cap. III), instrucción (cap. IV) y finalización (cap. V).\n- Impulso de oficio y por medios electrónicos, con celeridad (art. 71.1).\n- Actos de instrucción: determinar, conocer y comprobar los hechos (art. 75.1).\n- Trámite de audiencia antes de la propuesta de resolución, con alegaciones en 10 a 15 días (art. 82); el interesado puede alegar y aportar documentos en cualquier fase anterior (art. 53.1.e).\n- Plazo de resolución: si la norma no lo fija, tres meses (art. 21.3); no puede exceder de seis meses salvo ley o Derecho de la Unión Europea (art. 21.2).\n- Silencio en procedimientos iniciados a solicitud (art. 24): la estimación tiene efecto de acto finalizador; la desestimación permite recurrir.\n- Fin del procedimiento (art. 84.1): resolución, desistimiento, renuncia y caducidad; también la imposibilidad material (art. 84.2).\n- Notificación: texto íntegro de la resolución con recursos y plazo (art. 40.2).\n- Resolución congruente con lo pedido, sin agravar la situación (art. 88.2).\n- Sancionador: legalidad y tipicidad (arts. 25.1 y 27.1 Ley 40/2015); irretroactividad (art. 26); proporcionalidad (art. 29.3); non bis in idem (art. 31.1).\n- Presunción de no existencia de responsabilidad hasta que se demuestre lo contrario (Ley 39/2015, art. 53.2.b).\n- Obligación de resolver y notificar en todos los procedimientos, sea cual sea su iniciación (art. 21.1); plazo máximo de seis meses salvo ley o Derecho de la Unión Europea (21.2); suspensión por informes preceptivos hasta tres meses (22.1.d).\n- Cómputo de plazos: en días son hábiles, sin sábados, domingos ni festivos, salvo otro cómputo establecido por ley o Derecho de la Unión Europea (art. 30.2); si el último día es inhábil, pasa al siguiente hábil (30.5).\n- Motivación de los actos que limitan derechos o intereses legítimos (art. 35.1.a); eficacia retroactiva excepcional para actos favorables o que sustituyen a otros anulados, si concurrían los hechos y no se lesionan derechos o intereses legítimos ajenos (39.3).\n- Nulidad de pleno derecho por incompetencia manifiesta, contenido imposible o prescindir del procedimiento (art. 47.1); subsanación de la solicitud en diez días (68.1).\n- Sancionador: inicio de oficio y separación entre instrucción y resolución (art. 63.1); caducidad si vence el plazo en los de oficio (25.1.b); prescripción de infracciones leves a los seis meses (art. 30.1 Ley 40/2015).\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si pregunta por la primera fase",
+      "ans": "La iniciación (Ley 39/2015, Título IV, Capítulo II)",
+      "trap": "No es la instrucción ni la terminación"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si habla de potestad sancionadora",
+      "ans": "Solo si una norma con rango de ley la reconoce expresamente (art. 25.1 Ley 40/2015)",
+      "trap": "No es la facultad de juzgar delitos penales"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si coinciden sujeto, hecho y fundamento de una sanción anterior",
+      "ans": "Principio de non bis in idem (art. 31.1 Ley 40/2015)",
+      "trap": "No es el principio de proporcionalidad"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si habla de presunción de inocencia en un procedimiento sancionador",
+      "ans": "Presunción de no existencia de responsabilidad mientras no se demuestre lo contrario (art. 53.2.b Ley 39/2015)",
+      "trap": "No es culpabilidad automática"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si pregunta qué puede hacer el interesado en el trámite de audiencia",
+      "ans": "Ser oído y presentar alegaciones y documentos (art. 82 Ley 39/2015)",
+      "trap": "No es recurrir directamente al juez sin trámite"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si preguntan cuánto dura la suspensión del plazo por informes preceptivos",
+      "ans": "Tres meses como máximo (art. 22.1.d Ley 39/2015)",
+      "trap": "No son seis meses: ese es el límite general del plazo para resolver"
+    },
+    {
+      "d": "GEN",
+      "t": "General 7",
+      "cue": "Si preguntan el plazo para subsanar una solicitud defectuosa",
+      "ans": "Diez días, con aviso de desistimiento (art. 68.1 Ley 39/2015)",
+      "trap": "No es el plazo de audiencia de 10 a 15 días del artículo 82"
+    }
+  ]
+}

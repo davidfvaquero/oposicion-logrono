@@ -1,0 +1,603 @@
+{
+  "sources": {
+    "RD 513/2017 (BOE A-2017-6606), preambulo y disposicion derogatoria unica": {
+      "name": "Real Decreto 513/2017, de 22 de mayo, Reglamento de instalaciones de proteccion contra incendios. BOE num. 139, de 12/06/2017. Texto consolidado BOE (actualizacion 03/09/2025): preambulo, disposicion derogatoria unica y disposicion final quinta."
+    },
+    "RD 513/2017 (BOE A-2017-6606), articulos 9 a 11 (empresas instaladoras)": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Articulos 9 a 11: ambito de actuacion, requisitos y habilitacion de empresas instaladoras."
+    },
+    "RD 513/2017 (BOE A-2017-6606), articulos 14 a 17 (empresas mantenedoras)": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Articulos 14 a 17: ambito, requisitos, habilitacion y obligaciones de empresas mantenedoras."
+    },
+    "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Articulos 19 a 23: instalacion, puesta en servicio, mantenimiento, inspecciones periodicas y articulo 23 (regimen sancionador)."
+    },
+    "RD 513/2017 (BOE A-2017-6606), anexos II y III": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Anexo II (mantenimiento minimo: tablas I, II y III; apartado 5 sobre actas) y anexo III (medios humanos minimos)."
+    },
+    "RD 513/2017 (BOE A-2017-6606), articulos 4 y 5": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Articulos 4 y 5: requisitos de los productos y acreditacion de su conformidad.",
+      "apartado": "artículos 4 y 5"
+    },
+    "RD 513/2017 (BOE A-2017-6606), articulos 12 y 13 (obligaciones de empresas instaladoras)": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Articulos 12 y 13: obligaciones de las empresas instaladoras, cese de actividad y modificacion de datos.",
+      "url": "https://www.boe.es/buscar/pdf/2017/BOE-A-2017-6606-consolidado.pdf"
+    },
+    "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a": {
+      "name": "Real Decreto 513/2017 (texto consolidado BOE, actualizacion 03/09/2025). Anexo I, seccion 1.a: caracteristicas e instalacion de los equipos y sistemas de proteccion activa contra incendios (apartados 1 a 6: deteccion y alarma, hidrantes, extintores, BIE y columna seca).",
+      "url": "https://www.boe.es/buscar/pdf/2017/BOE-A-2017-6606-consolidado.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e26-q01",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿En qué fecha se publicó en el BOE el Real Decreto 513/2017 de protección contra incendios?",
+      "o": [
+        "12 de junio de 2017 (BOE núm. 139)",
+        "22 de mayo de 2017 (BOE núm. 122)",
+        "5 de noviembre de 1993 (BOE núm. 267)",
+        "1 de enero de 2018 (BOE núm. 1)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El BOE núm. 139 del 12 de junio de 2017 publica el RD 513/2017, firmado el 22 de mayo de 2017.",
+      "src": "RD 513/2017 (BOE A-2017-6606), preambulo y disposicion derogatoria unica"
+    },
+    {
+      "id": "e26-q02",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué reglamento deroga el Real Decreto 513/2017?",
+      "o": [
+        "El Código Técnico de la Edificación, aprobado en 2006",
+        "El Real Decreto 1942/1993 de protección contra incendios",
+        "La Ley 21/1992, de 16 de julio, de Industria, en su integridad",
+        "El Reglamento de seguridad contra incendios en industrias"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La disposición derogatoria única deroga el Reglamento de instalaciones de protección contra incendios aprobado por el Real Decreto 1942/1993, de 5 de noviembre.",
+      "src": "RD 513/2017 (BOE A-2017-6606), preambulo y disposicion derogatoria unica"
+    },
+    {
+      "id": "e26-q03",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué contiene el anexo II del Reglamento de instalaciones de protección contra incendios?",
+      "o": [
+        "La clasificación de infracciones, sanciones y plazos de la Ley de Industria",
+        "Los requisitos exigibles a los productos y su marcado CE de conformidad",
+        "El mantenimiento mínimo de los equipos y sistemas (tablas I, II y III)",
+        "Los modelos de declaración responsable de las empresas instaladoras y titulares"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo II fija el mantenimiento mínimo (tablas I, II y III). El anexo I fija el diseño e instalación y el anexo III los medios humanos mínimos.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexos II y III"
+    },
+    {
+      "id": "e26-q04",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Según el artículo 9.2.a del RD 513/2017, ¿cuándo puede la persona usuaria colocar extintores portátiles?",
+      "o": [
+        "En cualquier edificio de viviendas colectivas y locales anexos",
+        "En cualquier local de pública concurrencia, sea cual sea su superficie",
+        "En cualquier industria de más de 100 m² si está clasificada como de riesgo bajo",
+        "En viviendas unifamiliares o establecimientos de hasta 100 m²"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 9.2.a permite a la persona usuaria colocar extintores portátiles en viviendas unifamiliares o establecimientos de superficie no superior a 100 m².",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 9 a 11 (empresas instaladoras)"
+    },
+    {
+      "id": "e26-q05",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Ante quién debe habilitarse una empresa instaladora de protección contra incendios?",
+      "o": [
+        "Ante el órgano competente de la Comunidad Autónoma",
+        "Ante el ayuntamiento del municipio donde tiene su sede",
+        "Ante el Ministerio del Interior y sus delegaciones",
+        "Ante el cuerpo de bomberos local del municipio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 9.1 exige que la instalación la realicen empresas instaladoras debidamente habilitadas ante el órgano competente de la Comunidad Autónoma.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 9 a 11 (empresas instaladoras)"
+    },
+    {
+      "id": "e26-q06",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Cuánto dura la habilitación de empresa instaladora?",
+      "o": [
+        "Cuatro años, renovables tras superar la inspección",
+        "Por tiempo indefinido, desde la declaración responsable",
+        "Dos años, prorrogables por otros dos a petición del titular",
+        "Diez años, sin posibilidad de prórroga ni renovación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Según el artículo 11.5, la declaración responsable habilita desde su presentación ante la Administración competente y por tiempo indefinido.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 9 a 11 (empresas instaladoras)"
+    },
+    {
+      "id": "e26-q07",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué cuantía mínima por siniestro debe cubrir el seguro de responsabilidad civil profesional o garantía equivalente de una empresa mantenedora?",
+      "o": [
+        "50.000 euros por siniestro",
+        "100.000 euros por siniestro",
+        "800.000 euros por siniestro",
+        "No necesita seguro obligatorio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 15.1.e fija una cuantía mínima de 800.000 euros por siniestro para el seguro de responsabilidad civil profesional o garantía equivalente.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 14 a 17 (empresas mantenedoras)"
+    },
+    {
+      "id": "e26-q08",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿En qué parte del Reglamento se fijan las periodicidades mínimas de mantenimiento (trimestral, semestral, anual y quinquenal)?",
+      "o": [
+        "En el artículo 9, sobre el ámbito de actuación de las instaladoras",
+        "En el anexo III, sobre los medios humanos mínimos",
+        "En el anexo II, en sus tablas I, II y III",
+        "En el artículo 23, sobre infracciones y sanciones"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 21.1 remite al anexo II, que fija en sus tablas las periodicidades mínimas de mantenimiento.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q09",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Durante cuánto tiempo deben estar las actas de mantenimiento a disposición de los servicios de industria de la Comunidad Autónoma?",
+      "o": [
+        "Al menos cinco años desde su expedición",
+        "Un año desde la última visita oficial de inspección",
+        "Dos años desde la última visita",
+        "Diez años desde la última visita"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 21.2 dispone que las actas firmadas estén a disposición de los servicios autonómicos de industria al menos cinco años desde su expedición.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q10",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "En ausencia de reglamentación específica, ¿con qué frecuencia mínima se solicita la inspección periódica de las instalaciones no exceptuadas?",
+      "o": [
+        "Cada año, junto con el mantenimiento periódico del sistema",
+        "Cada diez años, por un organismo de control acreditado",
+        "Solo después de un incendio con daños en la instalación",
+        "Cada mes, por el propio titular y sin organismo de control"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 22.1 dispone que el titular solicite la inspección a un organismo de control acreditado al menos cada diez años.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q11",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "En un establecimiento de uso comercial sin zonas o locales de riesgo especial alto, ¿cuál es el umbral exacto de superficie construida de la excepción del artículo 22.2?",
+      "o": [
+        "Hasta 500 m², incluidos los 500",
+        "Menos de 500 m², sin incluir los 500",
+        "Hasta 2.000 m², incluidos los 2.000",
+        "Menos de 2.000 m², sin incluir los 2.000"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En uso comercial, el artículo 22.2.d exige una superficie construida menor de 500 m² (sin incluir el 500) y que no existan zonas o locales de riesgo especial alto ni zonas de uso almacén.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q12",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué personal mínimo debe tener una empresa instaladora o mantenedora según el anexo III?",
+      "o": [
+        "Un administrativo que gestione las actas y las declaraciones",
+        "Operarios cualificados en número suficiente, sin responsable técnico alguno",
+        "Un inspector de industria acreditado por la comunidad autónoma",
+        "Una persona responsable técnica titulada universitaria y cualificación operaria para cada sistema habilitado"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo III.1 exige una persona responsable técnica con titulación universitaria y competencia específica, y personal operario cualificado para cada sistema habilitado. Una persona puede cubrir varios sistemas o ambos perfiles si cumple todos los requisitos correspondientes.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexos II y III"
+    },
+    {
+      "id": "e26-q13",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Quién puede hacer las operaciones de mantenimiento de la tabla II del anexo II?",
+      "o": [
+        "Personal del fabricante o de la empresa mantenedora del artículo 16",
+        "Cualquier usuario del edificio que disponga del manual del equipo instalado",
+        "El personal del servicio de bomberos del municipio, en su caso",
+        "El fabricante del equipo, que tiene la exclusividad legal"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo II.4 reserva las operaciones de la tabla II al personal del fabricante o de la empresa mantenedora, si cumplen los requisitos del artículo 16.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexos II y III"
+    },
+    {
+      "id": "e26-q14",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué formato pueden usar las actas de mantenimiento según el anexo II?",
+      "o": [
+        "La norma UNE 157001, sobre proyectos de instalación",
+        "Los formatos de la serie UNE 23580 u otro formato equivalente",
+        "La norma ISO 9001 de sistemas de gestión de la calidad",
+        "No hace falta dejar constancia escrita del mantenimiento"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo II.5 admite los formatos de actas de la serie UNE 23580 u otro formato equivalente, con el contenido mínimo que exige. El anexo II.6 exige conservar constancia documental al menos cinco años.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexos II y III"
+    },
+    {
+      "id": "e26-q15",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Qué debe colocar la empresa mantenedora en cada extintor que mantiene?",
+      "o": [
+        "La marca del extintor y su número de serie en la etiqueta visible",
+        "Nada, basta con el acta general de la empresa mantenedora",
+        "Etiqueta con identificación, nombre, dirección, fecha y próxima revisión",
+        "La fecha de caducidad y la presión de carga del extintor"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 17.g obliga a la empresa mantenedora a poner en cada extintor mantenido una etiqueta con su identificación, nombre, dirección, fecha de operación y fecha de la próxima revisión.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 14 a 17 (empresas mantenedoras)"
+    },
+    {
+      "id": "e26-q16",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Puede un usuario ser el mantenedor de su propia instalación?",
+      "o": [
+        "No, en ningún caso: debe contratar siempre una empresa mantenedora externa",
+        "Sí, si se trata del servicio de bomberos del municipio donde radica el local",
+        "Sí, pero solo en viviendas unifamiliares y con el seguro obligatorio de hogar",
+        "Sí, con medios técnicos y humanos, seguro de responsabilidad civil y declaración responsable"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 14.2 permite al usuario con medios técnicos y humanos y seguro adquirir la condición de mantenedor presentando declaración responsable ante el órgano competente de la Comunidad Autónoma.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 14 a 17 (empresas mantenedoras)"
+    },
+    {
+      "id": "e26-q17",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿A qué se atienen las instalaciones de protección contra incendios en edificios sujetos al Código Técnico de la Edificación?",
+      "o": [
+        "Al Documento Básico «Seguridad en caso de incendio (SI)» del CTE",
+        "Al Real Decreto 513/2017 y a sus anexos, exclusivamente",
+        "Al Reglamento de seguridad contra incendios en industrias",
+        "Al ayuntamiento del municipio donde radica el edificio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 19.2 dispone que, en los edificios a los que sea de aplicación el CTE, las instalaciones de protección contra incendios se atendrán al Documento Básico SI «Seguridad en caso de incendio».",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q18",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Cómo se clasifican y sancionan las infracciones al Reglamento de protección contra incendios?",
+      "o": [
+        "Con el cierre del establecimiento acordado por el ayuntamiento",
+        "Según el título V de la Ley 21/1992, de Industria",
+        "Con una multa fija de 1.000 euros para cualquier infracción",
+        "No se sancionan: solo se comunican al registro de la comunidad"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 23 remite la clasificación y sanción de las infracciones al título V de la Ley 21/1992, de 16 de julio, de Industria.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q19",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Con carácter general, ¿qué deben cumplir los productos de protección activa contra incendios?",
+      "o": [
+        "Se instalan tal como vienen del almacén, sin más requisitos",
+        "Basta con que los extintores y las bocas de incendio estén en su sitio",
+        "Cumplir los requisitos de seguridad y acreditar su conformidad según el artículo 5",
+        "Lo que decida el usuario en el proyecto de la instalación del local"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Los arts. 4–5 exigen acreditar la seguridad por la vía aplicable: marcado CE, marca de conformidad a norma o evaluación técnica favorable para productos innovadores sin norma cuando exista riesgo. El art. 6 prevé un régimen específico para modelos únicos.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 4 y 5"
+    },
+    {
+      "id": "e26-q20",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Cuánto tiempo debe conservar la empresa mantenedora la documentación de reparaciones y mantenimiento?",
+      "o": [
+        "Seis meses desde la última reparación, salvo que la comunidad autónoma fije otro plazo",
+        "Un año desde la última reparación del equipo",
+        "Tres años desde la última reparación",
+        "Al menos cinco años, con fechas, resultados e incidencias"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 17.d obliga a conservar, al menos durante cinco años, la documentación de reparaciones y mantenimiento: fechas, resultados, incidencias y elementos sustituidos.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 14 a 17 (empresas mantenedoras)"
+    },
+    {
+      "id": "e26-q21",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Durante la ejecución, si la empresa instaladora considera que el proyecto no se ajusta al Reglamento, ¿cómo debe actuar?",
+      "o": [
+        "Comunicarlo por escrito solo al titular, sin dirigirse al autor del proyecto",
+        "Ejecutar la instalación según el proyecto y anotar la discrepancia en el certificado final de la instalación",
+        "Comunicarlo por escrito al autor y al titular; sin acuerdo decide el Ministerio de Industria en dos meses",
+        "Comunicarlo por escrito al autor y al titular; sin acuerdo decide la Comunidad Autónoma"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 12.c obliga a advertirlo por escrito al autor del proyecto y al titular; a falta de acuerdo, decide el órgano competente de la Comunidad Autónoma en un plazo máximo de dos meses.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 12 y 13 (obligaciones de empresas instaladoras)"
+    },
+    {
+      "id": "e26-q22",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "En una instalación sujeta a puesta en servicio conforme al artículo 20.1, ¿qué certificado debe presentarse antes de funcionar?",
+      "o": [
+        "La licencia municipal de apertura del local y el boletín eléctrico de baja tensión",
+        "El acta de una inspección previa de un organismo de control acreditado por la Comunidad Autónoma",
+        "Un certificado de la empresa instaladora, emitido por un técnico titulado competente designado por ella",
+        "Una declaración responsable del fabricante de los equipos y del usuario de la instalación"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 20.1.a exige presentar ante industria el certificado de la empresa instaladora, emitido por técnico titulado competente designado por ella. El contrato de mantenimiento admite la excepción del titular mantenedor. Las del artículo 20.2 se rigen por el CTE.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q23",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Sin zonas o locales de riesgo especial alto, ¿qué uso está exceptuado de la inspección periódica del artículo 22.1 sin límite de superficie?",
+      "o": [
+        "Uso residencial vivienda",
+        "Uso docente con 3.000 m² construidos",
+        "Uso comercial con 600 m² construidos",
+        "Uso administrativo con 2.500 m² construidos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 22.2.a exceptúa el uso residencial vivienda. Los usos administrativo y docente se exceptúan por debajo de 2.000 m² y el comercial por debajo de 500 m², y siempre sin zonas o locales de riesgo especial alto.",
+      "src": "RD 513/2017 (BOE A-2017-6606), articulos 19 a 23 (instalacion, mantenimiento e inspecciones)"
+    },
+    {
+      "id": "e26-q24",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Según el RIPCI, ¿qué recorrido máximo desde un origen de evacuación y qué altura de la parte superior se exigen para los pulsadores manuales de alarma?",
+      "o": [
+        "A no más de 25 m de recorrido y con la parte superior entre 140 y 180 cm",
+        "A no más de 25 m de recorrido y con la parte superior entre 80 y 120 cm",
+        "A no más de 15 m de recorrido y con la parte superior entre 80 y 120 cm",
+        "A no más de 50 m de recorrido y con la parte superior entre 40 y 80 cm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo I, seccion 1.a, apartado 1.4 fija 25 m como distancia maxima desde cualquier origen de evacuacion hasta un pulsador, con la parte superior entre 80 y 120 cm.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q25",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Cuál es el recorrido máximo horizontal hasta un extintor desde cualquier origen de evacuación del sector?",
+      "o": [
+        "15 metros",
+        "20 metros",
+        "25 metros",
+        "10 metros"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo I, seccion 1.a, apartado 4.4 limita a 15 m el recorrido horizontal hasta el extintor, que se coloca con la parte superior entre 80 y 120 cm sobre el suelo.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q26",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿A qué clase de fuego corresponde el que se produce con aceites o grasas de cocina?",
+      "o": [
+        "Clase F",
+        "Clase A",
+        "Clase D",
+        "Clase C"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo I distingue las clases A (solidos con brasas), B (liquidos), C (gases), D (metales) y F (aceites y grasas de cocina).",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q27",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "¿Cuál es la longitud máxima de manguera admitida en las BIE con manguera plana y con manguera semirrígida?",
+      "o": [
+        "30 m en la plana y 20 m en la semirrígida",
+        "20 m en la plana y 30 m en la semirrígida",
+        "25 m en la plana y 45 m en la semirrígida",
+        "15 m en la plana y 25 m en la semirrígida"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo I, seccion 1.a, apartado 5.3 fija un máximo de 20 m para la manguera plana y de 30 m para la semirrígida.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q28",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "En una columna seca ascendente, ¿en qué plantas deben disponerse las bocas de salida?",
+      "o": [
+        "En las plantas pares hasta la sexta y en todas a partir de la sexta",
+        "En las plantas impares hasta la novena y en todas a partir de la novena",
+        "En las plantas pares hasta la octava y en todas a partir de la octava",
+        "En las plantas pares hasta la octava, y en las impares a partir de la novena"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo I, seccion 1.a, apartado 6.1 dispone salidas en las plantas pares hasta la octava y en todas a partir de esta, con válvula de seccionamiento cada cuatro plantas.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q29",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "Para considerar una zona protegida por hidrantes contra incendios, ¿cuál es la distancia máxima de recorrido real a cualquier hidrante?",
+      "o": [
+        "Inferior a 40 m en zonas urbanas y a 100 m en el resto",
+        "Inferior a 200 m en zonas urbanas y a 100 m en el resto",
+        "Inferior a 100 m en zonas urbanas y a 40 m en el resto",
+        "Inferior a 50 m en zonas urbanas y a 25 m en el resto"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo I, seccion 1.a, apartado 3.3.a exige que el recorrido real horizontal hasta cualquier hidrante sea inferior a 100 m en zona urbana y a 40 m en el resto, salvo que otra legislación aplicable imponga requisitos diferentes.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexo I, seccion 1.a"
+    },
+    {
+      "id": "e26-q30",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "q": "En el mantenimiento quinquenal de los extintores, ¿qué operación se realiza según el anexo II?",
+      "o": [
+        "Prueba de nivel C (timbrado) y retimbrado a partir de la fecha de timbrado, por tres veces",
+        "Prueba hidráulica a 980 kPa durante dos horas y sustitución de la manguera",
+        "Prueba de nivel A del recipiente y retimbrado una sola vez, a los diez años",
+        "Cambio de la manguera y prueba de nivel A con descarga total del agente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo II, tabla II, exige cada cinco años la prueba de nivel C (timbrado) según el Reglamento de Equipos a Presión y el retimbrado del extintor a partir de su fecha de timbrado, por tres veces.",
+      "src": "RD 513/2017 (BOE A-2017-6606), anexos II y III"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e26-guia",
+      "title": "Especifico 26",
+      "d": "ESP",
+      "t": "Especifico 26",
+      "md": "Este tema explica el Reglamento de instalaciones de protección contra incendios, aprobado por el Real Decreto 513/2017, de 22 de mayo, y publicado en el BOE el 12 de junio de 2017.\nSustituye al reglamento anterior de 1993. Consta del reglamento y de anexos técnicos: el anexo I (diseño e instalación), el anexo II (mantenimiento mínimo) y el anexo III (medios humanos mínimos de las empresas).\nPor regla general, la instalación y el mantenimiento corresponden a empresas habilitadas; el Reglamento prevé excepciones específicas.\nSe exige una persona responsable técnica titulada universitaria y cualificación operaria para todos los sistemas habilitados; una persona puede cubrir varios sistemas o ambos perfiles si cumple los requisitos.\nEl mantenimiento sigue el programa del anexo II; las actas se firman y se guardan al menos cinco años.\nSin reglamentación específica, la inspección se solicita al menos cada diez años. El artículo 22.2 fija las excepciones por uso, superficie y condiciones del establecimiento.\nLos extintores llevan una etiqueta de la empresa mantenedora con nombre, dirección, fecha de operación y próxima revisión.\nEl usuario puede ser su propio mantenedor si tiene medios, seguro y presenta una declaración responsable.\nEl anexo I detalla la instalación: pulsadores a menos de 25 m y entre 80 y 120 cm; extintores a 15 m como máximo, con clases de fuego A, B, C, D y F.\nLas BIE admiten manguera plana de hasta 20 m y semirrígida de hasta 30 m; los hidrantes deben quedar a menos de 100 m en zona urbana y 40 m en el resto.\nLa columna seca ascendente lleva salidas en plantas pares hasta la octava y en todas a partir de ella, con seccionamiento cada cuatro plantas.\nAntes de funcionar, la instalación necesita certificado de la empresa instaladora y contrato de mantenimiento; la puesta en servicio se presenta ante industria.\nEl mantenimiento quinquenal incluye el timbrado del extintor y su retimbrado, como máximo tres veces desde la fecha de timbrado.\nConocer este reglamento es esencial para el mantenimiento de protección contra incendios en edificios."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Fecha de publicación del RD 513/2017",
+      "ans": "12 de junio de 2017, BOE núm. 139",
+      "trap": "El 22 de mayo de 2017 es la fecha del real decreto, no su publicación"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Norma derogada",
+      "ans": "Real Decreto 1942/1993",
+      "trap": "No deroga el CTE ni la Ley de Industria"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Contenido del anexo II",
+      "ans": "Mantenimiento mínimo de los equipos y sistemas: tablas I, II y III",
+      "trap": "El anexo I es de diseño e instalación y el III es de medios humanos"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Inspección periódica",
+      "ans": "Al menos cada 10 años por un organismo de control acreditado, si no hay reglamentación específica ni se aplica una excepción.",
+      "trap": "No es anual ni la hace el ayuntamiento"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Empresa mantenedora",
+      "ans": "Responsable técnico titulado, cualificación operaria para todos los sistemas habilitados y seguro o garantía equivalente de al menos 800.000 € por siniestro.",
+      "trap": "El seguro no es de 50.000 €"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "Pulsadores de alarma (anexo I)",
+      "ans": "A 25 m como máximo de recorrido y con la parte superior entre 80 y 120 cm.",
+      "trap": "Los 15 m son para extintores, no para pulsadores"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 26",
+      "cue": "BIE: mangueras y separación",
+      "ans": "Plana hasta 20 m, semirrígida hasta 30 m; separación máxima entre BIE de 50 m.",
+      "trap": "No son 45 m de manguera plana ni 25 m de semirrígida"
+    }
+  ]
+}

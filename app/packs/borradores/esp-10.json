@@ -1,0 +1,567 @@
+{
+  "sources": {
+    "rd1890_art3": {
+      "name": "Real Decreto 1890/2008 (BOE-A-2008-18634), Reglamento de eficiencia energética en instalaciones de alumbrado exterior",
+      "apartado": "art. 3, definiciones 2 y 17"
+    },
+    "rd1890_art8": {
+      "name": "Real Decreto 1890/2008 (BOE-A-2008-18634), Reglamento de eficiencia energética en instalaciones de alumbrado exterior",
+      "apartado": "art. 8.2 Régimen de funcionamiento"
+    },
+    "rd1890_art12": {
+      "name": "Real Decreto 1890/2008 (BOE-A-2008-18634), Reglamento de eficiencia energética en instalaciones de alumbrado exterior",
+      "apartado": "art. 12.3 y 12.4 Mantenimiento de la eficiencia energética"
+    },
+    "rd1890_itc_ea04": {
+      "name": "Real Decreto 1890/2008 (BOE-A-2008-18634), ITC-EA-04 Lámparas, luminarias, equipos auxiliares, accionamiento y regulación",
+      "apartado": "apartados 2, 3 (tabla 1), 5 y 6"
+    },
+    "itc_ea06": {
+      "name": "Real Decreto 1890/2008 (BOE-A-2008-18634), ITC-EA-06 Operaciones de mantenimiento y factor de mantenimiento",
+      "apartado": "apartado 2 Factor de mantenimiento"
+    },
+    "dbhe_anejoA": {
+      "name": "Documento Básico DB-HE Ahorro de energía del CTE (codigotecnico.org), Anejo A Terminología",
+      "apartado": "Sistema de detección de presencia; Sistema de aprovechamiento de la luz natural; VEEI"
+    },
+    "dbhe_tabla31": {
+      "name": "Documento Básico DB-HE Ahorro de energía del CTE (codigotecnico.org), sección HE 3",
+      "apartado": "tabla 3.1-HE3 Valor límite de eficiencia energética de la instalación"
+    },
+    "dbhe_3_4": {
+      "name": "Documento Básico DB-HE Ahorro de energía del CTE (codigotecnico.org), sección HE 3",
+      "apartado": "3.4 Sistemas de aprovechamiento de la luz natural"
+    },
+    "rebt_bt09_1": {
+      "name": "Real Decreto 842/2002 (BOE-A-2002-18099), Reglamento electrotécnico para baja tensión, ITC-BT-09 Instalaciones de alumbrado exterior",
+      "apartado": "1 Campo de aplicación"
+    },
+    "rebt_bt09_3": {
+      "name": "Real Decreto 842/2002 (BOE-A-2002-18099), Reglamento electrotécnico para baja tensión, ITC-BT-09 Instalaciones de alumbrado exterior",
+      "apartado": "3 Dimensionamiento de las instalaciones"
+    },
+    "rebt_bt09_4": {
+      "name": "Real Decreto 842/2002 (BOE-A-2002-18099), Reglamento electrotécnico para baja tensión, ITC-BT-09 Instalaciones de alumbrado exterior",
+      "apartado": "4 Cuadros de protección, medida y control"
+    },
+    "rebt_bt09_10": {
+      "name": "Real Decreto 842/2002 (BOE-A-2002-18099), Reglamento electrotécnico para baja tensión, ITC-BT-09 Instalaciones de alumbrado exterior",
+      "apartado": "10 Puestas a tierra"
+    },
+    "itc_bt09_luminarias": {
+      "name": "Real Decreto 842/2002 (BOE-A-2002-18099), REBT, ITC-BT-09 (apartado 9); Guía técnica de aplicación ITC-BT-09 (Ministerio de Industria, jul 2020, rev. 2; no vinculante)",
+      "apartado": "REBT 9 Protección contra contactos directos e indirectos; Guía 7.1 Luminarias"
+    },
+    "guia_bt09_7_1": {
+      "name": "Guía técnica de aplicación ITC-BT-09 (Ministerio de Industria, jul 2020, rev. 2; no vinculante)",
+      "apartado": "7.1 Características de las luminarias"
+    },
+    "REBT (RD 842/2002), ITC-BT-09, apartado 1": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-09, 1"
+    },
+    "REBT (RD 842/2002), ITC-BT-09, apartado 4": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-09, 4"
+    },
+    "REBT (RD 842/2002), ITC-BT-09, apartado 3": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-09, 3"
+    },
+    "REBT (RD 842/2002), ITC-BT-09, apartado 10": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-09, 10"
+    },
+    "REBT (RD 842/2002), ITC-BT-09, apartado 9": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-09, 9"
+    }
+  },
+  "questions": [
+    {
+      "id": "e10-q01",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la Guía técnica ITC-BT-09, ¿qué es una luminaria?",
+      "o": [
+        "el soporte que une la luminaria con el poste o el brazo",
+        "un conjunto óptico, mecánico y eléctrico equipado para recibir lámparas",
+        "una fuente que emite radiación visible y consume potencia",
+        "el cuadro de protección, medida y control de la línea"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La Guía ITC-BT-09 (apartado 7.1) define la luminaria como conjunto óptico, mecánico y eléctrico equipado para recibir una o varias lámparas, con sus equipos auxiliares.",
+      "src": "guia_bt09_7_1"
+    },
+    {
+      "id": "e10-q02",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el RD 1890/2008 (ITC-EA-04, apartado 2), ¿qué eficacia luminosa deben superar las lámparas de alumbrado vial, específico y ornamental?",
+      "o": [
+        "más de 40 lm/W",
+        "más de 100 lm/W",
+        "más de 80 lm/W",
+        "más de 65 lm/W"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-EA-04, apartado 2: las lámparas de alumbrado vial, específico y ornamental deben tener una eficacia superior a 65 lm/W; 40 lm/W es el valor para vigilancia y señales.",
+      "src": "rd1890_itc_ea04"
+    },
+    {
+      "id": "e10-q03",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el RD 1890/2008 (art. 3), ¿cómo se calcula el rendimiento de una luminaria (η)?",
+      "o": [
+        "iluminancia en servicio entre la iluminancia inicial",
+        "flujo total de la luminaria entre el flujo emitido por sus lámparas",
+        "flujo de la lámpara entre la potencia que consume",
+        "flujo hemisférico superior entre el flujo total de la luminaria"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 3, definición 17: el rendimiento de una luminaria es el flujo luminoso total procedente de la luminaria dividido entre el flujo emitido por la lámpara o lámparas instaladas.",
+      "src": "rd1890_art3"
+    },
+    {
+      "id": "e10-q04",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la tabla 1 de la ITC-EA-04 del RD 1890/2008, ¿qué rendimiento mínimo deben tener las luminarias del resto de alumbrados (no viales)?",
+      "o": [
+        "60 %",
+        "70 %",
+        "65 %",
+        "55 %"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-EA-04, tabla 1: luminarias del resto de alumbrados, rendimiento ≥ 60 %; proyectores, ≥ 55 %; vial funcional, ≥ 65 %.",
+      "src": "rd1890_itc_ea04"
+    },
+    {
+      "id": "e10-q05",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-EA-06 del RD 1890/2008, ¿cómo se define el factor de mantenimiento (fm)?",
+      "o": [
+        "iluminancia inicial de la instalación entre la iluminancia media en servicio",
+        "flujo hemisférico superior entre el flujo total de la luminaria",
+        "iluminancia media en servicio entre la iluminancia media inicial",
+        "potencia de la lámpara entre el flujo luminoso que emite"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-EA-06, apartado 2: fm es la iluminancia media en servicio dividida entre la iluminancia media inicial de la instalación nueva; siempre es menor que 1.",
+      "src": "itc_ea06"
+    },
+    {
+      "id": "e10-q06",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-EA-06 del RD 1890/2008, ¿cuál de estos factores interviene en el cálculo del factor de mantenimiento?",
+      "o": [
+        "depreciación del flujo luminoso de las lámparas",
+        "tensión de alimentación de la línea",
+        "factor de potencia de la instalación",
+        "altura de los puntos de luz sobre el suelo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-EA-06, apartado 2: fm = FDFL · FSL · FDLU (depreciación del flujo de las lámparas, supervivencia de las lámparas y depreciación de la luminaria); la tensión, el factor de potencia y la altura no aparecen en esa fórmula.",
+      "src": "itc_ea06"
+    },
+    {
+      "id": "e10-q07",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-EA-06 del RD 1890/2008, ¿cuántas horas de funcionamiento equivalen a un año en el cálculo del factor de mantenimiento?",
+      "o": [
+        "2.000 horas",
+        "8.760 horas",
+        "3.000 horas",
+        "4.000 horas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-EA-06, apartado 2: a efectos del cálculo del factor de mantenimiento, 1 año equivale a 4.000 horas de funcionamiento.",
+      "src": "itc_ea06"
+    },
+    {
+      "id": "e10-q08",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el RD 1890/2008 (art. 12.3), ¿cuál de estas tareas comprende el plan de mantenimiento de una instalación de alumbrado exterior?",
+      "o": [
+        "cambiar el cableado por uno de mayor sección",
+        "pintar las luminarias con colores claros cada año",
+        "limpiar las luminarias de forma periódica",
+        "aumentar la potencia de las lámparas instaladas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 12.3 del RD 1890/2008: el plan de mantenimiento incluye las reposiciones masivas de lámparas, la limpieza de luminarias y las inspecciones y mediciones eléctricas.",
+      "src": "rd1890_art12"
+    },
+    {
+      "id": "e10-q09",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el RD 1890/2008 (art. 12.4), ¿con qué periodicidad mínima debe el titular analizar los consumos anuales del alumbrado exterior?",
+      "o": [
+        "cada mes",
+        "una vez al año",
+        "cada cinco años",
+        "cada dos años"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 12.4: como mínimo una vez al año el titular analiza los consumos anuales y su evolución, y corrige las causas de las desviaciones.",
+      "src": "rd1890_art12"
+    },
+    {
+      "id": "e10-q10",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Una instalación de alumbrado exterior con 8 kW en lámparas y equipos auxiliares, ¿qué sistema de accionamiento debe incorporar?",
+      "o": [
+        "reloj astronómico o encendido centralizado",
+        "solo un interruptor manual junto al cuadro de mando",
+        "solo una fotocélula sin reloj ni encendido central",
+        "un contador de energía reactiva conectado a la línea"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-EA-04, apartado 5: con más de 5 kW en lámparas y equipos auxiliares es obligatorio un reloj astronómico o un sistema de encendido centralizado; por debajo de 5 kW también puede usarse fotocélula.",
+      "src": "rd1890_itc_ea04"
+    },
+    {
+      "id": "e10-q11",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-EA-04 del RD 1890/2008 (apartado 6), ¿hasta qué porcentaje puede bajar el flujo de un sistema de regulación en horas de funcionamiento reducido?",
+      "o": [
+        "hasta el 10 %",
+        "hasta el 25 %",
+        "hasta el 50 %",
+        "hasta el 80 %"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-EA-04, apartado 6: los sistemas de regulación deben permitir reducir el flujo emitido hasta un 50 % del valor en servicio normal, manteniendo la uniformidad.",
+      "src": "rd1890_itc_ea04"
+    },
+    {
+      "id": "e10-q12",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "¿Cuál de estos es un sistema de regulación del nivel luminoso que cita la ITC-EA-04 del RD 1890/2008?",
+      "o": [
+        "contactores de encendido manual en el cuadro",
+        "cables de mayor sección en la línea de alimentación",
+        "balastos electrónicos de potencia regulable",
+        "lámparas de vapor de mercurio de alta presión"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-EA-04, apartado 6, cita tres sistemas: balastos serie de doble nivel de potencia, reguladores-estabilizadores en cabecera de línea y balastos electrónicos de potencia regulable.",
+      "src": "rd1890_itc_ea04"
+    },
+    {
+      "id": "e10-q13",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el RD 1890/2008 (art. 8.2), ¿para qué se usan los relojes astronómicos en el alumbrado exterior?",
+      "o": [
+        "corregir el factor de potencia de la línea principal",
+        "detectar la presencia de peatones en la acera",
+        "programar ciclos de encendido y apagado",
+        "medir la iluminancia media de la calzada cada noche"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 8.2: para ahorrar energía en alumbrado ornamental, anuncios, espacios deportivos y áreas de trabajo exteriores, los relojes astronómicos se programan por ciclos diarios, semanales, mensuales o anuales.",
+      "src": "rd1890_art8"
+    },
+    {
+      "id": "e10-q14",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el Anejo A del DB-HE del CTE, ¿qué hace un sistema de detección de presencia?",
+      "o": [
+        "regula el flujo luminoso según la luz natural que entra por las ventanas",
+        "mide la tensión de red y corrige las variaciones de tensión del local",
+        "apaga la iluminación cuando pasa un tiempo prefijado desde el encendido",
+        "enciende y apaga la luz según haya personas en la zona"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Anejo A del DB-HE: el sistema de detección de presencia controla de forma automática el encendido y apagado de la iluminación según haya o no personas en la zona.",
+      "src": "dbhe_anejoA"
+    },
+    {
+      "id": "e10-q15",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el Anejo A del DB-HE del CTE, ¿cuáles son los tipos fundamentales de detección de presencia?",
+      "o": [
+        "infrarrojos, ultrasonidos, microondas e híbrido",
+        "fotocélula, reloj astronómico, pulsador y temporizador manual",
+        "radiofrecuencia, bluetooth, wifi y lectura de tarjeta de acceso",
+        "presión, humedad relativa, CO2 y temperatura del aire del local"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Anejo A del DB-HE: existen cuatro tipos fundamentales de detección: infrarrojos, acústicos por ultrasonido, microondas e híbrido de los anteriores.",
+      "src": "dbhe_anejoA"
+    },
+    {
+      "id": "e10-q16",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el Anejo A del DB-HE del CTE, ¿qué hace un sistema de aprovechamiento de la luz natural?",
+      "o": [
+        "ajusta la potencia contratada al consumo mensual del edificio",
+        "regula el flujo luminoso según la luz natural que aporta",
+        "apaga la luz cuando pasa un tiempo prefijado desde el encendido",
+        "enciende la luz cuando detecta personas en la zona de trabajo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anejo A del DB-HE: el sistema regula de forma automática el flujo de la iluminación en función del flujo que aporta la luz natural a la zona.",
+      "src": "dbhe_anejoA"
+    },
+    {
+      "id": "e10-q17",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el DB-HE 3 (apartado 3.4), ¿a qué distancia de una ventana deben estar las luminarias que se regulan con la luz natural?",
+      "o": [
+        "a menos de 5 metros",
+        "a menos de 3 metros",
+        "a menos de 10 metros",
+        "a menos de 2 metros"
+      ],
+      "a": [
+        0
+      ],
+      "e": "DB-HE 3.4: afecta a luminarias a menos de 5 m de una ventana o bajo un lucernario, si se cumple la expresión T(Aw/A) > 0,11 junto con alguna de las condiciones del mismo apartado (ángulo θ > 65º en cerramientos al exterior, o patios y atrios con anchura superior a la indicada).",
+      "src": "dbhe_3_4"
+    },
+    {
+      "id": "e10-q18",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la tabla 3.1-HE3 del DB-HE, ¿cuál es el VEEI límite para uso administrativo en general?",
+      "o": [
+        "8,0 W/m² por cada 100 lux",
+        "4,0 W/m² por cada 100 lux",
+        "3,5 W/m² por cada 100 lux",
+        "3,0 W/m² por cada 100 lux"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 3.1-HE3: administrativo en general, 3,0. Aulas y laboratorios, 3,5; almacenes y aparcamientos, 4,0; hostelería y restauración, 8,0.",
+      "src": "dbhe_tabla31"
+    },
+    {
+      "id": "e10-q19",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el Anejo A del DB-HE, ¿cómo se calcula el valor de eficiencia energética de la instalación (VEEI)?",
+      "o": [
+        "100 · P / (S · Em)",
+        "100 · S / (P · Em)",
+        "Em / (100 · P · S)",
+        "P · S / (100 · Em)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Anejo A del DB-HE: VEEI = 100 · P / (S · Em), con P en W (lámpara más equipo auxiliar), S en m² y Em en lux; se expresa en W/m² por cada 100 lux.",
+      "src": "dbhe_anejoA"
+    },
+    {
+      "id": "e10-q20",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "¿A qué instalaciones se aplica la ITC-BT-09 de alumbrado exterior del REBT?",
+      "o": [
+        "a los interiores de viviendas, oficinas y locales comerciales",
+        "a vías, calles, plazas, parques, jardines y pasos",
+        "a las naves industriales y a sus zonas de carga y descarga",
+        "a los garajes y aparcamientos cubiertos de los edificios"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-09, apartado 1: se aplica a las instalaciones de alumbrado exterior de zonas de dominio público o privado, como autopistas, carreteras, calles, plazas, parques, jardines, pasos elevados o subterráneos y caminos.",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 1"
+    },
+    {
+      "id": "e10-q21",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "¿Qué límites fija la ITC-BT-09 del REBT para el diferencial y la puesta a tierra del alumbrado exterior?",
+      "o": [
+        "30 mA de defecto y 300 ohmios de puesta a tierra",
+        "300 mA de defecto y 30 ohmios de puesta a tierra",
+        "300 mA de defecto y 300 ohmios de puesta a tierra",
+        "500 mA de defecto y 30 ohmios de puesta a tierra"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-09, apartado 4: el umbral del diferencial será como máximo de 300 mA y la resistencia de puesta a tierra, como máximo, de 30 Ω. Hay excepciones: 500 mA con tierra de 5 Ω, o 1 A con tierra de 1 Ω.",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 4"
+    },
+    {
+      "id": "e10-q22",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-BT-09 del REBT (apartado 3), ¿por cuánto se multiplica la potencia en vatios de las lámparas de descarga para obtener la potencia aparente mínima de la línea?",
+      "o": [
+        "1,2",
+        "2,5",
+        "3,0",
+        "1,8"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-09, apartado 3: la potencia aparente mínima, en VA, se considera 1,8 veces la potencia en vatios de las lámparas o tubos de descarga.",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 3"
+    },
+    {
+      "id": "e10-q23",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-BT-09 del REBT (apartado 4), ¿qué grado de protección mínimo debe tener la envolvente del cuadro de protección, medida y control del alumbrado exterior?",
+      "o": [
+        "IP 23 e IK 07",
+        "IP 44 e IK 08",
+        "IP 20 e IK 02",
+        "IP 55 e IK 10"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-09, apartado 4: la envolvente del cuadro tendrá como mínimo grado IP 55 (UNE 20.324) e IK 10 (UNE-EN 50.102).",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 4"
+    },
+    {
+      "id": "e10-q24",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según la ITC-BT-09 del REBT (apartado 10), ¿cada cuántos soportes de luminarias debe instalarse, como mínimo, un electrodo de puesta a tierra en las redes de tierra?",
+      "o": [
+        "cada 2 soportes",
+        "cada 20 soportes",
+        "cada 5 soportes",
+        "cada 10 soportes"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-09, apartado 10: como mínimo un electrodo cada 5 soportes de luminarias, y siempre en el primero y en el último soporte de cada línea.",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 10"
+    },
+    {
+      "id": "e10-q25",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "q": "Según el REBT, ¿de qué clase serán las luminarias de alumbrado exterior?",
+      "o": [
+        "De clase I o de clase II",
+        "De clase II o de clase III",
+        "De clase III o de clase IV",
+        "De clase I exclusivamente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-09, apartado 9, establece que las luminarias serán de clase I o de clase II. El IP 23 figura en la guía técnica no vinculante, apartado 7.1, y no en ese apartado del REBT.",
+      "src": "REBT (RD 842/2002), ITC-BT-09, apartado 9"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e10-guia",
+      "title": "Especifico 10",
+      "d": "ESP",
+      "t": "Especifico 10",
+      "md": "Este tema cubre el alumbrado exterior e interior: normativa, eficiencia, control, mantenimiento y protecciones.\nLuminaria: conjunto óptico, mecánico y eléctrico equipado para recibir lámparas (Guía ITC-BT-09, 7.1).\nEficacia de las lámparas: más de 65 lm/W en vial, específico y ornamental (RD 1890/2008, ITC-EA-04).\nRendimiento de la luminaria: flujo de la luminaria entre el flujo de sus lámparas; ≥ 60 % en el resto de alumbrados.\nFactor de mantenimiento: iluminancia en servicio entre iluminancia inicial; 1 año = 4.000 horas; fm = FDFL · FSL · FDLU.\nMantenimiento: plan con reposición de lámparas, limpieza de luminarias e inspecciones; análisis de consumos al menos una vez al año.\nAccionamiento: más de 5 kW exige reloj astronómico o encendido centralizado; la regulación baja el flujo hasta un 50 %.\nReloj astronómico: ciclos de encendido diarios, semanales, mensuales o anuales (art. 8.2).\nCTE DB-HE 3: detección de presencia (infrarrojos, ultrasonidos, microondas, híbrido) y aprovechamiento de luz natural.\nVEEI = 100 · P / (S · Em); límite 3,0 para administrativo, 3,5 para aulas, 4,0 para almacenes y aparcamientos.\nREBT ITC-BT-09: diferencial máximo 300 mA, tierra máxima 30 Ω, cuadro IP 55 e IK 10, un electrodo cada 5 soportes.\nLuminarias de clase I o clase II (REBT ITC-BT-09, apartado 9)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Qué es una luminaria según la Guía ITC-BT-09",
+      "ans": "conjunto óptico, mecánico y eléctrico equipado para recibir lámparas",
+      "trap": "La fuente que emite la luz es la lámpara, no la luminaria."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Factor de mantenimiento (fm)",
+      "ans": "iluminancia media en servicio entre iluminancia media inicial",
+      "trap": "Es siempre menor que 1; la fracción invertida está mal."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Horas de funcionamiento de un año en el cálculo del fm",
+      "ans": "4.000 horas",
+      "trap": "8.760 horas es un año natural, no el valor del cálculo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Límites de diferencial y puesta a tierra en ITC-BT-09",
+      "ans": "300 mA de defecto y 30 Ω de puesta a tierra",
+      "trap": "Hay excepciones de 500 mA con 5 Ω y 1 A con 1 Ω."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "VEEI límite de uso administrativo en general",
+      "ans": "3,0 W/m² por cada 100 lux",
+      "trap": "Aulas 3,5; almacenes y aparcamientos 4,0."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Accionamiento obligatorio con más de 5 kW",
+      "ans": "reloj astronómico o encendido centralizado",
+      "trap": "La fotocélula sola solo se admite hasta 5 kW."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 10",
+      "cue": "Distancia a ventana para regular con luz natural (DB-HE 3.4)",
+      "ans": "menos de 5 metros",
+      "trap": "Además debe cumplirse la expresión T(Aw/A) > 0,11."
+    }
+  ]
+}

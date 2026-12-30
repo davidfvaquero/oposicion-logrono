@@ -1,0 +1,14 @@
+fuentes/
+node_modules/
+__pycache__/
+
+# Material privado y capturas: nunca al repositorio ni a la web
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+capturas/
+docs/capturas/

@@ -1,0 +1,700 @@
+{
+  "sources": {
+    "IDAE PCT-BT 2009, apdo. 1.1": {
+      "name": "IDAE, Pliego de Condiciones Técnicas de Instalaciones de Baja Temperatura (PET-REV, enero 2009), apdo. 1.1"
+    },
+    "IDAE PCT-BT 2009, apdo. 1.3.2.2": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 1.3.2.2 (mezclas anticongelantes)"
+    },
+    "IDAE PCT-BT 2009, anexo II.3": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo II, punto II.3 (captadores)"
+    },
+    "IDAE PCT-BT 2009, apdo. 2.1": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 2.1 (clasificación por principio de circulación)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.5.4 y VII.8": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.5.4 y anexo VII.8 (vasos de expansión)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.5.5": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.5.5 (purga de aire)"
+    },
+    "IDAE PCT-BT 2009, anexo VII.7": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo VII, punto VII.7 (válvulas)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.6": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.6 (circulación natural)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.8": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.8 (sistema de energía auxiliar)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.9": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.9 (sistema eléctrico y de control)"
+    },
+    "IDAE PCT-BT 2009, anexo VII.3": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo VII, punto VII.3 (acumuladores; interacumulador)"
+    },
+    "IDAE Guía ASIT (Guías IDAE 022), cap. 3.1": {
+      "name": "IDAE, Guía Técnica de Energía Solar Térmica (ASIT, Guías IDAE 022), cap. 3.1 (captadores)"
+    },
+    "IDAE Guía ASIT (Guías IDAE 022), orientación": {
+      "name": "IDAE, Guía Técnica de Energía Solar Térmica (ASIT, Guías IDAE 022), apartado de orientación e inclinación"
+    },
+    "IDAE Guía ASIT (Guías IDAE 022), cap. 10": {
+      "name": "IDAE, Guía Técnica de Energía Solar Térmica (ASIT, Guías IDAE 022), cap. 10 (calentamiento de piscinas)"
+    },
+    "CTE DB HE-4, apdo. 1": {
+      "name": "RD 732/2019, de 20 de diciembre (BOE-A-2019-18528), CTE DB HE-4, apdo. 1 (ámbito de aplicación)"
+    },
+    "CTE DB HE-4, apdo. 3.1": {
+      "name": "RD 732/2019, de 20 de diciembre (BOE-A-2019-18528), CTE DB HE-4, apdo. 3.1 (contribución renovable mínima)"
+    },
+    "CTE DB HE-4, apdo. 3.1.4": {
+      "name": "RD 732/2019, de 20 de diciembre (BOE-A-2019-18528), CTE DB HE-4, apdo. 3.1, punto 4 (bombas de calor)"
+    },
+    "RITE, IT 3.4.3 (texto consolidado)": {
+      "name": "RD 1027/2007 (RITE), IT 3.4.3 (texto consolidado, BOE-A-2007-15820)"
+    },
+    "RD 487/2022, anexo III, parte A, apdo. 7.c": {
+      "name": "RD 487/2022 (BOE A-2022-10297), anexo III, parte A, apartado 7.c (según RD 614/2024, BOE-A-2024-13422)"
+    },
+    "IDAE Guía ASIT (Guías IDAE 022), cap. 3.1.3": {
+      "name": "IDAE, Guía Técnica de Energía Solar Térmica (ASIT, Guías IDAE 022), capítulo 3.1.3, captadores sin cubierta"
+    },
+    "RD 487/2022, anexo III, parte A, apdo. 7.d": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo III, parte A, apartado 7.d"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.2.2": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.2.2 (orientación e inclinación)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.2.3": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.2.3 (conexionado de captadores)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.3.1": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.3.1 (acumuladores)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.3.2": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), apdo. 3.3.2 (situación de las conexiones)"
+    },
+    "IDAE PCT-BT 2009, anexo VIII.6": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo VIII, punto VIII.6 (montaje de tuberías)"
+    },
+    "IDAE PCT-BT 2009, anexo VIII.10": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo VIII, punto VIII.10 (pruebas de estanqueidad)"
+    },
+    "IDAE PCT-BT 2009, anexo IX": {
+      "name": "IDAE, PCT de Instalaciones de Baja Temperatura (PET-REV 2009), anexo IX (requisitos del contrato de mantenimiento)"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.2.3 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), apdo. 3.2.3",
+      "apartado": "apdo. 3.2.3",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.2.2 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), apdo. 3.2.2",
+      "apartado": "apdo. 3.2.2",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.3.1 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), apdo. 3.3.1",
+      "apartado": "apdo. 3.3.1",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, apdo. 3.3.2 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), apdo. 3.3.2",
+      "apartado": "apdo. 3.3.2",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, anexo VIII.10 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), anexo VIII.10",
+      "apartado": "anexo VIII.10",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, anexo VIII.6 (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), anexo VIII.6",
+      "apartado": "anexo VIII.6",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "IDAE PCT-BT 2009, anexo IX (fuente técnica (no normativa))": {
+      "name": "IDAE, Pliego de condiciones técnicas de instalaciones solares de baja temperatura (PET-REV, enero de 2009), anexo IX",
+      "apartado": "anexo IX",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_st_pliego_de_condiciones_tecnicas_baja_temperatura_09_a3c5aa42.pdf"
+    },
+    "RITE, IT 2.2.2.4.2": {
+      "name": "Real Decreto 1027/2007, RITE, IT 2.2.2.4.2",
+      "apartado": "IT 2.2.2.4.2 (circuito primario solar)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    }
+  },
+  "questions": [
+    {
+      "id": "e18-q01",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Frente a una instalación fotovoltaica, una solar térmica se distingue porque:",
+      "o": [
+        "Calienta un fluido con la radiación solar, sin generar electricidad",
+        "Solo funciona con radiación directa y nunca con radiación difusa",
+        "Genera electricidad y calor útil a la vez con el mismo captador plano instalado",
+        "Almacena electricidad en baterías de plomo para la noche"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El PCT de baja temperatura (apdo. 1.1) regula instalaciones solares térmicas para calentamiento de líquido: producen calor, no electricidad.",
+      "src": "IDAE PCT-BT 2009, apdo. 1.1"
+    },
+    {
+      "id": "e18-q02",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿Qué misión tiene el captador solar dentro de la instalación?",
+      "o": [
+        "Medir la energía aportada y registrarla para la facturación",
+        "Absorber la radiación y cederla al fluido que circula por él",
+        "Regular la presión del circuito y purgar el aire acumulado",
+        "Almacenar el agua caliente sanitaria hasta el momento en que se consume"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El PCT (anexo II, punto II.3) define el captador como dispositivo que absorbe la radiación solar y transmite la energía térmica a un fluido de trabajo que circula por su interior.",
+      "src": "IDAE PCT-BT 2009, anexo II.3"
+    },
+    {
+      "id": "e18-q03",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Un captador solar plano está formado, entre otros elementos, por:",
+      "o": [
+        "Tubos de vidrio al vacío, espejos parabólicos y seguidor solar",
+        "Cubierta opaca, serpentín de cobre, ánodo de sacrificio y rejilla",
+        "Cubierta transparente, absorbedor, aislamiento y carcasa",
+        "Placa de polímero negro, sin cubierta ni aislamiento térmico"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El captador plano tiene cubierta transparente, placa absorbedora, aislamiento y carcasa (Guía ASIT, cap. 3.1.1; PCT anexo II.3).",
+      "src": "IDAE Guía ASIT (Guías IDAE 022), cap. 3.1"
+    },
+    {
+      "id": "e18-q04",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿Qué ventaja principal ofrecen los captadores de tubos de vacío?",
+      "o": [
+        "Tienen mayor relación entre superficie de apertura y superficie bruta que los planos",
+        "Reducen las pérdidas térmicas gracias al vacío entre absorbedor y cubierta",
+        "Alcanzan mayor presión de trabajo y no necesitan vaso de expansión",
+        "Funcionan sin fluido caloportador y sin circuito hidráulico"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El vacío reduce las pérdidas térmicas por convección y conducción (Guía ASIT, cap. 3.1.2). Los modelos comparados en la tabla 6 presentan menor relación apertura/bruta que los planos.",
+      "src": "IDAE Guía ASIT (Guías IDAE 022), cap. 3.1"
+    },
+    {
+      "id": "e18-q05",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Los captadores no vidriados o descubiertos se emplean sobre todo en:",
+      "o": [
+        "Calefacción por suelo radiante en viviendas unifamiliares",
+        "Precalentamiento de aceite térmico en centrales termosolares",
+        "Climatización de piscinas y aplicaciones de baja temperatura",
+        "Producción de vapor para procesos industriales a 150 ºC"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La Guía ASIT, cap. 3.1.3, cita los captadores sin cubierta de material plástico para el calentamiento de piscinas; son adecuados para aplicaciones de baja temperatura.",
+      "src": "IDAE Guía ASIT (Guías IDAE 022), cap. 3.1.3"
+    },
+    {
+      "id": "e18-q06",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "En un sistema solar por termosifón, el fluido del circuito primario:",
+      "o": [
+        "Circula por diferencia de densidad, sin bomba, con el depósito arriba",
+        "Se mueve por un compresor que aspira el glicol del captador",
+        "Circula impulsado por una bomba y por una centralita electrónica diferencial",
+        "Circula solo por la noche, cuando el captador está más frío"
+      ],
+      "a": [
+        0
+      ],
+      "e": "En termosifón la circulación es natural: el fluido caliente sube al acumulador situado por encima del captador (PCT, apdo. 3.6).",
+      "src": "IDAE PCT-BT 2009, apdo. 3.6"
+    },
+    {
+      "id": "e18-q07",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "La circulación forzada se caracteriza por:",
+      "o": [
+        "Mover el fluido por gravedad desde el acumulador al captador",
+        "Funcionar únicamente en viviendas unifamiliares pequeñas",
+        "Usar una bomba y un sistema de control que mueve el fluido",
+        "No necesitar acumulador ni sistema de energía de apoyo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La circulación forzada usa bomba; el control diferencial de temperaturas la gobierna (PCT, apdos. 2.1 y 3.9).",
+      "src": "IDAE PCT-BT 2009, apdo. 2.1"
+    },
+    {
+      "id": "e18-q08",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿Para qué se añade anticongelante al agua del circuito primario?",
+      "o": [
+        "Para desinfectar el agua y prevenir la legionelosis en el acumulador",
+        "Para mejorar el sabor del agua caliente sanitaria de consumo",
+        "Para aumentar la presión del circuito y reducir el vaso de expansión",
+        "Para evitar que el fluido se congele y rompa captadores y tuberías"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El PCT, apdo. 1.3.2.2, contempla mezclas anticongelantes como protección contra heladas. Se seleccionan para las condiciones de la instalación.",
+      "src": "IDAE PCT-BT 2009, apdo. 1.3.2.2"
+    },
+    {
+      "id": "e18-q09",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "El interacumulador de una instalación solar térmica sirve para:",
+      "o": [
+        "Aislar hidráulicamente dos circuitos sin almacenar agua ni intercambiar calor",
+        "Intercambiar calor entre el captador y el circuito de calefacción",
+        "Regular el caudal de la bomba según la radiación solar recibida",
+        "Acumular ACS y calentarla mediante una superficie de intercambio con el primario"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El PCT (anexo VII, punto VII.3) llama interacumulador al acumulador con superficie de intercambio entre el fluido primario y el agua sanitaria.",
+      "src": "IDAE PCT-BT 2009, anexo VII.3"
+    },
+    {
+      "id": "e18-q10",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿Qué función cumple el vaso de expansión en el circuito primario?",
+      "o": [
+        "Absorber el aumento de volumen del fluido cuando se calienta",
+        "Filtrar las partículas sólidas que arrastra el fluido caliente",
+        "Medir la presión del circuito y cortar la bomba si baja",
+        "Purgar el aire que entra en el circuito al llenarlo de agua"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Al calentarse, el fluido se dilata; el vaso de expansión absorbe esa expansión y mantiene la presión dentro de los límites (PCT, apdo. 3.5.4 y anexo VII.8).",
+      "src": "IDAE PCT-BT 2009, apdo. 3.5.4 y VII.8"
+    },
+    {
+      "id": "e18-q11",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Los purgadores de una instalación solar se colocan:",
+      "o": [
+        "Junto al vaso de expansión, para regular su presión",
+        "En los puntos bajos, para vaciar el circuito de lodos",
+        "En los puntos altos, para expulsar el aire del circuito",
+        "En el acumulador, para evitar la estratificación del agua"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En los puntos altos de las baterías de captadores y donde pueda quedar aire acumulado se colocan purgadores (PCT, apdo. 3.5.5).",
+      "src": "IDAE PCT-BT 2009, apdo. 3.5.5"
+    },
+    {
+      "id": "e18-q12",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "La válvula de seguridad del circuito primario debe ser capaz de:",
+      "o": [
+        "Rellenar automáticamente el circuito con agua de la red",
+        "Cortar el paso de fluido cuando la bomba de circulación se detiene por avería",
+        "Mezclar el agua caliente con fría para limitar su temperatura",
+        "Derivar la potencia máxima del captador, incluso en forma de vapor"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El PCT (anexo VII, punto VII.7) exige que las válvulas de seguridad puedan derivar la potencia máxima del captador, incluso en forma de vapor, sin superar la presión máxima de trabajo.",
+      "src": "IDAE PCT-BT 2009, anexo VII.7"
+    },
+    {
+      "id": "e18-q13",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "El control diferencial de una instalación solar pone en marcha la bomba cuando:",
+      "o": [
+        "La radiación solar supera un valor fijo medido en W/m2 sobre el captador",
+        "El captador está más caliente que el acumulador en un salto fijado",
+        "La temperatura del acumulador baja del punto de consigna de ACS",
+        "El sistema de apoyo arranca y necesita agua precalentada"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El control compara la temperatura de captadores con la de acumulación y mantiene las bombas paradas con diferencias menores de 2 ºC y en marcha con diferencias mayores de 7 ºC (PCT, apdo. 3.9).",
+      "src": "IDAE PCT-BT 2009, apdo. 3.9"
+    },
+    {
+      "id": "e18-q14",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Como orientación inicial de diseño para ACS de uso anual constante en el hemisferio norte, ¿qué disposición suele recomendarse?",
+      "o": [
+        "Hacia el oeste, con inclinación de 15º y sin separación entre filas",
+        "Hacia el sur, con inclinación próxima a la latitud y sin sombras",
+        "Hacia el este, con inclinación de 60º y sombreado parcial",
+        "Hacia el norte, con inclinación próxima a la latitud del lugar"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El pliego técnico IDAE de 2009, apartado 3.2.2, toma el sur y la latitud como referencia para consumo anual constante; hay que evaluar las pérdidas de cada solución.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.2.2 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q15",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿Qué papel tiene el sistema de energía de apoyo en una instalación solar?",
+      "o": [
+        "Cubrir la demanda cuando la aportación solar no es suficiente",
+        "Calentar el glicol del primario cuando hay riesgo de helada",
+        "Almacenar el excedente solar para venderlo a la red eléctrica",
+        "Sustituir a los captadores durante los meses de verano"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Para asegurar la continuidad del suministro, toda instalación solar tiene un sistema de energía auxiliar (PCT, apdo. 3.8); complementa el aporte solar cuando el sol no basta.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.8"
+    },
+    {
+      "id": "e18-q16",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según la sección HE-4 vigente, la contribución renovable mínima para ACS es:",
+      "o": [
+        "El 50 % de la demanda anual de ACS, o el 40 % en edificios rehabilitados.",
+        "El 100 % de la demanda anual, salvo en edificios existentes",
+        "El 70 % de la demanda anual, o el 60 % si la demanda es menor de 5.000 l/d",
+        "El 60 % de la demanda anual, o el 50 % en viviendas unifamiliares"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HE-4 (RD 732/2019, apdo. 3.1) exige al menos el 70 % de la demanda energética anual de ACS y permite bajar al 60 % cuando la demanda de ACS es inferior a 5.000 l/d.",
+      "src": "CTE DB HE-4, apdo. 3.1"
+    },
+    {
+      "id": "e18-q17",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "¿A partir de qué demanda de ACS se aplica la exigencia de HE-4 en edificios nuevos?",
+      "o": [
+        "Con demanda de ACS superior a 100 litros al día, calculada según el anejo F",
+        "Con demanda superior a 500 litros al día, en cualquier tipo de edificio",
+        "Con demanda superior a 5.000 litros al día, solo en edificios existentes",
+        "Con demanda superior a 50 litros al día, calculada según el anejo F"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HE-4 se aplica a edificios de nueva construcción con demanda de ACS superior a 100 l/d, calculada según el anejo F (RD 732/2019, apdo. 1).",
+      "src": "CTE DB HE-4, apdo. 1"
+    },
+    {
+      "id": "e18-q18",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Para que una bomba de calor compute como renovable en HE-4, su SCOPdhw eléctrico debe ser:",
+      "o": [
+        "Superior a 3,5, con preparación de ACS no inferior a 60 ºC",
+        "Igual o superior a 2,5, con preparación de ACS no inferior a 45 ºC",
+        "Superior a 1,15, con preparación de ACS no inferior a 45 ºC",
+        "Superior a 2,0, con preparación de ACS no inferior a 50 ºC"
+      ],
+      "a": [
+        1
+      ],
+      "e": "DB HE 4, apdo. 3.1.4: SCOPdhw ≥2,5 en bombas eléctricas y ≥1,15 en las accionadas térmicamente. Se determina a la temperatura de preparación de ACS, no inferior a 45 ºC.",
+      "src": "CTE DB HE-4, apdo. 3.1.4"
+    },
+    {
+      "id": "e18-q19",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según la IT 3.4.3 del RITE, ¿qué debe hacerse en una instalación solar destinada a cumplir HE 4 y dotada del sistema de medida reglamentario?",
+      "o": [
+        "Instalar un contador de energía en cada captador del campo",
+        "Presentar el certificado de la instalación en el registro de la propiedad del edificio",
+        "Sustituir el fluido caloportador al final de cada temporada de calefacción",
+        "Seguir el consumo de ACS y la contribución renovable, y verificar cada año el cumplimiento de HE-4"
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 3.4.3: seguimiento de consumos y contribución renovable y verificación anual de HE 4. La IT 1.2.4.4 exige el sistema de medida en las instalaciones solares de más de 14 kW destinadas a cumplir HE 4.",
+      "src": "RITE, IT 3.4.3 (texto consolidado)"
+    },
+    {
+      "id": "e18-q20",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Si la acumulación solar no garantiza continuamente una temperatura superior a 60 ºC, ¿qué debe garantizarse antes de la distribución de ACS?",
+      "o": [
+        "Enfriarse por debajo de 20 ºC antes de distribuirse, para evitar la proliferación",
+        "Recircular sin tratamiento si el captador supera los 70 ºC",
+        "Quedarse entre 45 ºC y 50 ºC en el acumulador para no quemar en los grifos",
+        "Alcanzar 60 ºC en un acumulador final, por exigencia frente a legionela"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo III.A.7.d del RD 487/2022 exige alcanzar luego 60 ºC en un acumulador final antes de distribuir el ACS cuando el aprovechamiento solar no garantiza continuamente una temperatura superior a ese valor.",
+      "src": "RD 487/2022, anexo III, parte A, apdo. 7.d"
+    },
+    {
+      "id": "e18-q21",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿cuál es el límite general de superficie de una fila de captadores en serie y qué excepción admite?",
+      "o": [
+        "10 m²; puede ampliarse justificadamente en ciertos usos industriales o refrigeración por absorción, hasta el máximo del fabricante",
+        "10 m²; solo puede ampliarse en instalaciones residenciales",
+        "20 m²; puede ampliarse en refrigeración por absorción sin límite",
+        "10 m² en todos los casos, sin posibilidad de ampliación"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 3.2.3 fija 10 m² y admite ampliación justificada en ciertos usos industriales y refrigeración por absorción, hasta el máximo del fabricante.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.2.3 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q22",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿para qué se emplea generalmente el retorno invertido entre baterías de captadores?",
+      "o": [
+        "Para invertir el sentido del flujo en verano y en invierno",
+        "Para igualar recorridos y repartir los caudales",
+        "Para reducir la pérdida de carga del circuito primario",
+        "Para que el agua baje del acumulador hacia los captadores"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apdo. 3.2.3 busca un flujo equilibrado con recorridos iguales; si no es posible, se usan válvulas de equilibrado.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.2.3 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q23",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, si el consumo es preferente en invierno, ¿qué inclinación óptima se toma como referencia?",
+      "o": [
+        "La latitud del lugar aumentada en diez grados",
+        "Una inclinación fija de treinta grados en toda España",
+        "Noventa grados, para captar solo la radiación directa",
+        "La latitud del lugar disminuida en diez grados"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apdo. 3.2.2 parte de la latitud y suma 10º cuando el consumo se concentra en invierno; resta 10º si es estival.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.2.2 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q24",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, para aplicaciones combinadas con acumulación centralizada, ¿qué configuración y proporción debe tener el depósito?",
+      "o": [
+        "Horizontal, con relación largo/diámetro mayor que dos",
+        "Inclinado 45º para favorecer la estratificación",
+        "Vertical, con relación altura/diámetro menor que uno",
+        "Vertical, con relación altura/diámetro mayor que dos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 3.3.1 exige, para aplicaciones combinadas con acumulación centralizada, depósito vertical con relación altura/diámetro superior a dos.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.3.1 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q25",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿a qué altura se sitúa preferentemente la entrada de agua caliente del intercambiador al acumulador?",
+      "o": [
+        "En el fondo, junto a la entrada de agua fría",
+        "En la parte superior, junto a la salida de consumo",
+        "Entre el 50 % y el 75 % de la altura total",
+        "En el punto medio exacto de la altura del depósito"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 3.3.2 recomienda preferentemente situar la entrada entre el 50 % y el 75 % de la altura; la salida fría va por abajo.",
+      "src": "IDAE PCT-BT 2009, apdo. 3.3.2 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q26",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según la IT 2.2.2.4 del RITE, ¿a qué presión se hace la prueba de resistencia mecánica del circuito primario solar?",
+      "o": [
+        "A 3 bar en todo caso, sin multiplicar la presión de trabajo",
+        "A la presión máxima de trabajo, con un mínimo de 6 bar",
+        "A 1,5 veces la presión máxima de trabajo, mínimo 3 bar",
+        "A 2 veces la presión máxima de trabajo, sin mínimo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 2.2.2.4.2 fija 1,5 veces la presión máxima de trabajo del primario, con un mínimo de 3 bar, y exige comprobar las líneas de seguridad.",
+      "src": "RITE, IT 2.2.2.4.2"
+    },
+    {
+      "id": "e18-q27",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿con qué pendiente se montan los tramos horizontales de tubería?",
+      "o": [
+        "Ascendente del 1 % en el sentido de la circulación",
+        "Ascendente del 5 % en sentido contrario al flujo",
+        "Descendente del 1 % en el sentido de la circulación",
+        "Horizontal, sin pendiente, para evitar bolsas de aire"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo VIII.6 pide pendiente ascendente del 1 % para que el aire no quede atrapado en bolsas.",
+      "src": "IDAE PCT-BT 2009, anexo VIII.6 (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q28",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿cuál es la frecuencia mínima de mantenimiento preventivo de una instalación con 30 m² de superficie útil homologada de captación?",
+      "o": [
+        "Cada tres meses, sea cual sea la superficie instalada",
+        "Una vez al año, con independencia de la superficie",
+        "Cada dos años, cuando el apoyo es eléctrico",
+        "Cada seis meses por superar los veinte m²"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo IX.1 fija al menos una revisión anual hasta 20 m² de superficie útil homologada y una cada seis meses por encima.",
+      "src": "IDAE PCT-BT 2009, anexo IX (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q29",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, ¿quién lleva normalmente a cabo el plan de vigilancia?",
+      "o": [
+        "La empresa mantenedora, con dos visitas al año",
+        "El órgano competente de la comunidad autónoma",
+        "El usuario, asesorado por el instalador",
+        "El fabricante de los captadores, cada temporada"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo IX.2 distingue vigilancia, mantenimiento preventivo y correctivo; normalmente el usuario realiza la vigilancia asesorado por el instalador.",
+      "src": "IDAE PCT-BT 2009, anexo IX (fuente técnica (no normativa))"
+    },
+    {
+      "id": "e18-q30",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "q": "Según el pliego técnico IDAE de 2009, si en algún mes el aporte solar supera el 110 % de la demanda, ¿cuál es una de las medidas contempladas?",
+      "o": [
+        "Tapado o vaciado parcial del campo, con visitas",
+        "Sustituir los captadores por otros de menor superficie",
+        "Cerrar la válvula de seguridad y purgar el circuito",
+        "Aumentar el volumen del acumulador solar instalado"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo IX.1 contempla, entre otras medidas, tapado o vaciado parcial, así como desvío de excedentes o redimensionado; prevé visitas para el tapado o vaciado y la reposición.",
+      "src": "IDAE PCT-BT 2009, anexo IX (fuente técnica (no normativa))"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e18-guia",
+      "title": "Especifico 18",
+      "d": "ESP",
+      "t": "Especifico 18",
+      "md": "Una instalación solar térmica aprovecha la radiación para calentar un fluido y producir ACS, apoyo a la calefacción o climatización de piscinas.\nNo genera electricidad: eso es la solar fotovoltaica.\nLos captadores pueden ser planos, de tubos de vacío o no vidriados; el vacío reduce pérdidas y los descubiertos sirven para piscinas.\nEl primario puede llevar agua con anticongelante y se mueve por termosifón o por circulación forzada con bomba y control diferencial.\nEl calor se transfiere al agua de consumo en un intercambiador o interacumulador.\nEl vaso de expansión absorbe la dilatación, los purgadores sacan el aire de los puntos altos y la válvula de seguridad evita la sobrepresión, incluso con vapor.\nOrientación sur, inclinación cercana a la latitud y sin sombras: son criterios iniciales; se comprueba la solución para el consumo y el emplazamiento concretos.\nEl sistema de apoyo cubre la demanda cuando no hay sol suficiente.\nHE 4 se aplica a obra nueva con más de 100 l/d de ACS; exige un 70 % de contribución renovable, reducible al 60 % si la demanda es inferior a 5.000 l/d.\nSi el aprovechamiento solar no garantiza continuamente más de 60 ºC, se deben alcanzar 60 ºC en un acumulador final antes de distribuir el ACS.\nLa IT 3.4.3 del RITE obliga a seguir el consumo de ACS y la contribución renovable, y a verificar HE-4 cada año, en las instalaciones con sistema de medida de energía suministrada.\nSegún el pliego técnico IDAE de 2009 (fuente técnica no normativa), cada fila en serie no pasa generalmente de 10 m², con excepciones justificadas en ciertos usos industriales y refrigeración por absorción y el retorno invertido iguala recorridos y caudales entre baterías.\nLa inclinación de partida es la latitud: se le suman 10º si el consumo es invernal y se le restan 10º si es estival.\nEl acumulador se prefiere vertical; en aplicaciones combinadas con acumulación centralizada, con altura/diámetro mayor de dos, y el agua caliente entra preferentemente entre el 50 % y el 75 % de su altura.\nEn montaje, los tramos horizontales llevan pendiente ascendente del 1 % y la prueba de resistencia se hace a 1,5 veces la presión máxima, con 3 bar de mínimo.\nEl contrato de mantenimiento dura al menos lo que la garantía y marca revisión anual hasta 20 m² de superficie útil homologada y semestral por encima.\nEl mantenimiento se ordena en vigilancia del usuario, preventivo del técnico especializado y correctivo; ante sobreaporte contempla, entre otras medidas, tapar o vaciar parte del campo, desviar excedentes o redimensionar.\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "70 %",
+      "ans": "Contribución renovable mínima de HE-4 para ACS; baja al 60 % si la demanda es menor de 5.000 l/d.",
+      "trap": "No es el 50 %: ese valor no aparece en HE-4 vigente."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "sur + latitud",
+      "ans": "Orientación e inclinación recomendadas para ACS durante todo el año.",
+      "trap": "No es el norte ni una inclinación fija de 60º."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "glicol",
+      "ans": "Anticongelante del circuito primario.",
+      "trap": "No se añade al agua de consumo ni sustituye a la desinfección."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "vaso de expansión",
+      "ans": "Absorbe la dilatación del fluido al calentarse.",
+      "trap": "No purga aire (eso es el purgador) ni regula la temperatura."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "60 ºC",
+      "ans": "Temperatura mínima del acumulador final de ACS frente a legionela.",
+      "trap": "El captador puede estar a 70 ºC, pero el acumulador de consumo debe llegar a 60 ºC."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "10 m²",
+      "ans": "Según el pliego IDAE de 2009, límite general por fila en serie, con excepciones justificadas para ciertos usos industriales o refrigeración por absorción.",
+      "trap": "No son 20 m²: ese valor aparece en la frecuencia de mantenimiento."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 18",
+      "cue": "20 m²",
+      "ans": "Según el pliego IDAE de 2009, superficie útil homologada: revisión anual hasta 20 m² y semestral por encima.",
+      "trap": "No confundir con el límite de 10 m² por fila en serie."
+    }
+  ]
+}

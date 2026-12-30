@@ -1,0 +1,663 @@
+{
+  "sources": {
+    "RD 809/2021, art. 1.2": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 2.2": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.3": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.4": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.5": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.6": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.7 y anexo III, apdo. 4.1": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.10": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.11 y anexo V": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 6.5 y anexo III, apdo. 1": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, apdo. 2.1": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, apdo. 2.2": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, apdo. 2.3": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, tabla 1": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, tabla 1, nota 1.ª": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, tabla 2": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo III, tabla 3": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, preámbulo": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo I, apdo. 1.9": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, anexo II, apdo. 1.a": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 5.1": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 7.2": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 7.4": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 7.5": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 9.5": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 13": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 4.5": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 8.2.b": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    },
+    "RD 809/2021, art. 12": {
+      "name": "Real Decreto 809/2021, de 21 de septiembre, Reglamento de equipos a presión (BOE A-2021-16407), texto consolidado"
+    }
+  },
+  "questions": [
+    {
+      "id": "e23-q01",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué es un equipo a presión?",
+      "o": [
+        "Cualquier recipiente cerrado, cualquiera que sea su presión",
+        "Únicamente las calderas de vapor y las autoclaves de hospital",
+        "Cualquier elemento diseñado y fabricado para contener fluidos a más de 0,5 bar",
+        "Únicamente las botellas y botellones de gases comprimidos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 2.2 llama equipo a presión a todo elemento diseñado y fabricado para contener fluidos a presión superior a 0,5 bar.",
+      "src": "RD 809/2021, art. 2.2"
+    },
+    {
+      "id": "e23-q02",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿A qué equipos se aplica este Reglamento?",
+      "o": [
+        "A los equipos cuya presión máxima admisible supere los 0,5 bar",
+        "A los equipos cuya presión máxima admisible supere los 10 bares",
+        "A los equipos nuevos salidos de fábrica y aún sin instalar",
+        "A todas las tuberías de agua y a sus accesorios de fontanería"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1.2 fija el ámbito en los equipos con presión máxima admisible superior a 0,5 bar. El artículo 1.3 excluye las redes de agua de suministro.",
+      "src": "RD 809/2021, art. 1.2"
+    },
+    {
+      "id": "e23-q03",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según la regla general del artículo 6.4, ¿qué tipos de entidad pueden realizar inspecciones periódicas?",
+      "o": [
+        "La empresa fabricante del equipo o su distribuidor autorizado en España",
+        "El propio usuario del equipo o su servicio interno de mantenimiento",
+        "La consejería de industria o el ayuntamiento donde radica la planta",
+        "Una empresa instaladora de equipos a presión o un organismo de control"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 6.4 dice que las inspecciones periódicas las realiza una empresa instaladora de equipos a presión o un organismo de control habilitado.",
+      "src": "RD 809/2021, art. 6.4"
+    },
+    {
+      "id": "e23-q04",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Dónde queda el certificado de inspección?",
+      "o": [
+        "El original se queda en la empresa instaladora y no se entrega",
+        "Original al usuario y copia a la entidad que lo inspeccionó",
+        "Se remite íntegro al ayuntamiento y el usuario recibe un resguardo",
+        "Se archiva en la comunidad autónoma y se destruye al año siguiente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.6 deja el original del certificado en poder del usuario y una copia en poder de la entidad que hizo la inspección.",
+      "src": "RD 809/2021, art. 6.6"
+    },
+    {
+      "id": "e23-q05",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué establece el anexo III?",
+      "o": [
+        "Los precios máximos de venta de los equipos y de sus accesorios",
+        "Los plazos de inspección, los agentes y los niveles de inspección",
+        "Las reglas de fabricación y el marcado CE de los recipientes a presión",
+        "Los colores y el etiquetado de las tuberías de la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.5 remite al anexo III, que fija los agentes, la periodicidad y los niveles de inspección.",
+      "src": "RD 809/2021, art. 6.5 y anexo III, apdo. 1"
+    },
+    {
+      "id": "e23-q06",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué es la inspección de nivel A?",
+      "o": [
+        "Inspección con el equipo parado y desmontaje total de sus partes internas",
+        "Inspección únicamente visual desde fuera, sin acceder al equipo",
+        "Prueba hidrostática con agua a presión superior a la de diseño",
+        "Inspección con el equipo en servicio, sin necesidad de ponerlo fuera de servicio"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo III, apartado 2.1, define el nivel A como inspección en servicio: no es necesario poner fuera de servicio el equipo.",
+      "src": "RD 809/2021, anexo III, apdo. 2.1"
+    },
+    {
+      "id": "e23-q07",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿En qué consiste, con carácter general, la inspección de nivel B?",
+      "o": [
+        "Fuera de servicio: visual, espesores, accesorios de seguridad y ensayos no destructivos si hacen falta",
+        "En servicio: visual y espesores sin parar el equipo, con ensayos no destructivos si se precisan",
+        "Fuera de servicio: solo visual de la chapa y la pintura, sin medir espesores ni probar accesorios",
+        "Fuera de servicio: prueba hidrostática con agua y revisión de la válvula, sin medir espesores"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo III, apartado 2.2, exige una comprobación de nivel A, visual de las zonas críticas, espesores, accesorios de seguridad y los ensayos no destructivos necesarios, con el equipo fuera de servicio.",
+      "src": "RD 809/2021, anexo III, apdo. 2.2"
+    },
+    {
+      "id": "e23-q08",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué es el nivel C?",
+      "o": [
+        "En servicio: visual y espesores sin parar el equipo, con ensayos si se precisan",
+        "Fuera de servicio: solo revisión documental del expediente y del libro",
+        "Fuera de servicio: nivel B más prueba hidrostática o especial sustitutiva",
+        "En servicio: comprobación de manómetros y de la válvula de seguridad"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo III, apartado 2.3, añade al nivel B una prueba hidrostática o una prueba especial sustitutiva indicada por el fabricante o autorizada por el órgano autonómico competente.",
+      "src": "RD 809/2021, anexo III, apdo. 2.3"
+    },
+    {
+      "id": "e23-q09",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según la tabla 1 del anexo III, ¿cada cuánto se inspecciona a nivel A un recipiente de categoría II con fluido del grupo 1?",
+      "o": [
+        "Cada 3 años, según la tabla 1 del anexo III",
+        "Cada 2 años, según la tabla 1 del anexo III",
+        "Cada 4 años, según la tabla 1 del anexo III",
+        "Cada 6 años, según la tabla 1 del anexo III"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 1 del anexo III: la empresa instaladora hace el nivel A cada 3 años en las categorías I-1, II-1, III-2 y IV-2.",
+      "src": "RD 809/2021, anexo III, tabla 1"
+    },
+    {
+      "id": "e23-q10",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según la tabla 1 del anexo III, ¿cada cuánto se inspecciona a nivel B un recipiente de categoría II con fluido del grupo 1?",
+      "o": [
+        "Cada 4 años, según la tabla 1 del anexo III",
+        "Cada 12 años, según la tabla 1 del anexo III",
+        "Cada 6 años, según la tabla 1 del anexo III",
+        "Cada 9 años, según la tabla 1 del anexo III"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Tabla 1 del anexo III: el organismo de control habilitado hace el nivel B cada 6 años en las categorías I-1, II-1, III-2 y IV-2.",
+      "src": "RD 809/2021, anexo III, tabla 1"
+    },
+    {
+      "id": "e23-q11",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según el Reglamento de equipos a presión, ¿qué inspección periódica corresponde a los extintores de incendios?",
+      "o": [
+        "Inspección de nivel A cada año, como cualquier recipiente a presión",
+        "Pruebas de nivel C cada 5 años, por empresas mantenedoras habilitadas",
+        "Inspección de nivel B cada mes, por su carácter portátil y ligero",
+        "Inspección de nivel A cada 5 años y de nivel B cada 10 años"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Nota 1.ª de la tabla 1 del anexo III: los extintores de incendios solo se someten a pruebas de nivel C cada cinco años, hechas por empresas mantenedoras habilitadas.",
+      "src": "RD 809/2021, anexo III, tabla 1, nota 1.ª"
+    },
+    {
+      "id": "e23-q12",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Cuáles son los plazos de inspección de los equipos para vapor o agua sobrecalentada incluidos en la tabla 2 del anexo III?",
+      "o": [
+        "Nivel A cada 10 años, nivel B cada 5 y nivel C cada 2 años",
+        "Nivel A cada 2 años, nivel B cada 4 y nivel C cada 8 años",
+        "Nivel A cada 3 años, nivel B cada 6 y nivel C cada 12 años",
+        "Nivel A cada 1 año, nivel B cada 3 y nivel C cada 6 años"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 2 del anexo III: nivel A cada 1 año (empresa instaladora), nivel B cada 3 años y nivel C cada 6 años (organismo de control).",
+      "src": "RD 809/2021, anexo III, tabla 2"
+    },
+    {
+      "id": "e23-q13",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué placa deben llevar los equipos sometidos a inspecciones periódicas?",
+      "o": [
+        "Una etiqueta adhesiva con el color del fluido que contiene",
+        "Un libro de visitas donde firma el inspector cada año",
+        "Un registro telemático en la sede del organismo de control",
+        "Una placa de instalación e inspecciones periódicas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 6.7 y el anexo III, apartado 4.1, obligan a una placa de instalación e inspecciones periódicas, con fechas y niveles de inspección.",
+      "src": "RD 809/2021, art. 6.7 y anexo III, apdo. 4.1"
+    },
+    {
+      "id": "e23-q14",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué hace el agente de inspección si detecta un riesgo grave e inminente durante la inspección?",
+      "o": [
+        "El agente termina la inspección y anota la incidencia en el acta",
+        "El agente paraliza la instalación y lo comunica al órgano competente",
+        "El agente lo comunica al usuario para que corrija la deficiencia en plazo",
+        "El agente propone una nueva fecha de inspección sin paralizar"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.10: el agente que detecta un riesgo grave e inminente paraliza la instalación y lo notifica de inmediato al órgano competente de la comunidad autónoma.",
+      "src": "RD 809/2021, art. 6.10"
+    },
+    {
+      "id": "e23-q15",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué reglamento sustituye este?",
+      "o": [
+        "El Reglamento de aparatos a presión del Real Decreto 1244/1979, de 4 de abril",
+        "El Reglamento de ascensores aprobado por el Real Decreto 203/2016",
+        "El Reglamento de equipos a presión del Real Decreto 2060/2008",
+        "El Reglamento de instalaciones de gas del Real Decreto 919/2006"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El preámbulo dice que este reglamento sustituye al aprobado por el Real Decreto 2060/2008. El Real Decreto 1244/1979 fue sustituido antes por el de 2060/2008.",
+      "src": "RD 809/2021, preámbulo"
+    },
+    {
+      "id": "e23-q16",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué hace el usuario antes de la inspección?",
+      "o": [
+        "Dispone medios y prepara equipos para que se haga en seguridad",
+        "Apaga la instalación y deja el acceso libre al inspector",
+        "Encarga por su cuenta la inspección al fabricante del equipo",
+        "Llama a la policía local para que esté presente durante la visita"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 6.3 obliga al usuario a disponer los medios necesarios y a preparar equipos e instalaciones para que la inspección se realice en condiciones de seguridad.",
+      "src": "RD 809/2021, art. 6.3"
+    },
+    {
+      "id": "e23-q17",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Cómo se aplican los plazos reglamentarios de inspección periódica?",
+      "o": [
+        "Son mínimos y pueden alargarse si el equipo funciona bien y sin fugas",
+        "Son orientativos y cada usuario fija libremente su calendario",
+        "Son máximos y deben acortarse si el estado del equipo lo exige",
+        "Son iguales para todos los equipos, sin admitir variaciones"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 6.5 considera los plazos como máximos: deben disminuirse si el organismo de control habilitado considera que el estado del equipo lo requiere, y hay que notificarlo al órgano competente.",
+      "src": "RD 809/2021, art. 6.5"
+    },
+    {
+      "id": "e23-q18",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Tuberías de categoría I-2 o II-2: ¿es obligatoria la inspección de nivel C?",
+      "o": [
+        "Obligatoria cada 6 años, con independencia del grupo de fluido",
+        "Obligatoria cada mes, por el riesgo de las tuberías de vapor",
+        "Obligatoria solo si lo exige la póliza del seguro del usuario",
+        "No es obligatoria"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 3 del anexo III: para las categorías I-2 y II-2 el nivel C figura como «No obligatorio».",
+      "src": "RD 809/2021, anexo III, tabla 3"
+    },
+    {
+      "id": "e23-q19",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué normas se usan para inspeccionar?",
+      "o": [
+        "Las normas UNE 192011 u otras equivalentes de seguridad",
+        "Las normas UNE-EN ISO 9001 de gestión de la calidad",
+        "Las instrucciones técnicas del Reglamento de baja tensión",
+        "Las normas UNE-EN ISO 14001 de gestión ambiental"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 6.11 remite a los procedimientos de la serie UNE 192011 u otras normas de seguridad equivalente, en cuanto no contradigan el Reglamento. Su anexo V recoge el listado.",
+      "src": "RD 809/2021, art. 6.11 y anexo V"
+    },
+    {
+      "id": "e23-q20",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Ante quién presenta la entidad inspectora los certificados de las inspecciones de nivel B y C?",
+      "o": [
+        "El fabricante del equipo y su servicio técnico autorizado en la zona",
+        "El órgano competente de la comunidad autónoma donde radica",
+        "El usuario, que los archiva junto al libro del equipo en su sede",
+        "El registro mercantil de la provincia donde está la planta"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 6.6: las entidades que realizan las inspecciones de nivel B o C presentan los certificados ante el órgano competente de la comunidad autónoma.",
+      "src": "RD 809/2021, art. 6.6"
+    },
+    {
+      "id": "e23-q21",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Qué categoría de empresa instaladora se exige para ejecutar instalaciones de equipos a presión que requieran proyecto?",
+      "o": [
+        "Categoría ERP-1, válida para reparar equipos de cualquier categoría",
+        "Categoría ERP-2, que solo habilita para montar equipos transportables",
+        "Categoría EIP-2, con persona técnica titulada universitaria",
+        "Categoría EIP-1, válida para cualquier instalación con proyecto"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo I, apartado 1.9, reserva la categoría EIP-1 para instalaciones sin proyecto y exige la EIP-2, con una persona técnica titulada universitaria, para las que requieren proyecto.",
+      "src": "RD 809/2021, anexo I, apdo. 1.9"
+    },
+    {
+      "id": "e23-q22",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según el supuesto general del anexo II.1.a, ¿qué suma obliga a presentar proyecto de instalación?",
+      "o": [
+        "La suma de PS por volumen superior a 25.000 bar·litro, incluidos todos los equipos",
+        "La suma de Pms por volumen superior a 25.000 bar·litro de los equipos conectados permanentemente, con las exclusiones reglamentarias",
+        "La suma de Pms por volumen igual o superior a 25.000 bar·litro, sin exclusiones",
+        "La suma de Pms por volumen superior a 50.000 bar·litro de los equipos conectados permanentemente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo II.1.a exige proyecto cuando la suma de Pms en bar por volumen en litros de los equipos conectados permanentemente supera 25.000, con exclusiones. Hay otros supuestos en los apartados siguientes.",
+      "src": "RD 809/2021, anexo II, apdo. 1.a"
+    },
+    {
+      "id": "e23-q23",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Para poner en servicio una instalación con equipos de categorías I a IV, ¿qué se exige con carácter previo?",
+      "o": [
+        "Acreditar las condiciones de seguridad ante la comunidad autónoma, que puede admitir declaración responsable",
+        "Comunicar el montaje solo al colegio profesional de la persona instaladora",
+        "Presentar exclusivamente al fabricante el certificado de montaje",
+        "Acreditar las condiciones de seguridad ante el ayuntamiento, sin intervención autonómica"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 5.1 pide acreditar previamente las condiciones de seguridad ante el órgano competente de la comunidad autónoma, que puede aceptar una declaración responsable.",
+      "src": "RD 809/2021, art. 5.1"
+    },
+    {
+      "id": "e23-q24",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Cuál de estos trabajos no tiene la consideración de reparación a efectos del reglamento?",
+      "o": [
+        "Sustituir juntas o cambiar accesorios por otros de iguales o superiores características",
+        "Corregir una fisura en la virola de un depósito que contiene fluido peligroso",
+        "Soldar de nuevo una parte de la envolvente sometida a presión del equipo",
+        "Rehacer una unión permanente del cuerpo a presión de una caldera de vapor"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 7.2 excluye de la consideración de reparación la sustitución de juntas y el cambio de accesorios por otros de iguales o superiores características o función.",
+      "src": "RD 809/2021, art. 7.2"
+    },
+    {
+      "id": "e23-q25",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Tras reparar las partes sometidas a presión de un equipo, ¿quién debe inspeccionarlo antes de volver a ponerlo en servicio?",
+      "o": [
+        "La propia empresa reparadora, que emite su certificado sin intervención de tercero",
+        "Un organismo de control habilitado, que realiza las pruebas y controles que considere necesarios",
+        "La empresa instaladora de categoría EIP-1 que tenga el equipo en su instalación",
+        "Una inspección de nivel B realizada por la empresa instaladora de la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 7.4 exige que todo equipo reparado sea inspeccionado por un organismo de control habilitado, que emite el certificado. El 7.5 añade la inspección de nivel C cuando el anexo III la prevé para esa categoría. El anexo III, apartado 2.2, reserva el nivel B a organismos de control.",
+      "src": "RD 809/2021, art. 7.4"
+    },
+    {
+      "id": "e23-q26",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según el artículo 9.5, salvo regulación específica de una ITC, ¿con qué periodicidad mínima examina el usuario las instalaciones, equipos y dispositivos de control?",
+      "o": [
+        "Al menos una vez cada dos años",
+        "Al menos una vez al año",
+        "Al menos una vez cada cinco años",
+        "Al menos una vez cada tres años"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 9.5 obliga a mantener el equipo según las instrucciones del fabricante y a examinar al menos una vez al año el estado superficial, fugas, manómetros, válvulas y purgas. Si una ITC regula este apartado, se sigue lo indicado en ella.",
+      "src": "RD 809/2021, art. 9.5"
+    },
+    {
+      "id": "e23-q27",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Si un accidente causa daños importantes a las personas o a la instalación, ¿en qué plazo máximo se notifica a la comunidad autónoma?",
+      "o": [
+        "En un plazo no superior a veinticuatro horas",
+        "En un plazo no superior a quince días hábiles",
+        "En un plazo no superior a siete días naturales",
+        "En un plazo no superior a setenta y dos horas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 13 fija una notificación lo antes posible y nunca más tarde de veinticuatro horas; después el usuario remite un informe en el plazo de un mes.",
+      "src": "RD 809/2021, art. 13"
+    },
+    {
+      "id": "e23-q28",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "Según el artículo 4.5, ¿qué se considera una nueva instalación?",
+      "o": [
+        "El cambio de fluido por otro del mismo grupo de riesgo",
+        "La sustitución de una válvula por otra de características iguales",
+        "El cambio de emplazamiento de la instalación",
+        "La inspección periódica de una instalación sin modificarla"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 4.5 considera nueva instalación el cambio de emplazamiento de las instalaciones.",
+      "src": "RD 809/2021, art. 4.5"
+    },
+    {
+      "id": "e23-q29",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Cuál de estos cambios es una modificación importante de un equipo a presión según el artículo 8.2.b?",
+      "o": [
+        "Aumentar únicamente la presión máxima de servicio, sin alterar la PS ni otros datos de diseño",
+        "Cambiar una junta por otra de iguales características, sin alterar el diseño",
+        "Aumentar la presión máxima admisible PS del equipo",
+        "Sustituir un manómetro por otro de iguales características, sin alterar el diseño"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 8.2.b incluye aumentar la presión máxima admisible PS, distinta de la presión máxima de servicio Pms. También incluye cambios de temperatura que puedan influir en el material y otras alteraciones enumeradas.",
+      "src": "RD 809/2021, art. 8.2.b"
+    },
+    {
+      "id": "e23-q30",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "q": "¿Quién puede autorizar condiciones particulares especiales distintas de las del reglamento, como sustituir el fluido de prueba?",
+      "o": [
+        "El órgano competente de la comunidad autónoma, con informe favorable de un organismo de control",
+        "El organismo de control habilitado, mediante acta tras inspeccionar la instalación",
+        "La empresa instaladora habilitada, con el visto bueno de la puesta en servicio",
+        "El fabricante del equipo, si lo refleja expresamente en sus instrucciones de uso"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 12 permite al órgano competente de la comunidad autónoma autorizar condiciones especiales, a solicitud del titular y con informe favorable de un organismo de control habilitado. Deben garantizar un nivel de seguridad equivalente.",
+      "src": "RD 809/2021, art. 12"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e23-guia",
+      "title": "Especifico 23",
+      "d": "ESP",
+      "t": "Especifico 23",
+      "md": "El Real Decreto 809/2021 aprueba el Reglamento de equipos a presión.\nSe aplica a equipos que superan 0,5 bar de presión máxima admisible.\nHay inspecciones periódicas de tres niveles: A, B y C.\nNivel A: inspección en servicio, sin poner fuera de servicio el equipo.\nNivel B: por regla general, inspección fuera de servicio realizada por un organismo de control habilitado; véase el anexo III para las excepciones.\nNivel C: nivel B más prueba hidrostática de presión o prueba especial sustitutiva admitida.\nEl artículo 6 y el anexo III determinan qué agente puede realizar cada inspección: no basta con ser empresa instaladora para poder hacerlas todas.\nEl certificado se queda con el usuario (original) y con la entidad (copia).\nHay placa de instalación e inspecciones periódicas con fechas y niveles.\nAnte un riesgo grave e inminente, se paraliza y se avisa a la comunidad autónoma.\nEste Reglamento sustituye al del Real Decreto 2060/2008.\nLa empresa instaladora se habilita por declaración responsable: EIP-1 para instalaciones sin proyecto y EIP-2 con proyecto y persona técnica.\nCon carácter general hay proyecto si la suma de Pms por volumen de equipos conectados permanentemente supera 25.000 bar·litro, con exclusiones; para ciertos equipos con llama, calor con riesgo de sobrecalentamiento o reacciones químicas, el umbral es 10.000.\nTras una reparación, un organismo de control habilitado inspecciona el equipo; antes de volver al servicio se hace nivel C cuando el anexo III lo exige.\nEl usuario examina al menos una vez al año y lleva un registro; los accidentes graves se notifican en 24 horas.\nEl cambio de emplazamiento es nueva instalación; las modificaciones importantes se reevalúan como equipo nuevo."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "0,5 bar",
+      "ans": "Límite del Reglamento: equipo a presión supera 0,5 bar.",
+      "trap": "No confundir con 1 bar ni con 5 bar."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "Nivel A",
+      "ans": "Inspección en servicio, sin parar nada.",
+      "trap": "No es fuera de servicio."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "Nivel C",
+      "ans": "Nivel B más prueba hidrostática de presión o prueba especial sustitutiva admitida.",
+      "trap": "No es solo mirar ni solo documentos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "Certificado",
+      "ans": "Original al usuario y copia a la entidad que inspeccionó.",
+      "trap": "No se queda solo en la empresa ni se tira."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "Riesgo grave e inminente",
+      "ans": "El agente paraliza la instalación y lo comunica al órgano competente.",
+      "trap": "No espera a que ocurra el accidente."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "EIP-2",
+      "ans": "Empresa instaladora para instalaciones con proyecto, con persona técnica titulada universitaria.",
+      "trap": "EIP-1 solo cubre instalaciones sin proyecto."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 23",
+      "cue": "25.000 bar·litro",
+      "ans": "Umbral de la suma Pms × volumen de equipos permanentemente conectados, con exclusiones, en el supuesto del anexo II.1.a.",
+      "trap": "Otros supuestos del anexo II pueden exigir proyecto con otros umbrales."
+    }
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "sources": {
+    "RD 244/2019, artículo 4.1.a Modalidad sin excedentes": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 4.1.a",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 244/2019, artículo 3.d Instalación aislada": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 3.d",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 244/2019, artículo 3.h Potencia instalada": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 3.h",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 244/2019, artículo 4.2.a Modalidad con excedentes acogida a compensación": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 4.2.a",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 1699/2011, artículo 2.1 Ámbito de aplicación": {
+      "name": "Real Decreto 1699/2011, conexión a red de instalaciones de producción de pequeña potencia (BOE-A-2011-19242, texto consolidado 27/11/2026)",
+      "apartado": "artículo 2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-19242"
+    },
+    "RD 1699/2011, artículo 9 Procedimiento de conexión abreviada": {
+      "name": "Real Decreto 1699/2011, conexión a red de instalaciones de producción de pequeña potencia (BOE-A-2011-19242, texto consolidado 27/11/2026)",
+      "apartado": "artículo 9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-19242"
+    },
+    "RD 1699/2011, artículo 12.2 Condiciones de conexión": {
+      "name": "Real Decreto 1699/2011, conexión a red de instalaciones de producción de pequeña potencia (BOE-A-2011-19242, texto consolidado 27/11/2026)",
+      "apartado": "artículo 12.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-19242"
+    },
+    "RD 1699/2011, artículo 12.3 Contribución a la tensión": {
+      "name": "Real Decreto 1699/2011, conexión a red de instalaciones de producción de pequeña potencia (BOE-A-2011-19242, texto consolidado 27/11/2026)",
+      "apartado": "artículo 12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-19242"
+    },
+    "RD 1699/2011, artículo 12.4 Factor de potencia": {
+      "name": "Real Decreto 1699/2011, conexión a red de instalaciones de producción de pequeña potencia (BOE-A-2011-19242, texto consolidado 27/11/2026)",
+      "apartado": "artículo 12.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-19242"
+    },
+    "ITC-BT-40, apartado 4.3 Instalaciones generadoras interconectadas": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 4.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 4.2 Instalaciones generadoras asistidas": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 4.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 4.3.4 Control de la energía reactiva": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 4.3.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 5 Cables de conexión": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 7 Protecciones": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 8 Instalaciones de puesta a tierra": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 8",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-40, apartado 8.2.2 Instalaciones generadoras asistidas (puesta a tierra)": {
+      "name": "ITC-BT-40 Instalaciones generadoras de baja tensión (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 8.2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "ITC-BT-18, apartado 10 Tomas de tierra independientes": {
+      "name": "ITC-BT-18 Instalaciones de puesta a tierra (REBT, Real Decreto 842/2002, BOE-A-2002-18099)",
+      "apartado": "apartado 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-18"
+    },
+    "IDAE, PCT aisladas, apartado 3.4 Regulador de carga": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartado 3.4",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT aisladas, apartado 3.2.6 Condiciones Estándar de Medida": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartado 3.2.6",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT aisladas, apartado 3.2.8 TONC": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartado 3.2.8",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT aisladas, apartado 5.2.3.1 Diodos de derivación": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.2.3.1",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT aisladas, apartado 5.2.3.3 Tolerancia de potencia y corriente": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.2.3.3",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT aisladas, apartado 5.9.1 Toma de tierra": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones aisladas de red» (PCT-A-REV, febrero 2009) — Fuente técnica (no normativa)",
+      "apartado": "apartados 5.2.4 y 5.9.1",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_aisladas_de_red_09_bec59187.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 5.2.1 Normas de los módulos": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.2.1",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 5.4.2 Características del inversor": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.4.2",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 5.4.6.2 Rendimiento del inversor": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.4.6.2",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 5.4.7 Grado de protección del inversor": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 5.4.7",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 7.2.3 Performance ratio": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 7.2.3",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "IDAE, PCT conectadas a red, apartado 8.2.6 Mantenimiento preventivo": {
+      "name": "IDAE, «Pliego de condiciones técnicas de instalaciones conectadas a red» (PCT-C-REV, julio 2011) — Fuente técnica (no normativa)",
+      "apartado": "apartado 8.2.6",
+      "url": "https://idae.es/sites/default/files/documentos/publicaciones_idae/documentos_5654_fv_pliego_condiciones_tecnicas_instalaciones_conectadas_a_red_c20_julio_2011_426c3c8f.pdf"
+    },
+    "INSST, Erga Formación Profesional 116 (2024), prevención en cubiertas": {
+      "name": "INSST, «Claves para la prevención de riesgos laborales en la ejecución de instalaciones solares fotovoltaicas sobre cubiertas», revista Erga Formación Profesional n.º 116 (2024), artículo de opinión — Fuente técnica (no normativa)",
+      "apartado": "sección Opinión",
+      "url": "https://www.insst.es/documents/94886/8136651/ERGA+Formaci%C3%B3n+Profesional+-+N%C3%BAmero+116+-+A%C3%B1o+2024.pdf"
+    },
+    "COIT, Energía Solar Fotovoltaica, apartados 2.1 y 2.2 Células": {
+      "name": "Colegio Oficial de Ingenieros de Telecomunicación (COIT), «Energía Solar Fotovoltaica» (informe del Grupo de Nuevas Actividades Profesionales) — Fuente técnica (no normativa)",
+      "apartado": "apartados 2.1 y 2.2",
+      "url": "https://www.coit.es/"
+    },
+    "COIT, Energía Solar Fotovoltaica, pág. 44 Orientación e inclinación": {
+      "name": "Colegio Oficial de Ingenieros de Telecomunicación (COIT), «Energía Solar Fotovoltaica» (informe del Grupo de Nuevas Actividades Profesionales) — Fuente técnica (no normativa)",
+      "apartado": "pág. 44",
+      "url": "https://www.coit.es/"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 8.2.2": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-40, apartado 8.2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.2": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.4": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-40, apartado 4.3.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 5": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-40, apartado 5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 7": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-40, apartado 7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 8": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-40, apartado 8",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 10": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión (texto consolidado del BOE)",
+      "apartado": "ITC-BT-18, apartado 10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-18"
+    },
+    "Real Decreto 244/2019, de 5 de abril, autoconsumo (BOE-A-2019-5089), artículo 4.1.a": {
+      "name": "Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones del autoconsumo de energía eléctrica, artículo 4.1.a.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "Real Decreto 244/2019, de 5 de abril, autoconsumo (BOE-A-2019-5089), artículo 4.2.a": {
+      "name": "Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones del autoconsumo de energía eléctrica, artículo 4.2.a.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 244/2019, artículo 4.2.c Modalidad con excedentes compartidos": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 4.2.c (excedentes compartidos: una sola instalación en la red del consumidor principal)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    },
+    "RD 244/2019, artículo 4.8 Gestor de autoconsumo": {
+      "name": "Real Decreto 244/2019, de 5 de abril, autoconsumo de energía eléctrica (BOE-A-2019-5089, texto consolidado 27/11/2026)",
+      "apartado": "artículo 4.8 (gestor de autoconsumo: cualquier persona física o jurídica)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+    }
+  },
+  "questions": [
+    {
+      "id": "e04-q01",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el RD 244/2019, ¿qué debe llevar una instalación de autoconsumo sin excedentes?",
+      "o": [
+        "un mecanismo antivertido que impida inyectar energía excedentaria a la red",
+        "un contador que registre la energía vertida a la red en cada hora",
+        "un contrato de compensación de excedentes con la distribuidora",
+        "una potencia instalada superior a 100 kW"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.1.a exige un mecanismo antivertido en el autoconsumo sin excedentes; el artículo 3.k lo define como el dispositivo que impide en todo momento el vertido de energía a la red.",
+      "src": "RD 244/2019, artículo 4.1.a Modalidad sin excedentes"
+    },
+    {
+      "id": "e04-q02",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el RD 244/2019, ¿cuándo se considera aislada una instalación de generación?",
+      "o": [
+        "cuando su potencia no supera 100 kW",
+        "cuando no inyecta energía excedentaria a la red",
+        "cuando no existe en ningún momento capacidad física de conexión eléctrica con la red, ni directa ni indirectamente",
+        "cuando se desconecta de la red mediante un interruptor cuando no hay consumo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 3.d exige que no exista en ningún momento capacidad física de conexión. Las instalaciones desconectadas con dispositivos interruptores no se consideran aisladas.",
+      "src": "RD 244/2019, artículo 3.d Instalación aislada"
+    },
+    {
+      "id": "e04-q03",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación fotovoltaica, ¿qué se toma como potencia instalada a efectos del RD 244/2019?",
+      "o": [
+        "la potencia pico de los módulos fotovoltaicos",
+        "la potencia máxima del inversor o la suma de las potencias máximas de los inversores",
+        "la potencia contratada en el punto de suministro",
+        "la potencia nominal del contador bidireccional"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3.h dice que, en fotovoltaicas, la potencia instalada es la potencia máxima del inversor o la suma de las de los inversores, no la de los módulos.",
+      "src": "RD 244/2019, artículo 3.h Potencia instalada"
+    },
+    {
+      "id": "e04-q04",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Hasta qué potencia total de instalaciones de producción puede un autoconsumo con excedentes acogerse a la modalidad con compensación?",
+      "o": [
+        "100 kW",
+        "500 kW",
+        "1 MW",
+        "10 kW"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.2.a.ii exige que la potencia total de las instalaciones de producción asociadas no sea superior a 100 kW. También exige fuente renovable y un contrato de compensación de excedentes.",
+      "src": "RD 244/2019, artículo 4.2.a Modalidad con excedentes acogida a compensación"
+    },
+    {
+      "id": "e04-q05",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Hasta qué potencia se aplica el RD 1699/2011 a instalaciones conectadas a líneas de tensión no superior a 1 kV de la distribuidora?",
+      "o": [
+        "100 kW",
+        "10 kW",
+        "1.000 kW",
+        "5 MW"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 2.1 fija 100 kW para líneas de hasta 1 kV. La cifra de 1.000 kW del apartado 2 se refiere a líneas de hasta 36 kV y a tecnologías concretas.",
+      "src": "RD 1699/2011, artículo 2.1 Ámbito de aplicación"
+    },
+    {
+      "id": "e04-q06",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Hasta qué potencia puede usarse el procedimiento de conexión abreviada del RD 1699/2011?",
+      "o": [
+        "100 kW",
+        "15 kW",
+        "1 MW",
+        "10 kW"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 9.1 limita el procedimiento abreviado a instalaciones de potencia no superior a 10 kW que se conecten en un punto con suministro de potencia igual o superior.",
+      "src": "RD 1699/2011, artículo 9 Procedimiento de conexión abreviada"
+    },
+    {
+      "id": "e04-q07",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿A partir de qué potencia nominal debe ser trifásica la conexión a la red de una instalación de generación?",
+      "o": [
+        "superior a 10 kW",
+        "superior a 5 kW",
+        "superior a 15 kW",
+        "superior a 25 kW"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 12.2 exige conexión trifásica cuando la potencia nominal supera 15 kW, con un desequilibrio entre fases inferior a 5 kW.",
+      "src": "RD 1699/2011, artículo 12.2 Condiciones de conexión"
+    },
+    {
+      "id": "e04-q08",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Como norma general, ¿qué factor de potencia debe tener la energía suministrada a la red cuando la instalación trabaja por encima del 25 % de su potencia nominal?",
+      "o": [
+        "superior a 0,90",
+        "superior a 0,95",
+        "superior a 0,98",
+        "superior a 0,85"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 12.4 fija un factor de potencia superior a 0,98 por encima del 25 % de potencia nominal. Hay excepciones para instalaciones del Reglamento (UE) 2016/631, que la pregunta no contempla.",
+      "src": "RD 1699/2011, artículo 12.4 Factor de potencia"
+    },
+    {
+      "id": "e04-q09",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según la ITC-BT-40 (apartado 4.3), ¿qué deben impedir los dispositivos de las instalaciones generadoras interconectadas a la red de baja tensión?",
+      "o": [
+        "la alimentación de la red de distribución durante la noche",
+        "la conexión de generadores de más de 800 VA",
+        "el funcionamiento en isla de la red de distribución",
+        "las sobretensiones que provoca la red de distribución en el punto de conexión"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 4.3 exige dispositivos que limiten la inyección de corriente continua y la generación de sobretensiones, y que impidan el funcionamiento en isla de la red de distribución.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3"
+    },
+    {
+      "id": "e04-q10",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación generadora asistida, si la red de distribución pública tiene el neutro puesto a tierra, ¿qué esquema de puesta a tierra se aplica?",
+      "o": [
+        "TN-S",
+        "TT",
+        "IT",
+        "TN-C"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 8.2.2 de la ITC-BT-40 establece el esquema TT: las masas de la instalación van a una tierra independiente de la del neutro de la red.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 8.2.2"
+    },
+    {
+      "id": "e04-q11",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué generadores asistidos pueden realizar maniobras de transferencia de carga sin corte?",
+      "o": [
+        "los de potencia superior a 50 kVA",
+        "los de potencia superior a 100 kVA",
+        "los de potencia superior a 10 kVA",
+        "todos los generadores portátiles"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.2 de la ITC-BT-40 solo permite la transferencia sin corte a los generadores de potencia superior a 100 kVA, con los requisitos que fija.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e04-q12",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En la transferencia de carga sin corte de una instalación asistida, ¿cuánto tiempo máximo puede mantenerse la interconexión con la red?",
+      "o": [
+        "15 segundos",
+        "5 segundos",
+        "1 segundo",
+        "1 minuto"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.2 de la ITC-BT-40 exige equipo de sincronización y dice que la interconexión no puede mantenerse más de 5 segundos.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e04-q13",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En instalaciones con generadores asíncronos, ¿qué factor de potencia mínimo debe tener la instalación a potencia nominal?",
+      "o": [
+        "0,90",
+        "0,70",
+        "0,86",
+        "0,95"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 4.3.4 de la ITC-BT-40 fija que, con generadores asíncronos, el factor de potencia no será inferior a 0,86 a potencia nominal. Se instalan condensadores si hace falta.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.4"
+    },
+    {
+      "id": "e04-q14",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En la modalidad con excedentes compartidos del RD 244/2019, ¿cuántas instalaciones de generación puede haber y dónde se conectan?",
+      "o": [
+        "Una sola, conectada a la red interior del consumidor principal.",
+        "Una por cada consumidor asociado, conectada en su propia red interior particular.",
+        "Dos como máximo, una por cada comercializadora que suministre.",
+        "Una sola, conectada directamente a la red de distribución."
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 4.2.c: en la modalidad con excedentes compartidos solo puede existir una instalación de generación, conectada a la red interior del consumidor principal, que autoconsume primero la energía generada y comparte con el resto de consumidores asociados la energía horaria excedentaria.",
+      "src": "RD 244/2019, artículo 4.2.c Modalidad con excedentes compartidos"
+    },
+    {
+      "id": "e04-q15",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Un generador de autoconsumo con excedentes se instala en una vivienda con circuito independiente. ¿Qué sensibilidad debe tener el diferencial tipo A de su cuadro?",
+      "o": [
+        "100 mA",
+        "30 mA",
+        "300 mA",
+        "500 mA"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.3 de la ITC-BT-40 exige diferencial tipo A de 30 mA en instalaciones de viviendas o accesibles al público en zonas residenciales.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3"
+    },
+    {
+      "id": "e04-q16",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿A partir de qué potencia instalada un generador de autoconsumo sin excedentes debe conectarse por un circuito independiente y dedicado?",
+      "o": [
+        "superior a 3 kVA",
+        "superior a 500 VA",
+        "superior a 800 VA",
+        "superior a 1.500 VA"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 4.3 de la ITC-BT-40 establece que los generadores sin excedentes de potencia instalada superior a 800 VA se conectan por circuito independiente y dedicado.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3"
+    },
+    {
+      "id": "e04-q17",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el RD 244/2019, ¿quién puede ser gestor de autoconsumo de una instalación colectiva?",
+      "o": [
+        "Únicamente la empresa comercializadora que suministra al consumidor principal.",
+        "Solo uno de los consumidores asociados que pertenezca a la propia instalación de generación.",
+        "Solo el titular de la instalación de generación, sea o no consumidor.",
+        "Cualquier persona física o jurídica, sin necesidad de formar parte del autoconsumo."
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 4.8: el gestor de autoconsumo puede ser cualquier persona física o jurídica, sin que sea necesario que forme parte del autoconsumo; si los consumidores asociados lo designan por acuerdo, representa a todos ellos.",
+      "src": "RD 244/2019, artículo 4.8 Gestor de autoconsumo"
+    },
+    {
+      "id": "e04-q18",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué instrucción del REBT regula la puesta a tierra de las instalaciones generadoras de baja tensión?",
+      "o": [
+        "la ITC-BT-52, sobre infraestructura para la recarga de vehículos eléctricos",
+        "la ITC-BT-09, sobre alumbrado exterior",
+        "la ITC-BT-28, sobre locales de pública concurrencia",
+        "la ITC-BT-40, en su apartado 8"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 8 de la ITC-BT-40 regula los sistemas de puesta a tierra de las centrales generadoras según funcionen aisladas, asistidas o interconectadas. La ITC-BT-18 es la norma general de puesta a tierra.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 8"
+    },
+    {
+      "id": "e04-q19",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el RD 1699/2011 (artículo 12.3), ¿qué límite no puede superar la contribución de los generadores al incremento o caída de tensión en la línea de distribución?",
+      "o": [
+        "el 2,5 % de la tensión nominal de la red",
+        "el 1 % de la tensión nominal de la red",
+        "el 10 % de la tensión nominal de la red",
+        "el 5 % de la tensión nominal de la red"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 12.3 fija que, en el escenario más desfavorable, la contribución no debe ser superior al 2,5 % de la tensión nominal de la red de baja o media tensión.",
+      "src": "RD 1699/2011, artículo 12.3 Contribución a la tensión"
+    },
+    {
+      "id": "e04-q20",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según la ITC-BT-18 (apartado 10), ¿cuándo se considera independiente una toma de tierra respecto de otra?",
+      "o": [
+        "cuando están separadas más de 100 metros",
+        "cuando ambas tienen la misma resistencia",
+        "cuando el valor de cada una es inferior a 10 ohmios",
+        "cuando, al circular por una la máxima corriente de defecto prevista, la otra no alcanza más de 50 V respecto a un punto de potencial cero"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 10 de la ITC-BT-18 dice que son independientes si la corriente máxima de defecto por una no causa en la otra una tensión respecto a tierra de referencia superior a 50 V.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 10"
+    },
+    {
+      "id": "e04-q21",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación fotovoltaica conectada a red que no lleva baterías, ¿qué equipo del esquema de una instalación aislada deja de ser necesario?",
+      "o": [
+        "la toma de tierra de la estructura",
+        "el regulador de carga del acumulador",
+        "el cuadro de protecciones de continua",
+        "el inversor de conexión a la red"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En las aisladas, el regulador de carga protege la batería frente a sobrecargas y sobredescargas (PCT aisladas, 3.4.1). Sin baterías no hay nada que proteger: el regulador deja de ser necesario.",
+      "src": "IDAE, PCT aisladas, apartado 3.4 Regulador de carga"
+    },
+    {
+      "id": "e04-q22",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el informe del COIT, ¿qué inclinación óptima se toma para los módulos fotovoltaicos en España?",
+      "o": [
+        "la latitud del lugar menos 10º",
+        "la latitud del lugar más 10º",
+        "45º en cualquier lugar de España",
+        "igual a la latitud del lugar"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El informe toma como orientación óptima el sur y como inclinación óptima la latitud del lugar menos 10º. Las pérdidas por orientación, inclinación y sombras se calculan aparte (DB-HE del CTE).",
+      "src": "COIT, Energía Solar Fotovoltaica, pág. 44 Orientación e inclinación"
+    },
+    {
+      "id": "e04-q23",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué condiciones definen las Condiciones Estándar de Medida (CEM) de un módulo fotovoltaico?",
+      "o": [
+        "1000 W/m², AM 1,5 G, incidencia normal y 25 °C de célula",
+        "1000 W/m², AM 1,5 G, incidencia a 30º y 20 °C de célula",
+        "800 W/m², AM 1,0 G, incidencia normal y 25 °C de célula",
+        "800 W/m², AM 1,5 G, incidencia normal y 20 °C de ambiente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Las CEM son irradiancia de 1000 W/m², distribución espectral AM 1,5 G, incidencia normal y temperatura de célula de 25 °C. La potencia pico se declara en esas condiciones.",
+      "src": "IDAE, PCT aisladas, apartado 3.2.6 Condiciones Estándar de Medida"
+    },
+    {
+      "id": "e04-q24",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "La temperatura de operación nominal de la célula (TONC) se define con 800 W/m², 20 °C de temperatura ambiente y…",
+      "o": [
+        "1 m/s de velocidad de viento",
+        "0,5 m/s de velocidad de viento",
+        "2 m/s de velocidad de viento",
+        "5 m/s de velocidad de viento"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La TONC se define a 800 W/m², AM 1,5 G, 20 °C de temperatura ambiente y viento de 1 m/s (PCT aisladas, 3.2.8).",
+      "src": "IDAE, PCT aisladas, apartado 3.2.8 TONC"
+    },
+    {
+      "id": "e04-q25",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué tecnología de célula ofrece, en general, mayor rendimiento por unidad de superficie?",
+      "o": [
+        "las células de silicio amorfo",
+        "las células de silicio policristalino",
+        "las células de silicio monocristalino",
+        "las células de teluro de cadmio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En fabricación industrial, el informe da hasta el 15 % para monocristalino y el 13 % para multicristalino. La capa delgada (silicio amorfo, CdTe, CIGS) tuvo históricamente la mitad de la eficiencia récord del monocristalino.",
+      "src": "COIT, Energía Solar Fotovoltaica, apartados 2.1 y 2.2 Células"
+    },
+    {
+      "id": "e04-q26",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Para qué llevan diodos de derivación (bypass) los módulos fotovoltaicos?",
+      "o": [
+        "para limitar la corriente inversa de la batería por la noche",
+        "para medir la irradiancia en el plano del generador",
+        "para evitar daños en las células por sombreados parciales",
+        "para elevar la tensión de salida de cada rama en serie"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El diodo de derivación da un camino alternativo a la corriente de la rama cuando una parte del módulo queda sombreada, y así se evitan averías y puntos calientes.",
+      "src": "IDAE, PCT aisladas, apartado 5.2.3.1 Diodos de derivación"
+    },
+    {
+      "id": "e04-q27",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Al recibir los módulos, su potencia máxima y su corriente de cortocircuito reales deben quedar, respecto a los valores de catálogo, dentro de…",
+      "o": [
+        "un margen del ±2 %",
+        "un margen del ±5 %",
+        "un margen del ±10 %",
+        "un margen del ±15 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El pliego admite el módulo si la potencia máxima y la corriente de cortocircuito, referidas a condiciones estándar, caen en el ±5 % del valor nominal de catálogo.",
+      "src": "IDAE, PCT aisladas, apartado 5.2.3.3 Tolerancia de potencia y corriente"
+    },
+    {
+      "id": "e04-q28",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué norma UNE-EN recoge los requisitos de seguridad de los módulos fotovoltaicos?",
+      "o": [
+        "la norma UNE-EN 62446-1",
+        "la norma UNE-EN 61215",
+        "la norma UNE-EN 62108",
+        "la serie UNE-EN 61730"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Según el pliego (5.2.1), la seguridad del módulo se cualifica con la serie UNE-EN 61730. La 61215 cualifica el diseño de módulos de silicio cristalino y la 62108 los de concentración (CPV). La 62446-1 no aparece en ese apartado.",
+      "src": "IDAE, PCT conectadas a red, apartado 5.2.1 Normas de los módulos"
+    },
+    {
+      "id": "e04-q29",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué hace el seguidor del punto de máxima potencia (MPPT) de un inversor fotovoltaico?",
+      "o": [
+        "ajustar la tensión de entrada al punto de máxima potencia",
+        "corregir el factor de potencia con energía reactiva",
+        "limitar la corriente de salida al cortocircuito del módulo",
+        "fijar la frecuencia de salida en 50 Hz ante variaciones de carga"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El MPPT busca de forma automática el punto de la curva del generador donde el producto tensión-corriente es máximo, que cambia con la irradiancia y la temperatura.",
+      "src": "IDAE, PCT conectadas a red, apartado 5.4.2 Características del inversor"
+    },
+    {
+      "id": "e04-q30",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el pliego del IDAE para instalaciones conectadas a red, el rendimiento de potencia del inversor debe ser como mínimo…",
+      "o": [
+        "95 % al 50 % de la potencia nominal y 97 % a plena carga",
+        "90 % al 50 % de la potencia nominal y 92 % a plena carga",
+        "85 % al 50 % de la potencia nominal y 90 % a plena carga",
+        "92 % al 50 % de la potencia nominal y 94 % a plena carga"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El pliego exige un rendimiento de potencia no inferior al 92 % a media carga y al 94 % a potencia nominal, medido según la norma de acondicionadores de potencia.",
+      "src": "IDAE, PCT conectadas a red, apartado 5.4.6.2 Rendimiento del inversor"
+    },
+    {
+      "id": "e04-q31",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "¿Qué grado de protección mínima exige el pliego a un inversor instalado a la intemperie?",
+      "o": [
+        "IP20",
+        "IP65",
+        "IP44",
+        "IP30"
+      ],
+      "a": [
+        1
+      ],
+      "e": "A la intemperie se pide IP65. En el interior se admite IP20 en lugares inaccesibles y IP30 si el inversor está en un lugar accesible.",
+      "src": "IDAE, PCT conectadas a red, apartado 5.4.7 Grado de protección del inversor"
+    },
+    {
+      "id": "e04-q32",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación de continua por encima de 48 V, ¿qué elementos deben conectarse a la toma de tierra?",
+      "o": [
+        "el borne negativo del acumulador y sus fusibles",
+        "la cubierta del edificio y la canalización de los cables",
+        "la estructura y los marcos metálicos de los módulos",
+        "los terminales de las cargas de consumo y el inversor"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Con tensiones nominales de continua superiores a 48 V se conectan a tierra la estructura soporte y los marcos metálicos de los módulos, con la misma tierra que el resto de la instalación.",
+      "src": "IDAE, PCT aisladas, apartado 5.9.1 Toma de tierra"
+    },
+    {
+      "id": "e04-q33",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "Según el artículo de la revista Erga del INSST sobre paneles fotovoltaicos en cubiertas, ¿qué riesgo se considera especialmente grave?",
+      "o": [
+        "los sobreesfuerzos lumbares",
+        "la radiación ultravioleta",
+        "el amianto de las cubiertas",
+        "la caída a distinto nivel"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo (sección de opinión, no norma) señala que, además de los riesgos del montaje electromecánico, la caída a distinto nivel es un riesgo especialmente grave en cubierta.",
+      "src": "INSST, Erga Formación Profesional 116 (2024), prevención en cubiertas"
+    },
+    {
+      "id": "e04-q34",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación fotovoltaica conectada a red, el pliego del IDAE fija la visita de mantenimiento preventivo…",
+      "o": [
+        "mensual hasta 100 kWp y trimestral por encima de esa potencia",
+        "anual en todos los casos, sin depender de la potencia",
+        "semestral hasta 100 kWp y anual por encima de esa potencia",
+        "anual hasta 100 kWp y semestral por encima de esa potencia"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El pliego pide al menos una visita anual hasta 100 kWp y semestral para el resto, con informe técnico de cada visita y registro en el libro de mantenimiento.",
+      "src": "IDAE, PCT conectadas a red, apartado 8.2.6 Mantenimiento preventivo"
+    },
+    {
+      "id": "e04-q35",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "q": "En una instalación fotovoltaica, ¿qué expresa el rendimiento energético o performance ratio (PR)?",
+      "o": [
+        "la eficiencia de la instalación en uso real",
+        "la potencia pico del generador frente a la del inversor",
+        "el rendimiento del inversor medido a plena carga",
+        "la energía consumida frente a la energía vertida a la red"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El PR es la eficiencia de la instalación en condiciones reales de trabajo. Tiene en cuenta temperatura, cableado, dispersión y suciedad, seguimiento del punto de máxima potencia e inversor (PCT conectadas a red, 7.2.3).",
+      "src": "IDAE, PCT conectadas a red, apartado 7.2.3 Performance ratio"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e04-guia",
+      "title": "Especifico 4",
+      "d": "ESP",
+      "t": "Especifico 4",
+      "md": "Este tema trata las instalaciones generadoras de baja tensión (ITC-BT-40 del REBT), que se clasifican en aisladas, asistidas e interconectadas, y el autoconsumo (RD 244/2019 y RD 1699/2011).\nEl autoconsumo sin excedentes lleva un mecanismo antivertido que impide en todo momento verter energía a la red.\nEl autoconsumo con excedentes puede acogerse a compensación si la fuente es renovable y la potencia total no supera 100 kW; en fotovoltaica, la potencia instalada es la del inversor o la suma de inversores, no la de los módulos.\nUna instalación es aislada si no existe en ningún momento capacidad física de conexión con la red. Desconectarla con un interruptor no la hace aislada.\nEl RD 1699/2011 se aplica hasta 100 kW en líneas de hasta 1 kV. La conexión abreviada llega a 10 kW y la conexión trifásica es obligatoria por encima de 15 kW.\nEl factor de potencia suministrado a la red, por encima del 25 % de la potencia nominal, debe ser superior a 0,98; la contribución de los generadores al incremento o caída de tensión no supera el 2,5 % de la tensión nominal.\nEn asistidas, la transferencia sin corte solo es posible con generadores de más de 100 kVA y la interconexión no puede durar más de 5 segundos; en interconectadas, los dispositivos impiden el funcionamiento en isla de la red de distribución.\nDiferencial tipo A de 30 mA en viviendas y zonas residenciales. Generadores sin excedentes de más de 800 VA van por circuito independiente.\nGeneradores asíncronos: factor de potencia no inferior a 0,86 a potencia nominal. Síncronos: diferencias máximas de ±8 % en tensión, ±0,1 Hz y ±10º. Protecciones mínimas: mínima tensión al 85 %, sobretensión al 110 %, frecuencia fuera de 49-51 Hz y cables para el 125 % de la intensidad máxima.\nPuesta a tierra: apartado 8 de la ITC-BT-40. Asistida con red de neutro a tierra: esquema TT. Aisladas: red de tierras independiente. ITC-BT-18: una toma de tierra es independiente si, con la máxima corriente de defecto por la otra, no supera 50 V.\nUna aislada se dimensiona a partir del consumo previsto y necesita acumulador y regulador de carga; la conectada a red trabaja en paralelo con la red y el inversor sigue el punto de máxima potencia.\nLa separación entre filas depende de la altura de la fila y de la latitud del lugar. Los seguidores de uno o dos ejes captan más pero ocupan más superficie.\nCondiciones estándar de medida (CEM): 1000 W/m², AM 1,5 G, incidencia normal y 25 °C de célula. La TONC se mide a 800 W/m², 20 °C de ambiente y 1 m/s de viento.\nEn células, el silicio monocristalino rinde más que el policristalino y la lámina delgada amorfa queda por debajo del 10 %.\nLos diodos de derivación protegen las células en sombreados parciales. En recepción se admiten ±5 % en potencia máxima y corriente de cortocircuito, y la seguridad del módulo la cubre la serie UNE-EN 61730.\nEl inversor de red es fuente de corriente, se autoconmuta, sigue el punto de máxima potencia y no funciona en isla; el pliego pide 92 % de rendimiento al 50 % y 94 % a plena carga, e IP65 a la intemperie.\nPor encima de 48 V de continua se pone a tierra la estructura y los marcos de los módulos. En cubierta el riesgo más grave es la caída a distinto nivel: primero protección colectiva y después arnés a línea de vida.\nMantenimiento preventivo: visita anual hasta 100 kWp y semestral por encima, con informe y libro de mantenimiento. El performance ratio (PR) compara la producción real con la teórica y recoge todas las pérdidas."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Modalidad de autoconsumo sin excedentes",
+      "ans": "mecanismo antivertido que impide verter energía a la red",
+      "trap": "Sin excedentes no es lo mismo que acogerse a compensación; es un dispositivo obligatorio."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Potencia instalada de una fotovoltaica",
+      "ans": "potencia máxima del inversor o suma de inversores",
+      "trap": "No es la potencia pico de los módulos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Límite de potencia para la compensación de excedentes",
+      "ans": "100 kW",
+      "trap": "10 kW es el límite de la conexión abreviada, no de la compensación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Puesta a tierra de una instalación generadora de baja tensión",
+      "ans": "ITC-BT-40, apartado 8",
+      "trap": "La ITC-BT-18 es la norma general de tierras, no la específica de generadores."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Esquema de puesta a tierra de una asistida con red de neutro a tierra",
+      "ans": "TT",
+      "trap": "No es TN: las masas van a una tierra independiente de la del neutro."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Diferencial tipo A de un generador en vivienda",
+      "ans": "30 mA",
+      "trap": "100 mA y 300 mA no son el valor exigido."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Rendimiento mínimo del inversor conectado a red",
+      "ans": "92 % al 50 % y 94 % a plena carga",
+      "trap": "No es el 85 % que el pliego de aisladas usa en su ejemplo de cálculo; el de red exige 92 % y 94 %."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Riesgo más grave al montar paneles en cubierta",
+      "ans": "caída a distinto nivel",
+      "trap": "Los riesgos del montaje electromecánico existen, pero el artículo destaca la caída de altura."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Frecuencia de la revisión preventiva en conectada a red",
+      "ans": "anual hasta 100 kWp y semestral por encima",
+      "trap": "No es mensual: el pliego habla de visita anual o semestral."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 4",
+      "cue": "Para qué sirven los diodos de derivación del módulo",
+      "ans": "proteger las células en sombreados parciales",
+      "trap": "No bloquean la corriente inversa nocturna; eso es el diodo de bloqueo."
+    }
+  ]
+}

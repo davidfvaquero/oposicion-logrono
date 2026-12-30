@@ -1,0 +1,663 @@
+{
+  "sources": {
+    "RD 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE-A-2006-15345), artículo 1": {
+      "name": "RD 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE-A-2006-15345), artículo 1"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), artículo 2.1 a) y h): campo de aplicación y definición de instalación receptora": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), artículo 2.1 a) y h): campo de aplicación y definición de instalación receptora"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), índice: ITC-ICG 07 y ITC-ICG 09": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), índice: ITC-ICG 07 y ITC-ICG 09"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), artículos 5.3 y 8.1-8.2": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), artículos 5.3 y 8.1-8.2"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 06 (envases de GLP para uso propio), apartados 2.1, 2.2.1 y 2.2.2": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 06 (envases de GLP para uso propio), apartados 2.1, 2.2.1 y 2.2.2"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07 (instalaciones receptoras), apartado 3.3": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07 (instalaciones receptoras), apartado 3.3"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 11 (relación de normas UNE de referencia)": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 11 (relación de normas UNE de referencia)"
+    },
+    "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03 «Instalaciones petrolíferas para uso propio», apartados 1, 5 y 8.1": {
+      "name": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03 «Instalaciones petrolíferas para uso propio», apartados 1, 5 y 8.1"
+    },
+    "RD 1027/2007 (BOE-A-2007-15820), Reglamento de Instalaciones Térmicas en los Edificios (RITE), artículo 2.1": {
+      "name": "RD 1027/2007 (BOE-A-2007-15820), Reglamento de Instalaciones Térmicas en los Edificios (RITE), artículo 2.1"
+    },
+    "MITECO, Sitio web del Gas Natural (miteco.gob.es), apartado «El gas natural»: composición y densidad": {
+      "name": "MITECO, Sitio web del Gas Natural (miteco.gob.es)",
+      "apartado": "apartado «El gas natural»: composición (metano > 95 %) y menor densidad que el aire",
+      "url": "https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/gas.html"
+    },
+    "MITECO, Sitio web de los Gases Licuados del Petróleo (miteco.gob.es), apartado «GLP»: propano, butano y odorización": {
+      "name": "MITECO, Sitio web de los Gases Licuados del Petróleo (miteco.gob.es)",
+      "apartado": "apartado «GLP»: mezclas de propano y butano y compuesto odorizador (sulfuro de mercaptano)",
+      "url": "https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/glp.html"
+    },
+    "MITECO, Medidas de seguridad aconsejables (miteco.gob.es), puntos «Si notara olor a gas» y «Vigile el color de la llama»": {
+      "name": "MITECO, Medidas de seguridad aconsejables para el uso doméstico del gas natural (miteco.gob.es)",
+      "apartado": "puntos «Si notara olor a gas» (no encender luces ni timbres; ventilar) y «Vigile el color de la llama» (amarillenta u oscilante = mala combustión)",
+      "url": "https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/gas/gas/medidas-seguridad.html"
+    },
+    "INTCF, «Por monóxido de carbono» (mjusticia.gob.es), apartado «Cómo se origina el monóxido de carbono»": {
+      "name": "Instituto Nacional de Toxicología y Ciencias Forenses (Ministerio de Justicia), «Por monóxido de carbono»",
+      "apartado": "apartado «Cómo se origina el monóxido de carbono»: combustión incompleta y peligrosidad del gas",
+      "url": "https://www.mjusticia.gob.es/es/institucional/organismos/instituto-nacional/servicios/servicio-informacion/intoxicaciones-frecuentes/monoxido-carbono"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 2: evacuación de productos de combustión y patios de ventilación": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 2: evacuación de productos de combustión y patios de ventilación",
+      "apartado": "ITC-ICG 07, apartado 2 (evacuación por cubierta, excepciones y superficie de patios de ventilación)",
+      "url": "https://www.boe.es/buscar/pdf/2006/BOE-A-2006-15345-consolidado.pdf"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 3.2: instalaciones que precisan proyecto": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 3.2: instalaciones que precisan proyecto",
+      "apartado": "ITC-ICG 07, apartado 3.2 (individuales de más de 70 kW y comunes de más de 2.000 kW)",
+      "url": "https://www.boe.es/buscar/pdf/2006/BOE-A-2006-15345-consolidado.pdf"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 4.1: inspecciones periódicas de instalaciones receptoras": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 4.1: inspecciones periódicas de instalaciones receptoras",
+      "apartado": "ITC-ICG 07, apartado 4.1 (periodicidad de cinco años y alcance según potencia)",
+      "url": "https://www.boe.es/buscar/pdf/2006/BOE-A-2006-15345-consolidado.pdf"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 08, apartado 5.2: conexión de aparatos de gas": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 08, apartado 5.2: conexión de aparatos de gas",
+      "apartado": "ITC-ICG 08, apartado 5.2 (conexión por instalador salvo tubo flexible elastomérico con abrazadera)",
+      "url": "https://www.boe.es/buscar/pdf/2006/BOE-A-2006-15345-consolidado.pdf"
+    },
+    "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 03, apartado 5.6: primer llenado de depósitos de GLP": {
+      "name": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 03, apartado 5.6: primer llenado de depósitos de GLP",
+      "apartado": "ITC-ICG 03, apartado 5.6 (punto alto de llenado al 85 % del volumen geométrico)",
+      "url": "https://www.boe.es/buscar/pdf/2006/BOE-A-2006-15345-consolidado.pdf"
+    },
+    "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 3.8: definición de líquido combustible": {
+      "name": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 3.8: definición de líquido combustible",
+      "apartado": "ITC MI-IP 03, apartado 3.8 (líquido combustible: punto de inflamación igual o superior a 38 °C)",
+      "url": "https://www.boe.es/buscar/pdf/1997/BOE-A-1997-22316-consolidado.pdf"
+    },
+    "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.1: capacidad de almacenamiento en viviendas": {
+      "name": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.1: capacidad de almacenamiento en viviendas",
+      "apartado": "ITC MI-IP 03, apartado 13.2.1 (400 litros con bandeja; hasta 800 litros con cubeto y resistencia suficiente)",
+      "url": "https://www.boe.es/buscar/pdf/1997/BOE-A-1997-22316-consolidado.pdf"
+    },
+    "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.2: pendiente del cubeto": {
+      "name": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.2: pendiente del cubeto",
+      "apartado": "ITC MI-IP 03, apartado 13.2.2 (cubeto impermeable con inclinación del 2 % hacia la arqueta)",
+      "url": "https://www.boe.es/buscar/pdf/1997/BOE-A-1997-22316-consolidado.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e22-q01",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿De qué está compuesto principalmente el gas natural?",
+      "o": [
+        "Propano y butano a partes iguales, sin otros gases en la mezcla.",
+        "Metano (CH4), acompañado de otros hidrocarburos y gases.",
+        "Hidrógeno puro, con pequeñas trazas de nitrógeno en la mezcla.",
+        "Monóxido de carbono, con algo de metano y vapor de agua."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El metano es el componente principal del gas natural. El MITECO señala que las proporciones de los componentes son variables.",
+      "src": "MITECO, Sitio web del Gas Natural (miteco.gob.es), apartado «El gas natural»: composición y densidad"
+    },
+    {
+      "id": "e22-q02",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué gases forman principalmente el GLP?",
+      "o": [
+        "Propano (C3H8) y butano (C4H10), o una mezcla de ambos.",
+        "Metano y biogás, en una mezcla variable según la red.",
+        "Hidrógeno y oxígeno, almacenados en estado líquido en botellas.",
+        "Gas natural enriquecido con propano en un 10 % más."
+      ],
+      "a": [
+        0
+      ],
+      "e": "MITECO: GLP es la denominación de mezclas de propano y butano, que pasan a líquido a presiones relativamente bajas y se almacenan así en recipientes a presión.",
+      "src": "MITECO, Sitio web de los Gases Licuados del Petróleo (miteco.gob.es), apartado «GLP»: propano, butano y odorización"
+    },
+    {
+      "id": "e22-q03",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Cómo llega el gas natural a las viviendas conectadas a la red?",
+      "o": [
+        "Por una conducción eléctrica hasta el armario de regulación.",
+        "En camiones cisterna que descargan en cada vivienda.",
+        "Por tubería de la red de distribución, en estado gaseoso.",
+        "En bombonas de 12 kg que el propio usuario va cambiando."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El RD 919/2006 regula las redes de distribución de gas por canalización (art. 2.1 a) y las instalaciones receptoras que se alimentan de ellas (art. 2.1 h). El gas circula por tubería en estado gaseoso.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), artículo 2.1 a) y h): campo de aplicación y definición de instalación receptora"
+    },
+    {
+      "id": "e22-q04",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué hace una fuga de gas natural en un local cerrado?",
+      "o": [
+        "Asciende y se acumula en las zonas altas del local.",
+        "Desciende y se acumula en las zonas bajas y en los desagües.",
+        "Se licúa en el suelo y forma un charco inflamable en el local.",
+        "Se disuelve en el aire del local sin ocupar apenas volumen."
+      ],
+      "a": [
+        0
+      ],
+      "e": "MITECO: el gas natural tiene menor densidad que el aire, así que una fuga asciende y se acumula arriba. El GLP (propano y butano), en cambio, es más pesado que el aire y tiende a acumularse abajo.",
+      "src": "MITECO, Sitio web del Gas Natural (miteco.gob.es), apartado «El gas natural»: composición y densidad"
+    },
+    {
+      "id": "e22-q05",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Para qué se añaden odorantes al gas comercial?",
+      "o": [
+        "Para mejorar la combustión en los quemadores de las calderas.",
+        "Para detectar las fugas por el olor del propio gas.",
+        "Para aumentar el poder calorífico del gas natural.",
+        "Para reducir la presión de servicio de la red urbana."
+      ],
+      "a": [
+        1
+      ],
+      "e": "MITECO: el GLP puro es inodoro; se le añade un compuesto odorizante para hacer más fácil detectar las fugas antes de que la mezcla con el aire sea explosiva.",
+      "src": "MITECO, Sitio web de los Gases Licuados del Petróleo (miteco.gob.es), apartado «GLP»: propano, butano y odorización"
+    },
+    {
+      "id": "e22-q06",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Si se percibe olor a gas, ¿qué NO se debe hacer?",
+      "o": [
+        "Ventilar abriendo las puertas y las ventanas del local afectado.",
+        "Cerrar la llave general de gas si se alcanza con seguridad y rapidez.",
+        "Accionar interruptores eléctricos o encender llamas dentro del local.",
+        "Avisar a emergencias por teléfono desde el exterior del local afectado."
+      ],
+      "a": [
+        2
+      ],
+      "e": "MITECO: ante olor a gas no se encienden luces ni se llama a timbres; se abren ventanas, se ventila y se avisa a un técnico autorizado. Accionar interruptores o generar llamas puede provocar una chispa.",
+      "src": "MITECO, Medidas de seguridad aconsejables (miteco.gob.es), puntos «Si notara olor a gas» y «Vigile el color de la llama»"
+    },
+    {
+      "id": "e22-q07",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué reglamento aprueba el Real Decreto 919/2006?",
+      "o": [
+        "El Reglamento de Instalaciones Petrolíferas para uso propio.",
+        "El Reglamento técnico de distribución y utilización de combustibles gaseosos.",
+        "El Reglamento de Instalaciones Térmicas en los Edificios (RITE).",
+        "El Código Técnico de la Edificación (CTE) con sus documentos básicos y anejos."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 1 del RD 919/2006 aprueba el Reglamento técnico de distribución y utilización de combustibles gaseosos y sus ITC ICG 01 a 11.",
+      "src": "RD 919/2006, Reglamento técnico de distribución y utilización de combustibles gaseosos (BOE-A-2006-15345), artículo 1"
+    },
+    {
+      "id": "e22-q08",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué regulan la ITC-ICG 07 y la ITC-ICG 09?",
+      "o": [
+        "La 07 regula los aparatos de gas y la 09 las redes de transporte.",
+        "La 07 regula los depósitos fijos de GLP y la 09 regula los aparatos de gas natural.",
+        "La 07 regula las redes de distribución y la 09 las receptoras.",
+        "La 07 regula las instalaciones receptoras y la 09 a instaladores y empresas."
+      ],
+      "a": [
+        3
+      ],
+      "e": "Índice del RD 919/2006: ITC-ICG 07 «Instalaciones receptoras de combustibles gaseosos»; ITC-ICG 09 «Instaladores y empresas instaladoras de gas».",
+      "src": "RD 919/2006 (BOE-A-2006-15345), índice: ITC-ICG 07 y ITC-ICG 09"
+    },
+    {
+      "id": "e22-q09",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué tramo define el artículo 2.1.h del RD 919/2006 como instalación receptora de gas?",
+      "o": [
+        "Desde las llaves de conexión de aparato, excluidas, hasta los propios aparatos, incluidos.",
+        "Desde la llave de acometida, excluida, hasta las llaves de conexión de aparato, incluidas.",
+        "Desde la red de distribución hasta las llaves de conexión de aparato, excluidas.",
+        "Desde la llave de acometida, incluida, hasta las llaves de conexión de aparato, excluidas."
+      ],
+      "a": [
+        1
+      ],
+      "e": "La instalación receptora comprende las tuberías y accesorios entre esos límites. Excluye los tramos de conexión de los aparatos y los propios aparatos.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), artículo 2.1 a) y h): campo de aplicación y definición de instalación receptora"
+    },
+    {
+      "id": "e22-q10",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué límite de presión máxima de diseño fija el RD 919/2006 para las redes de distribución de gas por canalización?",
+      "o": [
+        "Hasta 5 bar de presión máxima de diseño.",
+        "Hasta 25 bar de presión máxima de diseño.",
+        "Hasta 40 bar de presión máxima de diseño.",
+        "Hasta 16 bar de presión máxima de diseño."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 2.1.a fija para las redes de distribución una presión máxima de diseño igual o inferior a 16 bar. El reglamento también abarca ciertos gasoductos de presión superior a 16 bar y líneas directas.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), artículo 2.1 a) y h): campo de aplicación y definición de instalación receptora"
+    },
+    {
+      "id": "e22-q11",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la ITC-ICG 06, ¿cuándo se exige un inversor como primera etapa de regulación en una instalación de GLP?",
+      "o": [
+        "Cuando los envases superan 15 kg de capacidad unitaria y no hay envases de reserva.",
+        "Cuando todos los envases tienen una capacidad unitaria de 15 kg o menos.",
+        "Cuando los envases superan 15 kg de capacidad unitaria y hay envases de reserva.",
+        "Cuando la instalación recibe gas natural canalizado en vez de GLP."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-ICG 06, apartado 2.2.1, exige un inversor como primera etapa de regulación para envases de más de 15 kg con reserva. Si no hay envases de reserva, la primera etapa se realiza con un regulador.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 06 (envases de GLP para uso propio), apartados 2.1, 2.2.1 y 2.2.2"
+    },
+    {
+      "id": "e22-q12",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según el Ministerio para la Transición Ecológica, ¿qué indica una llama amarillenta o que oscila en un aparato de gas?",
+      "o": [
+        "Que hay una mala combustión en el aparato.",
+        "Que la llama está bien ajustada y no necesita revisión.",
+        "Que el contador de gas está marcando un consumo normal.",
+        "Que el aparato está funcionando con la presión de servicio correcta."
+      ],
+      "a": [
+        0
+      ],
+      "e": "MITECO: la llama debe ser azul y recta; una llama amarillenta o que oscile es indicio de mala combustión.",
+      "src": "MITECO, Medidas de seguridad aconsejables (miteco.gob.es), puntos «Si notara olor a gas» y «Vigile el color de la llama»"
+    },
+    {
+      "id": "e22-q13",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Por qué es peligroso el monóxido de carbono (CO) en una instalación de gas?",
+      "o": [
+        "Aumenta la presión de servicio de la red de distribución.",
+        "Licúa el gas de las tuberías y obstruye los contadores.",
+        "Es muy tóxico y aparece cuando la combustión es incompleta.",
+        "Apaga siempre la llama del aparato que lo está produciendo."
+      ],
+      "a": [
+        2
+      ],
+      "e": "Instituto Nacional de Toxicología: la fuente mayoritaria de monóxido de carbono es la combustión incompleta, y las intoxicaciones por tóxicos están entre las primeras causas de morbimortalidad.",
+      "src": "INTCF, «Por monóxido de carbono» (mjusticia.gob.es), apartado «Cómo se origina el monóxido de carbono»"
+    },
+    {
+      "id": "e22-q14",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Quién debe ejecutar, reparar o modificar una instalación de gas?",
+      "o": [
+        "El usuario final, siguiendo tutoriales encontrados en internet.",
+        "Cualquier persona con conocimientos básicos de fontanería.",
+        "Empresas o instaladores habilitados, con su documentación.",
+        "El fabricante del aparato de gas, en todos los casos previstos."
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 8.1 del RD 919/2006: las instalaciones se ejecutan por empresas instaladoras de gas habilitadas según la ITC-ICG 09; el art. 8.2 regula a los instaladores.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), artículos 5.3 y 8.1-8.2"
+    },
+    {
+      "id": "e22-q15",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "En el ámbito de la ITC-ICG 06, ¿qué establece el reglamento sobre instalar envases de GLP en sótanos o semisótanos?",
+      "o": [
+        "No se permite, salvo autorización expresa del órgano competente de la comunidad autónoma.",
+        "Se permite sin condiciones si el local tiene ventilación forzada.",
+        "Se permite siempre que el envase sea de 15 kg o menos.",
+        "Se permite únicamente en sótanos de uso industrial."
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-ICG 06, apartados 2.1 y 2.2.2: no se permite instalar envases en locales cuyo piso esté más bajo que el nivel del suelo (sótanos o semisótanos), salvo expresa autorización del órgano competente de la comunidad autónoma.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 06 (envases de GLP para uso propio), apartados 2.1, 2.2.1 y 2.2.2"
+    },
+    {
+      "id": "e22-q16",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Cómo se suministra normalmente el gasóleo a una instalación de edificio?",
+      "o": [
+        "Por una red urbana de tuberías, igual que el gas natural.",
+        "En camiones cisterna, por la boca de llenado del depósito.",
+        "En bombonas portátiles de 12 kg que cambia el usuario.",
+        "Por la red eléctrica, mediante un grupo de presión dedicado."
+      ],
+      "a": [
+        1
+      ],
+      "e": "MI-IP 03: los depósitos pueden ser sobre el nivel del terreno, semienterrados o enterrados (apartado 5), y la carga se hace desde el camión cisterna por la boca de carga (apartado 8.1).",
+      "src": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03 «Instalaciones petrolíferas para uso propio», apartados 1, 5 y 8.1"
+    },
+    {
+      "id": "e22-q17",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué norma regula los depósitos de gasóleo para consumo propio?",
+      "o": [
+        "La ITC MI-IP 03 del Reglamento de Instalaciones Petrolíferas.",
+        "La ITC-ICG 07 del Reglamento de combustibles gaseosos del RD 919/2006.",
+        "La norma UNE 60670 sobre instalaciones receptoras de gas en edificios.",
+        "El RITE, en su instrucción técnica IT 1.2 sobre combustibles líquidos."
+      ],
+      "a": [
+        0
+      ],
+      "e": "El RD 1427/1997 aprueba la ITC MI-IP 03 «Instalaciones petrolíferas para uso propio», del Reglamento de instalaciones petrolíferas (RD 2085/1994). Su apartado 1 fija su objeto: el almacenamiento de combustibles líquidos para uso propio del consumidor final.",
+      "src": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03 «Instalaciones petrolíferas para uso propio», apartados 1, 5 y 8.1"
+    },
+    {
+      "id": "e22-q18",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según el RITE, ¿qué instalaciones se consideran instalaciones térmicas?",
+      "o": [
+        "Las instalaciones de gas canalizado hasta el contador del edificio.",
+        "Las instalaciones fijas de climatización y las de producción de agua caliente sanitaria.",
+        "Las instalaciones eléctricas de alumbrado y fuerza de los edificios.",
+        "Las instalaciones de almacenamiento de gasóleo en depósitos enterrados."
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE, art. 2.1: se consideran instalaciones térmicas las instalaciones fijas de climatización (calefacción, refrigeración y ventilación) y las de producción de agua caliente sanitaria (ACS).",
+      "src": "RD 1027/2007 (BOE-A-2007-15820), Reglamento de Instalaciones Térmicas en los Edificios (RITE), artículo 2.1"
+    },
+    {
+      "id": "e22-q19",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la ITC-ICG 11 del RD 919/2006, ¿qué instalaciones abarca la norma UNE 60670?",
+      "o": [
+        "Redes de transporte de gas con presiones de diseño superiores a 16 bar, según la ley.",
+        "Estaciones de servicio que suministran gas natural comprimido a vehículos de motor.",
+        "Precios del gas, facturación y lecturas del contador individual de cada vivienda.",
+        "Instalaciones receptoras de gas con presión máxima de operación inferior o igual a 5 bar."
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-ICG 11 lista las partes UNE 60670-1 a 13 como «Instalaciones receptoras de gas suministradas a una presión máxima de operación (MOP) inferior o igual a 5 bar».",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 11 (relación de normas UNE de referencia)"
+    },
+    {
+      "id": "e22-q20",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Qué prueba debe realizar la empresa instaladora al terminar una instalación receptora de gas?",
+      "o": [
+        "Una inspección visual, sin prueba de presión.",
+        "Una medición del poder calorífico del gas en el contador.",
+        "Una prueba de sobrepresión de 50 bar en los aparatos de consumo.",
+        "Una prueba de estanquidad según UNE 60670-8 o UNE 60620, según proceda."
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-ICG 07, apartado 3.3: la empresa instaladora debe hacer una prueba de estanquidad (UNE 60670-8 o UNE 60620, según proceda) y su resultado positivo se indica en el certificado de instalación.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07 (instalaciones receptoras), apartado 3.3"
+    },
+    {
+      "id": "e22-q21",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la excepción de la ITC-ICG 07, sin perjuicio del RITE, ¿qué aparatos pueden evacuar por salida directa a fachada o patio de ventilación?",
+      "o": [
+        "Los aparatos estancos o de tiro forzado de hasta 70 kW.",
+        "Las calderas de más de 70 kW con sala de máquinas.",
+        "Los aparatos de tiro natural de cualquier potencia.",
+        "Los aparatos de cocina con campana extractora."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La regla general es evacuar por cubierta. Se admite salida directa al exterior para aparatos estancos o de tiro forzado de hasta 70 kW y para tiro natural de ACS de hasta 24,4 kW.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 2: evacuación de productos de combustión y patios de ventilación"
+    },
+    {
+      "id": "e22-q22",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la ITC-ICG 07, ¿qué superficie mínima en planta debe tener un patio de ventilación en un edificio nuevo destinado a la evacuación de aparatos conducidos, siendo NT el número de locales que puedan contenerlos y desemboquen en él?",
+      "o": [
+        "1 × NT, y siempre más de 6 m².",
+        "0,25 × NT, y siempre más de 2 m².",
+        "2 × NT, y siempre más de 12 m².",
+        "0,5 × NT, y siempre más de 4 m²."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-ICG 07 exige superficie igual a 1 × NT y siempre mayor que 6 m². NT cuenta los locales que puedan contener aparatos conducidos que desemboquen en el patio, no solo los que ya los contengan.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 2: evacuación de productos de combustión y patios de ventilación"
+    },
+    {
+      "id": "e22-q23",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Atendiendo exclusivamente al criterio de potencia útil, ¿cuándo exige la ITC-ICG 07 proyecto para una instalación receptora común de gas?",
+      "o": [
+        "Cuando su potencia útil supera 500 kW.",
+        "Cuando su potencia útil supera 5.000 kW.",
+        "Cuando su potencia útil supera 70 kW.",
+        "Cuando su potencia útil supera 2.000 kW."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 3.2 pide proyecto para instalaciones individuales de más de 70 kW, comunes o acometidas interiores de más de 2.000 kW y cualquier instalación alimentada a más de 5 bar.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 3.2: instalaciones que precisan proyecto"
+    },
+    {
+      "id": "e22-q24",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "¿Cada cuánto debe inspeccionarse una instalación receptora alimentada desde una red de distribución de gas?",
+      "o": [
+        "Cada cinco años.",
+        "Cada dos años.",
+        "Cada cuatro años.",
+        "Cada diez años."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La inspección periódica de la ITC-ICG 07 se hace cada cinco años, dentro del año natural de vencimiento, desde la puesta en servicio o desde la última inspección.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 4.1: inspecciones periódicas de instalaciones receptoras"
+    },
+    {
+      "id": "e22-q25",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "En una instalación receptora no centralizada de hasta 70 kW, alimentada desde una red con presión máxima de operación de hasta 5 bar, ¿qué tramo comprende la inspección periódica?",
+      "o": [
+        "Desde la llave de acometida hasta el contador.",
+        "Desde la llave de edificio hasta los aparatos, excluidos.",
+        "Desde la llave de usuario hasta los aparatos, incluidos.",
+        "Desde el contador hasta la llave de usuario."
+      ],
+      "a": [
+        2
+      ],
+      "e": "Hasta 70 kW comprende desde la llave de usuario hasta los aparatos incluidos. Para calefacción centralizada o más de 70 kW se aplica otro alcance, y por encima de 5 bar rige el alcance general específico.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 07, apartado 4.1: inspecciones periódicas de instalaciones receptoras"
+    },
+    {
+      "id": "e22-q26",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la excepción de la ITC-ICG 08, ¿qué persona puede conectar por sí misma un aparato de gas mediante tubo flexible elastomérico con abrazadera sin tener que ser instalador?",
+      "o": [
+        "El distribuidor de la red de gas.",
+        "El servicio técnico del fabricante.",
+        "Un instalador de categoría A.",
+        "El propio usuario de la instalación."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-ICG 08 exige instalador para la conexión, salvo cuando se hace con tubo flexible elastomérico y abrazadera, caso en que puede realizarla el usuario.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 08, apartado 5.2: conexión de aparatos de gas"
+    },
+    {
+      "id": "e22-q27",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "En el primer llenado de un depósito fijo de GLP, ¿a qué porcentaje de su volumen geométrico debe actuar el punto alto de llenado?",
+      "o": [
+        "Al 90 %.",
+        "Al 85 %.",
+        "Al 95 %.",
+        "Al 75 %."
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-ICG 03 exige comprobar en el primer llenado que el punto alto de llenado actúa al llegar el GLP al 85 % del volumen geométrico del depósito.",
+      "src": "RD 919/2006 (BOE-A-2006-15345), ITC-ICG 03, apartado 5.6: primer llenado de depósitos de GLP"
+    },
+    {
+      "id": "e22-q28",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la ITC MI-IP 03, ¿qué líquido se considera combustible?",
+      "o": [
+        "El de punto de ebullición igual o superior a 38 °C.",
+        "El de punto de congelación inferior a 38 °C.",
+        "El de punto de inflamación igual o superior a 38 °C.",
+        "El de punto de inflamación inferior a 38 °C."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La MI-IP 03 define como combustible el líquido con punto de inflamación igual o superior a 38 °C; por debajo de 38 °C lo considera inflamable.",
+      "src": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 3.8: definición de líquido combustible"
+    },
+    {
+      "id": "e22-q29",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "En una vivienda de un edificio de uso colectivo, para uso exclusivo de calefacción o ACS, ¿hasta qué capacidad puede llegar el almacenamiento de gasóleo si se instala en un cubeto y lo permite la resistencia del edificio?",
+      "o": [
+        "1.000 litros.",
+        "800 litros.",
+        "400 litros.",
+        "600 litros."
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC MI-IP 03, 13.2.1, permite hasta 800 litros en una vivienda si se instalan dentro de un cubeto y lo permite la resistencia del edificio; con bandeja de recogida la capacidad máxima es de 400 litros.",
+      "src": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.1: capacidad de almacenamiento en viviendas"
+    },
+    {
+      "id": "e22-q30",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "q": "Según la ITC MI-IP 03, ¿qué pendiente debe tener el cubeto de un depósito de gasóleo de superficie situado en el exterior de una edificación?",
+      "o": [
+        "El 1 % hacia la boca de carga del camión.",
+        "El 5 % hacia el fondo del depósito.",
+        "El 10 % hacia el drenaje perimetral.",
+        "El 2 % hacia una arqueta de recogida."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La MI-IP 03 exige que el cubeto sea impermeable y tenga una inclinación del 2 % hacia una arqueta de recogida y evacuación de vertidos.",
+      "src": "RD 1427/1997 (BOE-A-1997-22316), ITC MI-IP 03, apartado 13.2.2: pendiente del cubeto"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e22-guia",
+      "title": "Especifico 22",
+      "d": "ESP",
+      "t": "Especifico 22",
+      "md": "Los combustibles gaseosos liberan energía al quemarse con oxígeno; los principales son el gas natural y el GLP.\nEl gas natural es sobre todo metano, se suministra por tubería en las viviendas conectadas a la red y es menos denso que el aire.\nEl GLP es propano y butano, se guarda licuado en bombonas o depósitos y es más pesado que el aire.\nEl GLP lleva odorante para detectar fugas por el olor.\nAnte olor a gas: no tocar interruptores ni hacer llamas, no encender luces, abrir ventanas, cerrar la llave si es seguro y avisar desde fuera.\nEn España rige el RD 919/2006 con sus ITC-ICG: la 07 para instalaciones receptoras y la 09 para instaladores y empresas.\nLas instalaciones receptoras de hasta 5 bar se hacen según la serie UNE 60670 (ITC-ICG 11). Al entregarlas hay que hacer una prueba de estanquidad (ITC-ICG 07, 3.3).\nEl gasóleo es líquido, llega en camión cisterna y se guarda en depósitos aéreos, semienterrados o enterrados (MI-IP 03).\nRige el Reglamento de Instalaciones Petrolíferas con la ITC MI-IP 03. El RITE regula las instalaciones térmicas de calefacción, climatización y ACS.\nUna mala combustión da llama amarillenta o que oscila, y produce monóxido de carbono, muy tóxico. La llama debe ser azul y recta.\nLos productos de combustión salen por cubierta; los aparatos estancos o de tiro forzado de hasta 70 kW pueden salir por fachada o patio de ventilación.\nUn patio de ventilación de nueva edificación necesita 1 × NT de superficie en planta y más de 6 m².\nLa instalación receptora común necesita proyecto si pasa de 2.000 kW, y se inspecciona cada cinco años.\nEn una instalación no centralizada de hasta 70 kW, alimentada por red con presión máxima de operación de hasta 5 bar, la inspección va de la llave de usuario a los aparatos incluidos.\nEl usuario puede conectar un aparato con tubo flexible elastomérico y abrazadera; los depósitos fijos de GLP se llenan hasta el 85 % de su volumen geométrico.\nEn la MI-IP 03, un líquido es combustible si su punto de inflamación llega a 38 °C; en vivienda de edificio colectivo se admiten 400 litros de gasóleo para calefacción o ACS con bandeja, o hasta 800 con cubeto si lo permite la resistencia del edificio; el cubeto exterior de depósito de superficie tiene un 2 % de pendiente."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Gas natural frente a GLP en el suministro",
+      "ans": "El gas natural va por red de tuberías; el GLP va en bombonas o depósitos",
+      "trap": "No creer que ambos llegan siempre por tubería urbana."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Dónde se acumula una fuga de butano",
+      "ans": "Cerca del suelo, sótanos y desagües (es más pesado que el aire)",
+      "trap": "No decir que sube al techo; eso ocurre con el metano del gas natural."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Olor a gas: primera regla de seguridad",
+      "ans": "No accionar interruptores ni encender llamas",
+      "trap": "No encender la luz para ver mejor."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Norma principal de instalaciones de gas en España",
+      "ans": "Real Decreto 919/2006 y sus ITC-ICG",
+      "trap": "No citar solo el RITE; ese rige instalaciones térmicas, no la distribución de gas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Prueba al entregar una instalación receptora de gas",
+      "ans": "Prueba de estanquidad (UNE 60670-8 o UNE 60620), con resultado positivo en el certificado",
+      "trap": "Una inspección visual no basta."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Plazo de la inspección periódica de una instalación receptora de gas",
+      "ans": "Cada cinco años",
+      "trap": "No confundir con los cuatro años de las inspecciones del RITE."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 22",
+      "cue": "Capacidad máxima de gasóleo en una vivienda de edificio colectivo, para calefacción o ACS",
+      "ans": "400 litros con bandeja; hasta 800 litros con cubeto si lo permite la resistencia del edificio",
+      "trap": "La ampliación requiere cubeto y resistencia suficiente del edificio."
+    }
+  ]
+}

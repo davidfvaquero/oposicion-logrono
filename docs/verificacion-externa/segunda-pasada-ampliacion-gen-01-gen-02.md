@@ -1,0 +1,26 @@
+# Segunda pasada: General 1 y General 2
+
+Consulta: BOE consolidado, Constitución Española, última actualización constitucional publicada el 17/02/2024. Los enlaces llevan al artículo concreto. Revisadas las preguntas nuevas frente a las antiguas de cada tema.
+
+| Id | Estado | Fuente oficial abierta | Qué dice | Cambio hecho |
+| --- | --- | --- | --- | --- |
+| g01-q21 | Revisada | [Constitución, art. 3](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3) | Castellano: deber de conocerlo y derecho a usarlo. | Sin cambios. |
+| g01-q22 | Revisada | [Constitución, art. 6](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6) | Los partidos deben tener estructura y funcionamiento democráticos. | Se concretan las opciones en el texto del artículo. |
+| g01-q23 | Revisada | [Constitución, art. 9](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9) | Garantiza, entre otros, la seguridad jurídica. | Se precisan los principios en la explicación. Se mejoran los distractores. |
+| g01-q24 | Revisada | [Constitución, art. 14](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14) | Prohíbe discriminar por nacimiento, raza, sexo, religión, opinión u otra condición. | Se mantiene la lista abierta, como señala la revisión. Se mejoran los distractores. |
+| g01-q25 | Revisada | [Constitución, art. 24](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24) | Todas las personas tienen derecho a tutela judicial efectiva sin indefensión. | Sin cambios. |
+| g01-q26 | Revisada | [Constitución, art. 71](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71) | Diputados y senadores son inviolables por opiniones en sus funciones. | Sin cambios. Se mejoran los distractores. |
+| g01-q27 | Revisada | [Constitución, art. 81](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81) | Mayoría absoluta del Congreso en votación final sobre el conjunto. | Sin cambios. |
+| g01-q28 | Revisada | [Constitución, art. 86](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86) | El Congreso se pronuncia dentro de los 30 días siguientes a la promulgación. | Se aclara que debe pronunciarse dentro del plazo, como pide la revisión. Se mejoran los distractores. |
+| g01-q29 | Revisada | [Constitución, art. 92](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92) | El Congreso autoriza previamente la propuesta del presidente para el referéndum. | Sin cambios. Se mejoran los distractores. |
+| g01-q30 | Revisada | [Constitución, art. 169](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169) | No se inicia la reforma durante guerra o vigencia de los estados del artículo 116. | Sin cambios. |
+| g02-q21 | Revisada | [Constitución, art. 57](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57) | Sucesión por primogenitura y representación: línea anterior, grado más próximo en la misma línea, varón en el mismo grado y mayor edad en el mismo sexo. | Se completa la prelación en la respuesta y explicación; distractores cambian el orden. |
+| g02-q22 | Revisada | [Constitución, art. 64](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64) | El presidente del Congreso refrenda propuesta y nombramiento del presidente del Gobierno. | Sin cambios. |
+| g02-q23 | Revisada | [Constitución, art. 62](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62) | El Rey sanciona y promulga las leyes. | Sin cambios. Se mejoran los distractores. |
+| g02-q24 | Revisada | [Constitución, art. 68](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68) | El mandato termina a los cuatro años de la elección o el día de disolución. | Se incorpora el supuesto alternativo de disolución. |
+| g02-q25 | Revisada | [Constitución, art. 69](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69) | Se eligen cuatro senadores por provincia; las provincias insulares tienen regla especial. | Se precisa que se trata de elección directa. |
+| g02-q26 | Revisada | [Constitución, art. 78](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78) | Cada Diputación Permanente tiene un mínimo de 21 miembros, proporcionales a los grupos. | Sin cambios. |
+| g02-q27 | Revisada | [Constitución, art. 123](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123) | El Tribunal Supremo es superior en todos los órdenes, salvo garantías constitucionales. | Sin cambios. |
+| g02-q28 | Revisada | [Constitución, art. 124](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a124) | El Ministerio Fiscal promueve la acción de la justicia en defensa de la legalidad y otros fines. | Sin cambios. Se mejoran los distractores. |
+| g02-q29 | Revisada | [Constitución, art. 140](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a140) | Los alcaldes son elegidos por concejales o vecinos. | Se mantiene la respuesta confirmada por la revisión. Se mejoran los distractores. |
+| g02-q30 | Revisada | [Constitución, art. 149](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149) y [art. 148](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148) | Las relaciones internacionales y la defensa son competencias exclusivas estatales; el artículo 148.1 incluye materias asumibles por comunidades. | Se ciñen los distractores a materias del artículo 148.1 y se cita también este artículo. |

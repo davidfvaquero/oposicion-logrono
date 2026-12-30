@@ -1,0 +1,765 @@
+{
+  "sources": {
+    "CTE DB-SE-A, apartado 4.2 y tabla 4.1": {
+      "name": "CTE, Documento Básico SE-A Seguridad estructural Acero (codigotecnico.org, texto modificado por RD 1371/2007), apartado 4.2 y tabla 4.1: características mecánicas mínimas de los aceros UNE-EN 10025 (fy según intervalo de espesor y fu para 3–100 mm)."
+    },
+    "CTE DB-SE-A, apartado 4.2, punto 6 (soldabilidad y CEV)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 4.2, punto 6: soldabilidad; CEV no superior a 0,41 para S 235 y S 275, ni a 0,47 para S 355."
+    },
+    "CTE DB-SE-A, apartado 4.3 y tabla 4.3 (tornillos)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 4.3 y tabla 4.3: características mecánicas de los aceros de tornillos, tuercas y arandelas (clases 4.6 a 10.9)."
+    },
+    "CTE DB-SE-A, apartado 4.4 (materiales de aportación)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 4.4, punto 1: las características mecánicas de los materiales de aportación serán superiores a las del material base."
+    },
+    "CTE DB-SE-A, apartado 6.2.2, punto 2 (recubrimientos)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 6.2.2, punto 2: en el cálculo de las características de la sección no se considera ningún recubrimiento, aunque sea metálico."
+    },
+    "CTE DB-SE-A, apartado 10.4.1 (tornillos)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 10.4.1, puntos 1 y 4: diámetro nominal mínimo de 12 mm salvo indicación del proyecto; no deben soldarse los tornillos salvo indicación del pliego de condiciones."
+    },
+    "CTE DB-SE-A, apartado 10.4.3 (arandelas)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 10.4.3, punto 3: arandelas planas endurecidas; tornillos 10,9 debajo de la cabeza y de la tuerca; tornillos 8,8 debajo del elemento que se gira."
+    },
+    "CTE DB-SE-A, apartados 10.4.4 y 10.4.5 (apriete)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 10.4.4 (apriete a tope sin pretensar) y apartado 10.4.5, punto 4 (cuatro métodos de apriete de tornillos pretensados: a, b, c y d)."
+    },
+    "CTE DB-SE-A, apartado 10.4.5, tabla 10.1 (giro de tuerca)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 10.4.5, método b, y tabla 10.1: valores indicativos del giro de tuerca (tipo 8,8); e < 2d: 120 grados."
+    },
+    "CTE DB-SE-A, apartado 10.6.2, punto 1.d (galvanización)": {
+      "name": "CTE, Documento Básico SE-A Acero (codigotecnico.org), apartado 10.6.2, punto 1, letra d: las superficies galvanizadas deben limpiarse y tratarse con pintura de imprimación anticorrosiva antes de ser pintadas."
+    },
+    "RD 773/1997, artículo 3, letra c": {
+      "name": "Real Decreto 773/1997, de 30 de mayo (BOE-A-1997-12735), artículo 3, letra c: el empresario debe proporcionar gratuitamente a los trabajadores los equipos de protección individual y reponerlos cuando resulte necesario."
+    },
+    "RD 1215/1997, anexo I, apartado 1, punto 8": {
+      "name": "Real Decreto 1215/1997, de 18 de julio (BOE-A-1997-17824), anexo I, apartado 1, punto 8: elementos móviles con resguardos o dispositivos que impidan el acceso a las zonas peligrosas."
+    },
+    "RD 1215/1997, anexo I, apartado 1, punto 19": {
+      "name": "Real Decreto 1215/1997, de 18 de julio (BOE-A-1997-17824), anexo I, apartado 1, punto 19: herramientas manuales de materiales resistentes, unión firme y mangos sin bordes agudos."
+    },
+    "RD 773/1997, anexo II (equipos de protección para ojos y cara)": {
+      "name": "RD 773/1997, anexo II (equipos de protección para ojos y cara).",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-12735"
+    },
+    "INSST, NTP 392: Herramientas manuales (II): condiciones generales de seguridad, apartado «Llaves»": {
+      "name": "Instituto Nacional de Seguridad y Salud en el Trabajo (INSST), NTP 392 «Herramientas manuales (II): condiciones generales de seguridad», apartado «Llaves»: la torsión se hace girando hacia el operario, sin prolongar el mango con tubo ni golpearlo, y las llaves deterioradas se reponen. Fuente técnica (no normativa).",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/11-serie-ntp-numeros-366-a-400-ano-1996/ntp-392-herramientas-manuales-ii-condiciones-generales-de-seguridad"
+    },
+    "INSST, NTP 393: Herramientas manuales (III): condiciones generales de seguridad, apartados «Martillos y mazos» y «Sierras»": {
+      "name": "INSST, NTP 393 «Herramientas manuales (III): condiciones generales de seguridad», apartados «Martillos y mazos» y «Sierras»: cuñas oblicuas al eje de la cabeza y, para chapa, fleje o tubo de pared delgada, la hoja de mayor número de dientes. Fuente técnica (no normativa).",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/11-serie-ntp-numeros-366-a-400-ano-1996/ntp-393-herramientas-manuales-iii-condiciones-generales-de-seguridad"
+    },
+    "Universidad del País Vasco/Euskal Herriko Unibertsitatea (Servicio Editorial), Tecnología mecánica, apartado 3.11 «Machos»": {
+      "name": "Universidad del País Vasco/Euskal Herriko Unibertsitatea, Servicio Editorial, «Tecnología mecánica», apartado 3.11 «Machos»: juego de tres (cónico, cónico hasta la mitad y cilíndrico) y marcado del mango del tipo M8 x 1,25 (diámetro nominal y paso en mm). Fuente técnica (no normativa).",
+      "url": "https://web-argitalpena.adm.ehu.es/pdf/UMWEB138021.pdf"
+    },
+    "Universidad del País Vasco/Euskal Herriko Unibertsitatea (Servicio Editorial), Tecnología mecánica, apartado 1.2 «Calibre o pie de rey»": {
+      "name": "UPV/EHU, Servicio Editorial, «Tecnología mecánica», apartado 1.2 «Calibre o pie de rey»: mide exteriores, interiores y profundidades; nonio de 50 divisiones sobre 49 mm de la regla, que aprecia 1/50 mm. Fuente técnica (no normativa).",
+      "url": "https://web-argitalpena.adm.ehu.es/pdf/UMWEB138021.pdf"
+    },
+    "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartado «Aleaciones de cobre»": {
+      "name": "Universidad de Cantabria, OCW «Materiales de Construcción», Lección 12 «Los materiales metálicos», apartado «Aleaciones de cobre»: latones con menos del 40 % de cinc y bronces con estaño (5-25 %), aluminio o silicio. Fuente técnica (no normativa).",
+      "url": "https://ocw.unican.es/pluginfile.php/2219/course/section/2101/Leccion12.pdf"
+    },
+    "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartados «Aleaciones férreas» y «Fundiciones»": {
+      "name": "Universidad de Cantabria, OCW «Materiales de Construcción», Lección 12, apartados «Aleaciones férreas» y «Fundiciones»: aceros con menos del 2 % de carbono y fundiciones por encima; fundición gris con grafito laminar y dúctil con grafito nodular. Fuente técnica (no normativa).",
+      "url": "https://ocw.unican.es/pluginfile.php/2219/course/section/2101/Leccion12.pdf"
+    },
+    "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartado «Aleaciones de aluminio»": {
+      "name": "Universidad de Cantabria, OCW «Materiales de Construcción», Lección 12, apartado «Aleaciones de aluminio»: capa de óxido protector que el anodizado mejora; fusión a 660 grados y densidad 2,69 g/cm3. Fuente técnica (no normativa).",
+      "url": "https://ocw.unican.es/pluginfile.php/2219/course/section/2101/Leccion12.pdf"
+    },
+    "Universidad de Cantabria (OCW), Materiales, Lección 13 «Tratamientos», apartados 13.2 «Tratamientos térmicos» y 13.3 «Tratamientos termoquímicos»": {
+      "name": "Universidad de Cantabria, OCW «Materiales», Lección 13 «Tratamientos», apartados 13.2 y 13.3: normalizado con enfriamiento al aire, temple con enfriamiento muy rápido, revenido posterior al temple y tratamientos termoquímicos (cementación con carbono, nitruración con nitrógeno). Fuente técnica (no normativa).",
+      "url": "https://ocw.unican.es/pluginfile.php/2225/course/section/2110/leccion_13.pdf"
+    },
+    "CTE, Documento Básico SUA, Sección SUA 3, apartado 1, punto 3 (y anejo A Terminología): fuerza de apertura de las puertas de salida, 140 N como máximo y 25 N (65 N si son resistentes al fuego) en itinerarios accesibles": {
+      "name": "CTE, Documento Básico SUA (codigotecnico.org), Sección SUA 3, apartado 1, punto 3: fuerza de apertura de las puertas de salida 140 N como máximo y 25 N (65 N si son resistentes al fuego) en itinerarios accesibles.",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA"
+    },
+    "Ministerio del Interior, Dirección General de la Policía, Prevención de robos en viviendas y trasteros (2019), apartados «Elementos para proteger su vivienda y trastero» y «Consejos de Seguridad»": {
+      "name": "Ministerio del Interior, Dirección General de la Policía, folleto «Prevención de robos en viviendas y trasteros» (2019), apartados «Elementos para proteger su vivienda y trastero» y «Consejos de Seguridad»: bombín con doble embrague, escudos protectores y bombines precortados o antibumping. Fuente técnica (no normativa).",
+      "url": "https://www.policia.es/miscelanea/participacion_ciudadana/prevencion_robos_viviendas_trasteros.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e28-q01",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 4.1 del DB-SE-A, ¿qué límite elástico fy tiene el acero S275 para espesores t ≤ 16 mm?",
+      "o": [
+        "450 N/mm²",
+        "355 N/mm²",
+        "235 N/mm²",
+        "275 N/mm²"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 4.1: S275 tiene fy 275 N/mm² para t ≤ 16 mm. S235 tiene 235 y S355 tiene 355.",
+      "src": "CTE DB-SE-A, apartado 4.2 y tabla 4.1"
+    },
+    {
+      "id": "e28-q02",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 4.1 del DB-SE-A, ¿qué tensión de rotura fu tiene el acero S355 para 3 ≤ t ≤ 100 mm?",
+      "o": [
+        "470 N/mm²",
+        "360 N/mm²",
+        "410 N/mm²",
+        "550 N/mm²"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 4.1: S355 tiene fu 470 N/mm² para 3 ≤ t ≤ 100 mm. S275 tiene 410 y S235 tiene 360.",
+      "src": "CTE DB-SE-A, apartado 4.2 y tabla 4.1"
+    },
+    {
+      "id": "e28-q03",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 4.3 del DB-SE-A, ¿qué clase de tornillo tiene un límite elástico de 900 N/mm² y una rotura de 1000 N/mm²?",
+      "o": [
+        "Clase 8.8 de tornillo",
+        "Clase 6.8 de tornillo",
+        "Clase 4.6 de tornillo",
+        "Clase 10.9 de tornillo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 4.3: la clase 10.9 tiene fy 900 N/mm² y fu 1000 N/mm². La clase 8.8 tiene 640 y 800.",
+      "src": "CTE DB-SE-A, apartado 4.3 y tabla 4.3 (tornillos)"
+    },
+    {
+      "id": "e28-q04",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 4.3 del DB-SE-A, ¿cuál es la tensión de rotura fu de los tornillos de clase 8.8?",
+      "o": [
+        "800 N/mm²",
+        "1000 N/mm²",
+        "600 N/mm²",
+        "400 N/mm²"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 4.3: la clase 8.8 tiene fy 640 N/mm² y fu 800 N/mm².",
+      "src": "CTE DB-SE-A, apartado 4.3 y tabla 4.3 (tornillos)"
+    },
+    {
+      "id": "e28-q05",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿qué valor máximo de carbono equivalente CEV se admite para los aceros S 235 y S 275?",
+      "o": [
+        "0,41",
+        "0,47",
+        "0,35",
+        "0,55"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Apartado 4.2, punto 6: CEV no superior a 0,41 para S 235 y S 275, ni a 0,47 para S 355.",
+      "src": "CTE DB-SE-A, apartado 4.2, punto 6 (soldabilidad y CEV)"
+    },
+    {
+      "id": "e28-q06",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 4.1 del DB-SE-A, ¿qué acero tiene un límite elástico fy de 450 N/mm² para t ≤ 16 mm?",
+      "o": [
+        "S275",
+        "S450",
+        "S235",
+        "S355"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Tabla 4.1: S450J0 tiene fy 450 N/mm² y fu 550 N/mm² para t ≤ 16 mm.",
+      "src": "CTE DB-SE-A, apartado 4.2 y tabla 4.1"
+    },
+    {
+      "id": "e28-q07",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿cuál es el diámetro nominal mínimo de los tornillos, salvo que el proyecto indique otra cosa?",
+      "o": [
+        "8 mm",
+        "12 mm",
+        "16 mm",
+        "10 mm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Apartado 10.4.1, punto 1: el diámetro nominal mínimo es 12 mm, salvo que se especifique otra cosa en el proyecto.",
+      "src": "CTE DB-SE-A, apartado 10.4.1 (tornillos)"
+    },
+    {
+      "id": "e28-q08",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿pueden soldarse los tornillos?",
+      "o": [
+        "Sí, con soldadura TIG en la zona de la rosca",
+        "Sí, siempre que sean de clase 10.9",
+        "No, salvo indicación del pliego",
+        "Sí, sin condiciones si el acero es galvanizado"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Apartado 10.4.1, punto 4: no deben soldarse los tornillos, salvo que lo indique el pliego de condiciones.",
+      "src": "CTE DB-SE-A, apartado 10.4.1 (tornillos)"
+    },
+    {
+      "id": "e28-q09",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "En un tornillo 10.9 pretensado, según el DB-SE-A, ¿dónde se colocan las arandelas planas endurecidas?",
+      "o": [
+        "No se usan arandelas en tornillos pretensados",
+        "Bajo la cabeza del tornillo, sin arandela bajo la tuerca",
+        "Bajo la tuerca, en el lado de la rosca",
+        "Bajo la cabeza del tornillo y bajo la tuerca"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Apartado 10.4.3, punto 3, letra a: para tornillos 10,9 van debajo de la cabeza del tornillo y de la tuerca.",
+      "src": "CTE DB-SE-A, apartado 10.4.3 (arandelas)"
+    },
+    {
+      "id": "e28-q10",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "En un tornillo 8.8 pretensado, según el DB-SE-A, ¿bajo qué elemento va la arandela endurecida?",
+      "o": [
+        "Bajo el elemento que se gira (cabeza o tuerca)",
+        "Bajo la cabeza y bajo la tuerca a la vez, siempre",
+        "Bajo la pieza que no se gira",
+        "No se usan arandelas en tornillos 8.8"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Apartado 10.4.3, punto 3, letra b: para tornillos 8,8 va debajo del elemento que se gira (la cabeza del tornillo o la tuerca).",
+      "src": "CTE DB-SE-A, apartado 10.4.3 (arandelas)"
+    },
+    {
+      "id": "e28-q11",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿qué es el «apretado a tope» de un tornillo sin pretensar?",
+      "o": [
+        "Apretar hasta que la rosca se rompa",
+        "Apretar con llave dinamométrica al par máximo del fabricante",
+        "El que logra un operario con llave normal",
+        "Apretar la tuerca hasta alargar el tornillo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Apartado 10.4.4, punto 1: el apretado a tope es el que conseguiría un hombre con una llave normal, sin brazo de prolongación, sin sobrepretensar.",
+      "src": "CTE DB-SE-A, apartados 10.4.4 y 10.4.5 (apriete)"
+    },
+    {
+      "id": "e28-q12",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según la tabla 10.1 del DB-SE-A, ¿qué giro indicativo corresponde a un tornillo 8.8 si e < 2d y las superficies a unir son perpendiculares al eje?",
+      "o": [
+        "60 grados",
+        "90 grados",
+        "120 grados",
+        "180 grados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Tabla 10.1: para e < 2d el giro es de 120 grados. La tabla solo vale para superficies perpendiculares al eje y tornillos tipo 8,8.",
+      "src": "CTE DB-SE-A, apartado 10.4.5, tabla 10.1 (giro de tuerca)"
+    },
+    {
+      "id": "e28-q13",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿cuántos métodos de apriete de tornillos pretensados se contemplan?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Apartado 10.4.5, punto 4: par torsor (a), giro de tuerca (b), indicador directo de tensión (c) y método combinado (d).",
+      "src": "CTE DB-SE-A, apartados 10.4.4 y 10.4.5 (apriete)"
+    },
+    {
+      "id": "e28-q14",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿qué requisito mecánico deben cumplir los materiales de aportación de soldadura?",
+      "o": [
+        "Ser superiores a los del material base",
+        "Ser siempre de acero inoxidable",
+        "Ser iguales a los del material base",
+        "No tener requisitos: los elige el soldador"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Apartado 4.4, punto 1: las características mecánicas de los materiales de aportación serán en todos los casos superiores a las del material base.",
+      "src": "CTE DB-SE-A, apartado 4.4 (materiales de aportación)"
+    },
+    {
+      "id": "e28-q15",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿qué recubrimiento se considera al calcular las características de la sección?",
+      "o": [
+        "Solo la pintura de más de 100 micras",
+        "Se excluye todo recubrimiento",
+        "El galvanizado en caliente, con su espesor",
+        "El de cinc, solo en perfiles huecos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Apartado 6.2.2, punto 2: no se considera ningún tipo de recubrimiento, aunque sea metálico (galvanizado).",
+      "src": "CTE DB-SE-A, apartado 6.2.2, punto 2 (recubrimientos)"
+    },
+    {
+      "id": "e28-q16",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el DB-SE-A, ¿qué preparación se prevé para superficies galvanizadas antes de pintarlas?",
+      "o": [
+        "Se cubre con cera de abejas para aislarla",
+        "Se lija hasta dejarla brillante, sin imprimación",
+        "Limpieza y tratamiento con imprimación anticorrosiva con diluyente ácido o chorreado barredor",
+        "Se pinta directamente, sin preparar ni limpiar la superficie"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 10.6.2.1.d prescribe la limpieza y contempla el tratamiento con pintura de imprimación anticorrosiva con diluyente ácido o chorreado barredor.",
+      "src": "CTE DB-SE-A, apartado 10.6.2, punto 1.d (galvanización)"
+    },
+    {
+      "id": "e28-q17",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el RD 773/1997 consolidado, anexo II, ¿qué EPI se cita para proteger ojos y cara frente a la radiación de soldadura?",
+      "o": [
+        "Cualquier gafa de seguridad sin protección frente a la radiación",
+        "Gafas de montura universal o integral y pantallas faciales",
+        "Gafas de montura cazoletas, sin filtro adecuado",
+        "Gafas de sol corrientes sin filtro específico"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo II, «Equipos de protección para los ojos y la cara», incluye gafas de montura universal o integral y pantallas faciales para proteger frente a la radiación no ionizante, incluida la de soldadura.",
+      "src": "RD 773/1997, anexo II (equipos de protección para ojos y cara)"
+    },
+    {
+      "id": "e28-q18",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el RD 773/1997, artículo 3, letra c, ¿quién debe proporcionar gratuitamente los equipos de protección individual?",
+      "o": [
+        "El empresario",
+        "El trabajador, que luego lo factura a la empresa",
+        "La mutua de accidentes de trabajo",
+        "El fabricante, una vez cada año"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 3, letra c: el empresario debe proporcionar gratuitamente los EPI a los trabajadores y reponerlos cuando resulte necesario.",
+      "src": "RD 773/1997, artículo 3, letra c"
+    },
+    {
+      "id": "e28-q19",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el RD 1215/1997, anexo I, apartado 1, punto 8, ¿qué deben llevar los elementos móviles de un equipo que puedan causar contacto mecánico?",
+      "o": [
+        "Pintura amarilla en todo el contorno del equipo",
+        "Un manual plastificado junto al equipo",
+        "Resguardos o dispositivos que impidan el acceso o detengan la maniobra antes del acceso",
+        "Un extintor de polvo polivalente junto al equipo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Anexo I, apartado 1, punto 8: deben ir equipados con resguardos o dispositivos que impidan el acceso a las zonas peligrosas o detengan las maniobras antes de ese acceso.",
+      "src": "RD 1215/1997, anexo I, apartado 1, punto 8"
+    },
+    {
+      "id": "e28-q20",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Según el RD 1215/1997, anexo I, apartado 1, punto 19, ¿de qué deben estar construidas las herramientas manuales?",
+      "o": [
+        "De cualquier material, si el mango es de madera",
+        "De materiales resistentes y unión firme",
+        "Sin requisitos: lo decide el operario en cada tarea",
+        "Plástico ligero, que se rompa con facilidad"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anexo I, apartado 1, punto 19: materiales resistentes, unión firme entre elementos y mangos sin bordes agudos ni superficies resbaladizas.",
+      "src": "RD 1215/1997, anexo I, apartado 1, punto 19"
+    },
+    {
+      "id": "e28-q21",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Al apretar una tuerca con una llave de boca fija, ¿cómo debe aplicarse la fuerza de torsión?",
+      "o": [
+        "Tirando hacia el operario después de alargar el mango con un tubo",
+        "Tirando de la llave hacia el operario, girando y no empujando",
+        "Golpeando el extremo del mango con un martillo para aflojarla",
+        "Empujando la llave hacia la tuerca, con el peso del cuerpo encima"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 392 indica girar hacia el operario y desaconseja empujar, alargar el mango con un tubo o golpearlo.",
+      "src": "INSST, NTP 392: Herramientas manuales (II): condiciones generales de seguridad, apartado «Llaves»"
+    },
+    {
+      "id": "e28-q22",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Para cortar chapa, fleje o tubo de pared delgada con una sierra de mano, ¿qué hoja conviene usar?",
+      "o": [
+        "La de dientes sin triscar, para no marcar la pieza",
+        "La de tronzar, montada con los dientes al revés",
+        "La de menor número de dientes, para desbastar deprisa",
+        "La de mayor número de dientes, es decir, la más fina"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 393 indica 32 dientes cada 25 cm para chapa, flejes, tubos de pared delgada y láminas: es el dentado más fino de su tabla.",
+      "src": "INSST, NTP 393: Herramientas manuales (III): condiciones generales de seguridad, apartados «Martillos y mazos» y «Sierras»"
+    },
+    {
+      "id": "e28-q23",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Cómo se fija la cabeza de un martillo al mango para que la unión resista los golpes?",
+      "o": [
+        "Con un tornillo pasante que atraviesa la cabeza de lado a lado",
+        "Con cuñas inclinadas respecto al eje, que reparten la presión",
+        "Con cuerdas o alambre enrollados sobre el extremo del mango",
+        "Con cuñas paralelas al eje, que aprietan en dos lados"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP 393 pide cuñas oblicuas al eje de la cabeza, de modo que la presión se reparta en todas las direcciones radiales.",
+      "src": "INSST, NTP 393: Herramientas manuales (III): condiciones generales de seguridad, apartados «Martillos y mazos» y «Sierras»"
+    },
+    {
+      "id": "e28-q24",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "En un juego de tres machos para roscar a mano, ¿qué caracteriza al primero?",
+      "o": [
+        "Es cilíndrico en casi toda su longitud y deja el filete acabado",
+        "Va montado en el portaterrajas y rosca el exterior de la varilla",
+        "Es cónico solo desde la mitad y corta la rosca completa",
+        "Es cónico, con filete casi nulo, y abre el paso de los demás"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El primero es cónico y abre paso; el segundo es cónico hasta la mitad y el tercero, cilíndrico, termina el filete.",
+      "src": "Universidad del País Vasco/Euskal Herriko Unibertsitatea (Servicio Editorial), Tecnología mecánica, apartado 3.11 «Machos»"
+    },
+    {
+      "id": "e28-q25",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "En el mango de un macho aparece la marca «M8 x 1,25». ¿Qué indican esos dos números?",
+      "o": [
+        "8 mm de paso de rosca y 1,25 mm de diámetro nominal",
+        "8 mm de diámetro nominal y 1,25 hilos por pulgada",
+        "8 hilos por pulgada y 1,25 mm de diámetro de la rosca",
+        "8 mm de diámetro nominal y 1,25 mm de paso de rosca"
+      ],
+      "a": [
+        3
+      ],
+      "e": "En la rosca métrica el primer número es el diámetro nominal en mm y el segundo, el paso en mm.",
+      "src": "Universidad del País Vasco/Euskal Herriko Unibertsitatea (Servicio Editorial), Tecnología mecánica, apartado 3.11 «Machos»"
+    },
+    {
+      "id": "e28-q26",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "Un pie de rey lleva 50 divisiones de nonio sobre 49 mm de la regla. ¿Qué apreciación tiene?",
+      "o": [
+        "0,05 mm, y mide solo exteriores e interiores de la pieza",
+        "0,02 mm, y mide exteriores, interiores y profundidades",
+        "0,10 mm, y mide exteriores, interiores y profundidades",
+        "0,01 mm, y mide solo exteriores y profundidades de tubo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Cada división del nonio vale 49/50 mm, así que la diferencia con la regla es 1/50 mm. El calibre da las tres medidas.",
+      "src": "Universidad del País Vasco/Euskal Herriko Unibertsitatea (Servicio Editorial), Tecnología mecánica, apartado 1.2 «Calibre o pie de rey»"
+    },
+    {
+      "id": "e28-q27",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "El latón es una aleación de cobre con...",
+      "o": [
+        "Aluminio, en proporción inferior al 10 %",
+        "Estaño, en proporción del 5 al 25 %",
+        "Níquel, en proporción superior al 50 %",
+        "Cinc, en proporción inferior al 40 %"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Los latones son cobre con menos del 40 % de cinc; los bronces llevan estaño (5-25 %), aluminio o silicio.",
+      "src": "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartado «Aleaciones de cobre»"
+    },
+    {
+      "id": "e28-q28",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Qué contenido de carbono separa un acero de una fundición?",
+      "o": [
+        "El 4 % de carbono, que es el del arrabio de horno alto",
+        "El 0,8 % de carbono, que es el de la perlita eutectoide",
+        "El 2 % de carbono: menos es acero y más es fundición",
+        "El 0,25 % de carbono, que es el de los aceros de temple"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Los aceros son aleaciones hierro-carbono con menos del 2 % de C; las fundiciones superan ese valor (2-4,5 %).",
+      "src": "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartados «Aleaciones férreas» y «Fundiciones»"
+    },
+    {
+      "id": "e28-q29",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "En un itinerario accesible, ¿qué fuerza máxima de apertura admite el DB-SUA en las puertas de salida?",
+      "o": [
+        "50 N, o 100 N cuando la puerta es resistente al fuego",
+        "15 N, o 40 N cuando la puerta es resistente al fuego",
+        "25 N, o 65 N si la puerta es resistente al fuego",
+        "140 N, o 25 N cuando la puerta es resistente al fuego"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El DB-SUA 3 limita a 140 N la fuerza de apertura en general, y a 25 N (65 N si la puerta es resistente al fuego) en itinerarios accesibles.",
+      "src": "CTE, Documento Básico SUA, Sección SUA 3, apartado 1, punto 3 (y anejo A Terminología): fuerza de apertura de las puertas de salida, 140 N como máximo y 25 N (65 N si son resistentes al fuego) en itinerarios accesibles"
+    },
+    {
+      "id": "e28-q30",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Qué tratamiento superficial refuerza la capa de óxido que protege de forma natural al aluminio?",
+      "o": [
+        "El galvanizado en caliente, que recubre de cinc la pieza",
+        "La cementación en caja, que aporta carbono a la superficie",
+        "El cromado duro, que deposita cromo por vía electrolítica",
+        "El anodizado, que engrosa la capa de óxido natural"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El aluminio se protege con su propia capa de óxido, y el anodizado la engrosa para mejorar la resistencia a la corrosión.",
+      "src": "Universidad de Cantabria (OCW), Materiales de Construcción, Lección 12 «Los materiales metálicos», apartado «Aleaciones de aluminio»"
+    },
+    {
+      "id": "e28-q31",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "El normalizado de un acero consiste en austenizar la pieza y enfriarla...",
+      "o": [
+        "Al aire, para afinar y uniformizar el grano perlítico",
+        "En un baño de sales, para endurecer solo la superficie",
+        "En agua o en aceite, para obtener estructura martensítica",
+        "Dentro del horno, muy despacio, hasta temperatura ambiente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El normalizado enfría al aire y afina el grano; el temple enfría muy rápido en agua, aceite o sales y el recocido enfría lentamente.",
+      "src": "Universidad de Cantabria (OCW), Materiales, Lección 13 «Tratamientos», apartados 13.2 «Tratamientos térmicos» y 13.3 «Tratamientos termoquímicos»"
+    },
+    {
+      "id": "e28-q32",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Para qué se da revenido a una pieza de acero después de templarla?",
+      "o": [
+        "Para ganar tenacidad a cambio de perder algo de dureza",
+        "Para ablandarla del todo y poder mecanizarla en frío",
+        "Para difundir carbono en la capa superficial de la pieza",
+        "Para subir la dureza manteniendo la fragilidad del temple"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El revenido es complementario al temple: calienta por debajo de la austenización y convierte la martensita, ganando tenacidad.",
+      "src": "Universidad de Cantabria (OCW), Materiales, Lección 13 «Tratamientos», apartados 13.2 «Tratamientos térmicos» y 13.3 «Tratamientos termoquímicos»"
+    },
+    {
+      "id": "e28-q33",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Qué tratamiento termoquímico endurece la superficie del acero aportando nitrógeno?",
+      "o": [
+        "La nitruración, que forma nitruros en la superficie",
+        "La cementación, que difunde carbono hacia la superficie",
+        "El recocido de recristalización tras la deformación en frío",
+        "El temple de toda la pieza en aceite, sin tratar la superficie"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La nitruración endurece por absorción de nitrógeno y forma nitruros; la cementación, en cambio, aporta carbono.",
+      "src": "Universidad de Cantabria (OCW), Materiales, Lección 13 «Tratamientos», apartados 13.2 «Tratamientos térmicos» y 13.3 «Tratamientos termoquímicos»"
+    },
+    {
+      "id": "e28-q34",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Qué ventaja aporta un bombín con doble embrague?",
+      "o": [
+        "Impide que se pueda copiar la llave en cualquier ferretería",
+        "Permite cerrar la puerta sin llave desde el lado del pasillo",
+        "Abre desde fuera aunque la llave esté puesta por dentro",
+        "Oculta la marca del bombín y lo protege del taladro"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El doble embrague deja mover el cilindro desde fuera aunque haya una llave colocada en el lado interior.",
+      "src": "Ministerio del Interior, Dirección General de la Policía, Prevención de robos en viviendas y trasteros (2019), apartados «Elementos para proteger su vivienda y trastero» y «Consejos de Seguridad»"
+    },
+    {
+      "id": "e28-q35",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "q": "¿Para qué se monta un escudo protector sobre la cerradura de una puerta?",
+      "o": [
+        "Para que la llave no se quede clavada dentro del cilindro",
+        "Para tapar la marca del bombín y protegerlo del exterior",
+        "Para que la hoja se cierre sola al soltarla desde el pasillo",
+        "Para sustituir al resbalón y al pestillo de la cerradura"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El escudo esconde la marca del bombín y lo protege; el cierre automático lo dan los muelles recuperadores y retenedores.",
+      "src": "Ministerio del Interior, Dirección General de la Policía, Prevención de robos en viviendas y trasteros (2019), apartados «Elementos para proteger su vivienda y trastero» y «Consejos de Seguridad»"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e28-guia",
+      "title": "Especifico 28",
+      "d": "ESP",
+      "t": "Especifico 28",
+      "md": "Esta guía recoge lo contrastado con fuentes oficiales abiertas (CTE DB-SE-A, DB-SUA, RD 773/1997, RD 1215/1997) y con fuentes técnicas reconocidas: NTP del INSST, manuales docentes de la Universidad de Cantabria y de la UPV/EHU y un folleto de la Policía Nacional, estas últimas marcadas como no normativas.\nAceros de la tabla 4.1 del DB-SE-A para t ≤ 16 mm: S235 (fy 235, fu 360), S275 (fy 275, fu 410), S355 (fy 355, fu 470) y S450 (fy 450, fu 550), en N/mm²; el CEV no pasa de 0,41 en S 235 y S 275, ni de 0,47 en S 355.\nTornillos (tabla 4.3): la clase 8.8 da fy 640 y fu 800; la 10.9, fy 900 y fu 1000 (N/mm²). Diámetro nominal mínimo 12 mm salvo que el proyecto diga otra cosa, y no se sueldan salvo indicación del pliego.\nApretado a tope: el que logra un operario con llave normal, sin prolongador. El pretensado admite cuatro métodos (par torsor, giro de tuerca, indicador de tensión y combinado); en giro de tuerca, tornillo 8.8 y e < 2d, 120 grados.\nArandelas endurecidas en pretensados: tornillo 10.9 bajo la cabeza y bajo la tuerca; 8.8 bajo el elemento que se gira. Los materiales de aportación superan mecánicamente al material base.\nEl recubrimiento, galvanizado incluido, no cuenta al calcular la sección. Antes de pintar una superficie galvanizada se limpia y se trata según el apartado 10.6.2.1.d.\nEPI (RD 773/1997): los pone el empresario gratis y los repone; el anexo II cubre ojos y cara frente a radiaciones de soldadura. Equipos de trabajo (RD 1215/1997): resguardos en elementos móviles y herramientas manuales resistentes, bien unidas y de mango sin rebabas.\nLimas: la virola sujeta el mango a la cola; se limpian con cepillo de alambre, no golpeándolas contra el banco, y no sirven como palanca ni como martillo.\nLlaves: la torsión se hace tirando hacia el operario, nunca empujando; no se alarga el mango con un tubo ni se golpea, y la llave gastada se repone.\nMartillos: cabeza sin rebabas y mango de madera bien cuñado, con cuñas oblicuas al eje para repartir la presión.\nSierras de mano: hoja templada y revenida; para chapa, fleje y tubo de pared delgada se usa la hoja de más dientes, que es la más fina.\nRoscado a mano: machos para las roscas interiores (juego de tres: cónico, cónico hasta la mitad y cilíndrico) y terrajas para las exteriores. En el mango, M8 x 1,25 significa 8 mm de diámetro y 1,25 mm de paso.\nMetrología: el pie de rey mide exteriores, interiores y profundidades; con nonio de 50 divisiones sobre 49 mm aprecia 0,02 mm.\nAleaciones de cobre: el latón es cobre con menos del 40 % de cinc; el bronce lleva estaño (5-25 %), aluminio o silicio.\nFérreos: con menos del 2 % de carbono son aceros y por encima, fundiciones. En la fundición gris el carbono es grafito laminar; en la dúctil, grafito nodular.\nAluminio: su capa de óxido natural lo protege y el anodizado la refuerza; funde a 660 grados y pesa 2,69 g/cm3.\nTratamientos térmicos: el normalizado austeniza y enfría al aire para afinar el grano; el temple enfría muy rápido en agua, aceite o sales y da martensita; el revenido, posterior, sube la tenacidad bajando algo la dureza.\nEl recocido de recristalización elimina la acritud de la deformación en frío. Termoquímicos: la cementación difunde carbono y la nitruración, nitrógeno, endureciendo la superficie.\nCerrajería: el bombín con doble embrague abre desde fuera aunque la llave esté puesta por dentro; el escudo protector tapa la marca del cilindro; hay bombines precortados o antibumping.\nHerrajes y puertas: muelles recuperadores y retenedores aseguran el cierre. En itinerarios accesibles, el DB-SUA 3 limita la fuerza de apertura a 25 N (65 N si la puerta es resistente al fuego); fuera de ellos, 140 N."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Tornillo clase 10.9 (tabla 4.3)",
+      "ans": "fy 900 N/mm² y fu 1000 N/mm².",
+      "trap": "No es la 8.8 (fy 640, fu 800)"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Soldar tornillos",
+      "ans": "No, salvo que lo indique el pliego de condiciones.",
+      "trap": "No es una prohibición absoluta"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "CEV de S 235 y S 275",
+      "ans": "Máximo 0,41. Para S 355, 0,47.",
+      "trap": "No sirve el mismo valor para todos los aceros"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Diámetro mínimo de tornillo",
+      "ans": "12 mm, salvo otra indicación del proyecto.",
+      "trap": "No es 8 mm ni 10 mm"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Apretado a tope",
+      "ans": "Llave normal sin prolongador, sin sobrepretensar.",
+      "trap": "No es apretar con llave dinamométrica"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Elementos móviles de un equipo",
+      "ans": "Resguardos o dispositivos que impidan el acceso o detengan la maniobra antes del acceso.",
+      "trap": "Pintar o señalizar no basta"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Juego de tres machos",
+      "ans": "El primero es cónico y abre paso; el segundo, cónico hasta la mitad; el tercero, cilíndrico, acaba el filete.",
+      "trap": "No es un macho único el que talla toda la rosca"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Marca M8 x 1,25 en un macho",
+      "ans": "Diámetro nominal 8 mm y paso 1,25 mm.",
+      "trap": "El 1,25 es el paso, no el diámetro"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Revenido del acero",
+      "ans": "Va después del temple: sube la tenacidad y baja algo la dureza.",
+      "trap": "No endurece ni sustituye al temple"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 28",
+      "cue": "Bombín con doble embrague",
+      "ans": "Abre desde fuera aunque la llave esté puesta por dentro.",
+      "trap": "No es el bombín con pomo interior"
+    }
+  ]
+}

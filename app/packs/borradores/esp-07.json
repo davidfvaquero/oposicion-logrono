@@ -1,0 +1,716 @@
+{
+  "sources": {
+    "REBT, ITC-BT-19, apartado 2.2.1 Naturaleza de los conductores": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.1"
+    },
+    "REBT, ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.2"
+    },
+    "REBT, ITC-BT-19, apartado 2.2.3 Intensidades máximas admisibles": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.3"
+    },
+    "REBT, ITC-BT-19, apartado 2.2.4 Identificación de conductores": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.4"
+    },
+    "REBT, ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.9"
+    },
+    "REBT, ITC-BT-07, tabla 2 temperatura máxima del conductor (informativa)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-07, tabla 2"
+    },
+    "REBT, ITC-BT-22, protección contra sobreintensidades": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-22; ITC-BT-23 y ITC-BT-24 (índice)"
+    },
+    "REBT, ITC-BT-01, terminología (interruptor automático)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-01, Terminología"
+    },
+    "REBT, ITC-BT-25, apartado 2.1 Protección general de la vivienda": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.1"
+    },
+    "REBT, ITC-BT-25, apartado 2.3 Derivaciones (circuito C13 y diferenciales)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.3"
+    },
+    "REBT, ITC-BT-25, apartado 2.3.1 Electrificación básica (circuitos C1 a C5)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.3.1"
+    },
+    "REBT, ITC-BT-25, 2.3.2 e ITC-BT-52, 6.1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión",
+      "apartado": "ITC-BT-25, 2.3.2; ITC-BT-52, 6.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.1 Naturaleza de los conductores": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.1 Naturaleza de los conductores"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.4 Identificación de conductores": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.4 Identificación de conductores"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.2 Caídas de tensión y sección del neutro"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.3 Intensidades máximas admisibles": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.2.3 Intensidades máximas admisibles"
+    },
+    "REBT (RD 842/2002), ITC-BT-07, apartado tabla 2 temperatura máxima del conductor (informativa)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-07, tabla 2 temperatura máxima del conductor (informativa)"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica (circuitos C1 a C5)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.3.1 Electrificación básica (circuitos C1 a C5)"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2 e ITC-BT-52": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.3.2 e ITC-BT-52"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.3 Derivaciones (circuito C13 y diferenciales)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.3 Derivaciones (circuito C13 y diferenciales)"
+    },
+    "REBT (RD 842/2002), ITC-BT-22, apartado protección contra sobreintensidades": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-22, protección contra sobreintensidades"
+    },
+    "REBT (RD 842/2002), ITC-BT-01, apartado terminología (interruptor automático)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-01, terminología (interruptor automático)"
+    },
+    "REBT (RD 842/2002), ITC-BT-25, apartado 2.1 Protección general de la vivienda": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-25, 2.1 Protección general de la vivienda"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.3 Conductores de protección": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.3"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.7 Conexión y desconexión en carga": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.7"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.11 Conexiones": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-19",
+      "apartado": "2.11"
+    },
+    "REBT (RD 842/2002), ITC-BT-20, apartado 2.2.2 Conductores fijados sobre paredes": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-20, 2.2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-20, apartado 2.1.1 Disposiciones y separación de canalizaciones": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-20, 2.1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-20, apartado 2.2.7 Conductores bajo canales protectoras": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-20, 2.2.7"
+    },
+    "REBT (RD 842/2002), ITC-BT-21, apartado 1.2.1 Tubos fijados en superficie": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-21",
+      "apartado": "1.2.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-07, apartado 2.1.1 Cables directamente enterrados": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-07, 2.1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-17, apartado 1.3 Características de los dispositivos": {
+      "name": "Reglamento Electrotécnico para Baja Tensión (RD 842/2002), ITC-BT-17",
+      "apartado": "1.3"
+    },
+    "REBT (RD 842/2002), ITC-BT-23, apartado 2.2 Categorías de sobretensiones": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-23, 2.2"
+    },
+    "REBT (RD 842/2002), ITC-BT-20, apartado 2.1 Circuitos de potencia": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-20, 2.1 Circuitos de potencia"
+    }
+  },
+  "questions": [
+    {
+      "id": "e07-q01",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿De qué materiales pueden ser los conductores y cables de una instalación interior?",
+      "o": [
+        "de cobre o de acero, y siempre desnudos",
+        "de cobre o de aluminio, y desnudos sobre tubo",
+        "de cobre o aluminio, siempre aislados salvo si van montados sobre aisladores",
+        "de aluminio o de plomo, y siempre aislados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-19, 2.2.1: conductores de cobre o aluminio, siempre aislados, salvo los montados sobre aisladores.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.1 Naturaleza de los conductores"
+    },
+    {
+      "id": "e07-q02",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿De qué color se identifica el conductor neutro de una instalación interior?",
+      "o": [
+        "de color azul claro",
+        "de color verde y amarillo",
+        "de color marrón o negro",
+        "de color gris oscuro"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-19, 2.2.4: el neutro, y la fase que vaya a pasar a neutro, se identifican en azul claro.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.4 Identificación de conductores"
+    },
+    {
+      "id": "e07-q03",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿De qué color se identifica el conductor de protección?",
+      "o": [
+        "de color azul y blanco",
+        "de color verde y amarillo",
+        "de color negro y marrón",
+        "de color rojo y blanco"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-19, 2.2.4: el conductor de protección se identifica en verde-amarillo.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.4 Identificación de conductores"
+    },
+    {
+      "id": "e07-q04",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Cómo se identifican las fases que no van a pasar a neutro según la ITC-BT-19?",
+      "o": [
+        "con azul o verde, y rojo para la tercera fase",
+        "con verde o amarillo, y negro para la tercera fase",
+        "con blanco o gris, y azul para la tercera fase",
+        "marrón o negro, y también gris si deben distinguirse tres fases"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-19, 2.2.4: las fases van en marrón o negro; el gris se añade cuando hay que distinguir tres fases.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.4 Identificación de conductores"
+    },
+    {
+      "id": "e07-q05",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la regla general de la ITC-BT-19, ¿cuál es el umbral de caída de tensión en un circuito interior de vivienda?",
+      "o": [
+        "1 %",
+        "3 %",
+        "5 %",
+        "7 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-19, 2.2.2: para cualquier circuito interior de viviendas, la caída de tensión debe ser menor del 3 %.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro"
+    },
+    {
+      "id": "e07-q06",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué caída de tensión se admite en otras instalaciones interiores o receptoras?",
+      "o": [
+        "5 % para alumbrado y 3 % para los demás usos",
+        "3 % para alumbrado y 5 % para los demás usos",
+        "3 % para alumbrado y 7 % para los demás usos",
+        "5 % para alumbrado y 5 % para los demás usos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-19, 2.2.2: en otras instalaciones interiores o receptoras, 3 % para alumbrado y 5 % para los demás usos.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro"
+    },
+    {
+      "id": "e07-q07",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué caídas de tensión se admiten en una industria alimentada en alta tensión con transformador propio?",
+      "o": [
+        "4,5 % para alumbrado y 5,0 % para los demás usos",
+        "3,0 % para alumbrado y 5,0 % para los demás usos",
+        "4,5 % para alumbrado y 6,5 % para los demás usos",
+        "6,5 % para alumbrado y 4,5 % para los demás usos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-19, 2.2.2: con transformador de distribución propio, el origen de la instalación está a la salida del transformador: 4,5 % alumbrado y 6,5 % demás usos.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro"
+    },
+    {
+      "id": "e07-q08",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué sección debe tener el conductor neutro respecto a las fases, salvo justificación por cálculo?",
+      "o": [
+        "como mínimo igual a la de las fases",
+        "la cuarta parte de la de las fases",
+        "como mínimo el doble de la de las fases",
+        "como mínimo la mitad de la de las fases"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-19, 2.2.2: por las corrientes armónicas de cargas no lineales y los desequilibrios, el neutro tiene como mínimo la sección de las fases.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.2 Caídas de tensión y sección del neutro"
+    },
+    {
+      "id": "e07-q09",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué norma cita literalmente el apartado 2.2.3 de la ITC-BT-19 para las intensidades máximas admisibles?",
+      "o": [
+        "la UNE-EN 60269-3 y su anexo nacional",
+        "la UNE-EN 60947-2 y su anexo nacional",
+        "la UNE 20.460-4-41 y su anexo nacional",
+        "la UNE 20.460-5-523 y su anexo nacional"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 2.2.3 cita UNE 20.460-5-523 y su anexo nacional. No debe confundirse esa cita literal con el listado actualizado de normas de la ITC-BT-02, que recoge UNE-HD 60364-5-52.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.2.3 Intensidades máximas admisibles"
+    },
+    {
+      "id": "e07-q10",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la tabla 2 de la ITC-BT-07 (valores informativos), ¿qué temperatura máxima en servicio permanente admite el conductor con aislamiento de PVC?",
+      "o": [
+        "70 ºC en servicio permanente",
+        "90 ºC en servicio permanente",
+        "105 ºC en servicio permanente",
+        "160 ºC en servicio permanente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-07, tabla 2 (informativa): PVC, 70 ºC en servicio permanente; el valor de cortocircuito (t ≤ 5 s) es 160 ºC.",
+      "src": "REBT (RD 842/2002), ITC-BT-07, apartado tabla 2 temperatura máxima del conductor (informativa)"
+    },
+    {
+      "id": "e07-q11",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la tabla 2 informativa de la ITC-BT-07, ¿qué temperatura máxima de servicio permanente admite el conductor con aislamiento de XLPE?",
+      "o": [
+        "250 ºC en servicio permanente",
+        "105 ºC en servicio permanente",
+        "90 ºC en servicio permanente",
+        "70 ºC en servicio permanente"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-07, tabla 2: XLPE, 90 ºC en servicio permanente. Los 250 ºC son el límite en cortocircuito (t ≤ 5 s), no de régimen.",
+      "src": "REBT (RD 842/2002), ITC-BT-07, apartado tabla 2 temperatura máxima del conductor (informativa)"
+    },
+    {
+      "id": "e07-q12",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Cuántos circuitos independientes de electrificación básica define la ITC-BT-25 para una vivienda?",
+      "o": [
+        "3 circuitos",
+        "7 circuitos",
+        "10 circuitos",
+        "5 circuitos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-25, 2.3.1: cinco circuitos, de C1 a C5 (iluminación, tomas de uso general y frigorífico, cocina y horno, lavadora, lavavajillas y termo, baño y auxiliares de cocina).",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica (circuitos C1 a C5)"
+    },
+    {
+      "id": "e07-q13",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Si se instala el circuito adicional de recarga en una vivienda, ¿qué circuito exige un diferencial exclusivo con las características de la ITC-BT-52?",
+      "o": [
+        "C13",
+        "C2",
+        "C4",
+        "C1"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-25, 2.3.2: exige diferencial exclusivo para C13. La ITC-BT-52, 6.1, establece clase A y una corriente diferencial-residual asignada máxima de 30 mA por punto de conexión.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.2 e ITC-BT-52"
+    },
+    {
+      "id": "e07-q14",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Cada cuántos circuitos instalados debe haber, como mínimo, un interruptor diferencial en una vivienda?",
+      "o": [
+        "cada dos circuitos",
+        "cada diez circuitos",
+        "cada cinco circuitos",
+        "un único diferencial para toda la vivienda"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-25, 2.3: se colocará, como mínimo, un interruptor diferencial por cada cinco circuitos instalados.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3 Derivaciones (circuito C13 y diferenciales)"
+    },
+    {
+      "id": "e07-q15",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué instrucción del REBT regula la protección contra sobreintensidades?",
+      "o": [
+        "la ITC-BT-24",
+        "la ITC-BT-25",
+        "la ITC-BT-23",
+        "la ITC-BT-22"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-BT-22 regula la protección contra sobreintensidades. La ITC-BT-23 trata las sobretensiones y la ITC-BT-24 los contactos directos e indirectos.",
+      "src": "REBT (RD 842/2002), ITC-BT-22, apartado protección contra sobreintensidades"
+    },
+    {
+      "id": "e07-q16",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la ITC-BT-01, ¿qué es un interruptor automático?",
+      "o": [
+        "un aparato que solo mide la corriente de fuga a tierra",
+        "un seccionador que solo corta la carga sin protegerla",
+        "un interruptor que mantiene e interrumpe la corriente de servicio y corta automáticamente las corrientes de cortocircuito",
+        "un contactor que solo maniobra la carga sin proteger"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-01: interruptor capaz de establecer, mantener e interrumpir las corrientes de servicio, y de interrumpir automáticamente corrientes anormalmente elevadas, como las de cortocircuito.",
+      "src": "REBT (RD 842/2002), ITC-BT-01, apartado terminología (interruptor automático)"
+    },
+    {
+      "id": "e07-q17",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué intensidad diferencial-residual máxima deben tener los diferenciales de una vivienda?",
+      "o": [
+        "30 mA como máximo",
+        "300 mA como máximo",
+        "100 mA como máximo",
+        "500 mA como máximo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-25, 2.1: los circuitos de la vivienda quedan protegidos contra contactos indirectos con diferenciales de 30 mA como máximo.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.1 Protección general de la vivienda"
+    },
+    {
+      "id": "e07-q18",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué alimenta el circuito C1 de una vivienda?",
+      "o": [
+        "los puntos de iluminación",
+        "las tomas de corriente del baño",
+        "la lavadora y el lavavajillas",
+        "la cocina y el horno"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-25, 2.3.1: C1 es el circuito de distribución interna destinado a alimentar los puntos de iluminación.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica (circuitos C1 a C5)"
+    },
+    {
+      "id": "e07-q19",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué alimenta el circuito C3 de una vivienda?",
+      "o": [
+        "la iluminación del pasillo",
+        "la cocina y el horno",
+        "la lavadora y el lavavajillas",
+        "las tomas de corriente del baño"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-25, 2.3.1: C3 alimenta la cocina y el horno. C4 es para lavadora, lavavajillas y termo; C5, para baño y auxiliares de cocina.",
+      "src": "REBT (RD 842/2002), ITC-BT-25, apartado 2.3.1 Electrificación básica (circuitos C1 a C5)"
+    },
+    {
+      "id": "e07-q20",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué resistencia de aislamiento mínima indica la tabla 3 de la ITC-BT-19 hasta 500 V, fuera de los casos MBTS y MBTP?",
+      "o": [
+        "1 MΩ",
+        "0,25 MΩ",
+        "0,5 MΩ",
+        "2 MΩ"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-19, 2.9, tabla 3: hasta 500 V excepto MBTS y MBTP, ensayo a 500 V en corriente continua y mínimo de 0,5 MΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e07-q21",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según el ejemplo de la tabla 2 de la ITC-BT-19, con fases de 50 mm² y protección del mismo metal, ¿qué sección mínima corresponde al conductor de protección?",
+      "o": [
+        "50 mm², igual que la sección de los conductores de fase",
+        "16 mm², el valor fijo de la tabla para cualquier sección",
+        "35 mm², el escalón inmediatamente inferior de la serie",
+        "25 mm², la mitad de la sección de fase"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-19, 2.3, tabla 2: por encima de 35 mm² la protección vale S/2; entre 16 y 35 mm² se queda en 16 mm².",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.3 Conductores de protección"
+    },
+    {
+      "id": "e07-q22",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Salvo prescripción particular distinta, ¿a partir de qué potencia del receptor exige la ITC-BT-19 corte omnipolar?",
+      "o": [
+        "por encima de 500 W",
+        "por encima de 1.000 W",
+        "por encima de 2.000 W",
+        "por encima de 3.000 W"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-19, 2.7: los receptores de más de 1.000 W llevan corte omnipolar, salvo que una prescripción particular admita otra cosa.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.7 Conexión y desconexión en carga"
+    },
+    {
+      "id": "e07-q23",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué práctica prohíbe la ITC-BT-19 al empalmar conductores de una instalación interior?",
+      "o": [
+        "usar regletas o bloques de conexión",
+        "colocar bridas de conexión dentro de una caja",
+        "emplear bornes de conexión montados individualmente",
+        "unirlos por simple retorcimiento o arrollamiento"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-19, 2.11: prohíbe el simple retorcimiento; admite bornes, regletas o bridas, en cajas salvo los casos de la ITC-BT-21, 3.1.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.11 Conexiones"
+    },
+    {
+      "id": "e07-q24",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Para cables aislados fijados directamente sobre paredes, salvo prescripción contraria de la norma UNE correspondiente al cable, ¿cuál es el radio mínimo de curvatura?",
+      "o": [
+        "6 veces su diámetro exterior",
+        "15 veces su diámetro exterior",
+        "20 veces su diámetro exterior",
+        "10 veces su diámetro exterior"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-20, 2.2.2: el radio no baja de 10 veces el diámetro exterior; además, las fijaciones se separan como máximo 0,40 m.",
+      "src": "REBT (RD 842/2002), ITC-BT-20, apartado 2.2.2 Conductores fijados sobre paredes"
+    },
+    {
+      "id": "e07-q25",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "¿Qué distancia mínima exige la ITC-BT-20 entre una canalización eléctrica y otra no eléctrica próxima?",
+      "o": [
+        "3 cm entre sus superficies exteriores",
+        "10 cm entre sus superficies exteriores",
+        "1 cm entre sus superficies exteriores",
+        "5 cm entre sus superficies exteriores"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-20, 2.1.1: 3 cm entre superficies exteriores; con conductos calientes, separación conveniente o pantallas calorífugas.",
+      "src": "REBT (RD 842/2002), ITC-BT-20, apartado 2.1.1 Disposiciones y separación de canalizaciones"
+    },
+    {
+      "id": "e07-q26",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según ITC-BT-20, ¿qué tensión asignada se permite para conductor aislado sin cubierta en una canal IP4X cuya tapa solo se abre con herramienta?",
+      "o": [
+        "0,6/1 kV",
+        "300/500 V",
+        "230/400 V",
+        "450/750 V"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-20, 2.2.7: permite conductor aislado de 450/750 V en esas canales; con grado inferior o tapa sin herramienta exige cubierta estanca y mínimo 300/500 V.",
+      "src": "REBT (RD 842/2002), ITC-BT-20, apartado 2.2.7 Conductores bajo canales protectoras"
+    },
+    {
+      "id": "e07-q27",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la tabla 2 de la ITC-BT-21 para tubos fijados en superficie, ¿qué diámetro exterior mínimo corresponde a tres conductores unipolares de 2,5 mm²?",
+      "o": [
+        "12 mm",
+        "25 mm",
+        "16 mm",
+        "20 mm"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-21, 1.2.1, tabla 2: tres conductores de 2,5 mm² piden 16 mm; con dos basta 12 mm.",
+      "src": "REBT (RD 842/2002), ITC-BT-21, apartado 1.2.1 Tubos fijados en superficie"
+    },
+    {
+      "id": "e07-q28",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "En una red subterránea de distribución con cable directamente enterrado bajo calzada, sin impedimentos ni condiciones que obliguen a mayor profundidad, ¿cuál es la profundidad mínima hasta la parte inferior del cable?",
+      "o": [
+        "0,60 m",
+        "1,20 m",
+        "1,00 m",
+        "0,80 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-07, 2.1.1: 0,80 m en calzada; cabe reducir si hay impedimentos y protección mecánica suficiente, o aumentar en los casos del apartado 2.2.",
+      "src": "REBT (RD 842/2002), ITC-BT-07, apartado 2.1.1 Cables directamente enterrados"
+    },
+    {
+      "id": "e07-q29",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la ITC-BT-20, ¿cuándo pueden alojarse varios circuitos de potencia en un mismo tubo?",
+      "o": [
+        "Cuando todos los conductores estén aislados para la tensión asignada más elevada",
+        "Cuando todos los circuitos estén protegidos por un mismo fusible",
+        "Cuando la suma de intensidades no supere 16 A",
+        "Cuando los circuitos tengan idéntica sección y la misma fase"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-20, 2.1: varios circuitos de potencia pueden compartir tubo o compartimento si todos los conductores están aislados para la tensión asignada más elevada.",
+      "src": "REBT (RD 842/2002), ITC-BT-20, apartado 2.1 Circuitos de potencia"
+    },
+    {
+      "id": "e07-q30",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "q": "Según la ITC-BT-23, ¿en qué categoría de sobretensión se encuadran los contadores de energía?",
+      "o": [
+        "en la categoría I",
+        "en la categoría IV",
+        "en la categoría II",
+        "en la categoría III"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-23, 2.2: la categoría IV agrupa los equipos situados en el origen, como contadores y telemedida; la III, la aparamenta.",
+      "src": "REBT (RD 842/2002), ITC-BT-23, apartado 2.2 Categorías de sobretensiones"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e07-guia",
+      "title": "Especifico 7",
+      "d": "ESP",
+      "t": "Especifico 7",
+      "md": "Este tema cubre los conductores, los circuitos de vivienda y las protecciones del REBT.\nLos conductores son de cobre o aluminio y siempre aislados, salvo montados sobre aisladores (ITC-BT-19, 2.2.1).\nCaída de tensión: menos del 3 % en cualquier circuito interior de viviendas (ITC-BT-19, 2.2.2).\nOtras instalaciones: 3 % para alumbrado y 5 % para los demás usos. Con transformador propio en alta tensión: 4,5 % y 6,5 %.\nEl neutro tiene como mínimo la sección de las fases, salvo justificación por cálculo.\nIntensidades admisibles: referencia literal UNE 20.460-5-523 y tabla al aire a 40 ºC (ITC-BT-19, 2.2.3).\nColores: neutro azul claro, protección verde-amarillo, fases que no pasarán a neutro: marrón o negro, y gris si se distinguen tres fases (2.2.4).\nTemperatura en servicio permanente: PVC 70 ºC; XLPE y EPR 90 ºC. Los 250 ºC son solo de cortocircuito (ITC-BT-07, tabla 2, informativa).\nCircuitos de vivienda: C1 iluminación, C2 tomas de uso general y frigorífico, C3 cocina y horno, C4 lavadora, lavavajillas y termo, C5 baño y auxiliares de cocina (ITC-BT-25, 2.3.1).\nDiferenciales de vivienda: 30 mA como máximo y como mínimo uno por cada cinco circuitos (ITC-BT-25, 2.1 y 2.3).\nC13 lleva un diferencial exclusivo cuando se instala (ITC-BT-25, 2.3.2). Para recarga, ITC-BT-52, 6.1: clase A y máximo 30 mA por punto de conexión.\nITC-BT-22: sobreintensidades. ITC-BT-23: sobretensiones. ITC-BT-24: contactos directos e indirectos.\nInterruptor automático (ITC-BT-01): mantiene e interrumpe la corriente de servicio y corta automáticamente las corrientes anormales, como las de cortocircuito.\nAislamiento: mínimo 0,5 MΩ hasta 500 V salvo MBTS y MBTP, con ensayo a 500 V en corriente continua (ITC-BT-19, 2.9).\nConductores de protección (ITC-BT-19, 2.3, tabla 2): hasta 16 mm², igual sección; entre 16 y 35 mm², 16 mm²; por encima, S/2.\nCorte omnipolar obligatorio en receptores de más de 1.000 W y en los cuadros general y secundarios (ITC-BT-19, 2.7).\nConexiones (ITC-BT-19, 2.11): nunca por retorcimiento; bornes, regletas o bridas en caja salvo casos de ITC-BT-21, 3.1, y terminales por encima de 6 mm² en el caso concreto de cables y conexión de tornillo descrito en 2.11.\nCanalizaciones (ITC-BT-20): 3 cm de separación con otras canalizaciones no eléctricas; varios circuitos de potencia pueden compartir tubo si todos los conductores están aislados para la tensión asignada más elevada; en cables fijados directamente a paredes, radio de 10 diámetros salvo norma del cable en contra y fijaciones como máximo cada 0,40 m.\nTubos y canales: tres conductores de 2,5 mm² piden tubo de 16 mm (ITC-BT-21) y en canal IP4X vale conductor de 450/750 V (2.2.7).\nSubterráneas (ITC-BT-07): 0,60 m bajo acera y 0,80 m bajo calzada, con excepciones por impedimentos o exigencias adicionales; IGA con al menos 4.500 A de poder de corte (ITC-BT-17); contadores en categoría IV (ITC-BT-23)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Colores de los conductores de una instalación interior",
+      "ans": "azul claro el neutro, verde-amarillo la protección, marrón o negro las fases",
+      "trap": "El gris solo se usa para distinguir una tercera fase."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Caída de tensión máxima en un circuito interior de vivienda",
+      "ans": "menos del 3 % de la tensión nominal",
+      "trap": "El 5 % es para otros usos fuera de viviendas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Temperatura máxima de servicio del aislamiento XLPE",
+      "ans": "90 ºC en servicio permanente",
+      "trap": "Los 250 ºC son de cortocircuito, no de régimen."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Intensidad diferencial máxima en una vivienda",
+      "ans": "30 mA como máximo",
+      "trap": "No son 100, 300 ni 500 mA."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Circuito C3 de una vivienda",
+      "ans": "cocina y horno",
+      "trap": "El C4 es lavadora, lavavajillas y termo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Sección mínima del conductor de protección con fases de 50 mm²",
+      "ans": "25 mm², la mitad de la sección de fase",
+      "trap": "Los 16 mm² fijos solo valen entre 16 y 35 mm²."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 7",
+      "cue": "Profundidad de un cable subterráneo enterrado directamente",
+      "ans": "0,60 m bajo acera y 0,80 m bajo calzada, con excepciones",
+      "trap": "La cinta debe quedar al menos a 0,10 m del suelo y a 0,25 m del cable."
+    }
+  ]
+}

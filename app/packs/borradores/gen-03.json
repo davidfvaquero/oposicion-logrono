@@ -1,0 +1,666 @@
+{
+  "sources": {
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), título de la norma": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), título de la norma"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), ficha BOE: publicación 19/06/1982 y entrada en vigor 09/07/1982": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), ficha BOE: publicación 19/06/1982 y entrada en vigor 09/07/1982"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 4": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 4"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 24.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 24.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.3 y art. 35.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.3 y art. 35.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), índice del texto consolidado (Títulos I a V)": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), índice del texto consolidado (Títulos I a V)"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título I (arts. 8 a 14)": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título I (arts. 8 a 14)"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título IV (arts. 43 a 57)": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título IV (arts. 43 a 57)"
+    },
+    "Ley 21/2010, de 16 de julio, del régimen de cesión de tributos del Estado a la Comunidad Autónoma de La Rioja (BOE-A-2010-11415), art. 1, que modifica el apartado 1 de la disposición adicional primera del Estatuto de La Rioja": {
+      "name": "Ley 21/2010, de 16 de julio, del régimen de cesión de tributos del Estado a la Comunidad Autónoma de La Rioja (BOE-A-2010-11415), art. 1, que modifica el apartado 1 de la disposición adicional primera del Estatuto de La Rioja"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título Preliminar (arts. 1 a 7)": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título Preliminar (arts. 1 a 7)"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.1 y 3.2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.1 y 3.2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1 y art. 19.1.d": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1 y art. 19.1.d"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título V, art. 58": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título V, art. 58"
+    },
+    "Ley Orgánica 3/1994, de 24 de marzo (BOE-A-1994-6942), que modifica los artículos 8 a 13 del Estatuto de La Rioja": {
+      "name": "Ley Orgánica 3/1994, de 24 de marzo (BOE-A-1994-6942), que modifica los artículos 8 a 13 del Estatuto de La Rioja"
+    },
+    "Ley Orgánica 2/1999, de 7 de enero (BOE-A-1999-339), art. 1, que modifica el Estatuto de La Rioja": {
+      "name": "Ley Orgánica 2/1999, de 7 de enero (BOE-A-1999-339), art. 1, que modifica el Estatuto de La Rioja"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 6.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 6.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.1 y 15.3": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.1 y 15.3"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 1.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 1.1"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 5.2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 5.2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 8.1.16 y art. 9.5": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 8.1.16 y art. 9.5"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 17.2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 17.2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 18.5": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 18.5"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 19.1.l": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 19.1.l"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.2": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.2"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 56.4": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 56.4"
+    },
+    "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), arts. 8.1.16, 9.1, 9.4, 9.5, 9.8 y 10.1": {
+      "name": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), arts. 8.1.16, 9.1, 9.4, 9.5, 9.8 y 10.1"
+    }
+  },
+  "questions": [
+    {
+      "id": "g03-q01",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué ley aprobó el Estatuto de Autonomía de La Rioja?",
+      "o": [
+        "Ley Orgánica 3/1982, de 9 de junio",
+        "Ley Orgánica 3/1982, de 9 de julio",
+        "Ley 3/1982, de 9 de junio",
+        "Ley Orgánica 2/1999, de 7 de enero"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Lo aprobó la Ley Orgánica 3/1982, de 9 de junio, que es su norma de referencia.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), título de la norma"
+    },
+    {
+      "id": "g03-q02",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuándo entró en vigor el Estatuto de Autonomía de La Rioja?",
+      "o": [
+        "9 de junio de 1982",
+        "6 de diciembre de 1978",
+        "29 de diciembre de 1978",
+        "9 de julio de 1982"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Publicado en el BOE el 19 de junio de 1982 y en vigor el 9 de julio de 1982, según la ficha del BOE.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), ficha BOE: publicación 19/06/1982 y entrada en vigor 09/07/1982"
+    },
+    {
+      "id": "g03-q03",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuál es la capital de la Comunidad Autónoma de La Rioja?",
+      "o": [
+        "Haro",
+        "Calahorra",
+        "Logroño",
+        "Nájera"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Logroño es la capital, según el propio Estatuto.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 4"
+    },
+    {
+      "id": "g03-q04",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué órgano ejerce la potestad legislativa en La Rioja?",
+      "o": [
+        "El Gobierno de La Rioja",
+        "El Presidente de La Rioja",
+        "El Tribunal Superior de Justicia",
+        "El Parlamento de La Rioja"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 16.1: el Parlamento ejerce la potestad legislativa, aprueba los presupuestos y controla la acción de Gobierno.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1"
+    },
+    {
+      "id": "g03-q05",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Quién dirige y coordina la acción del Gobierno de La Rioja?",
+      "o": [
+        "El Presidente de La Rioja",
+        "El Parlamento de La Rioja",
+        "El Gobierno de La Rioja",
+        "El TSJ de La Rioja"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 23.1: el Presidente dirige y coordina la actuación del Gobierno y ostenta la más alta representación de la Comunidad.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.1"
+    },
+    {
+      "id": "g03-q06",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué órgano ejerce la función ejecutiva y la potestad reglamentaria?",
+      "o": [
+        "El Parlamento de La Rioja",
+        "El Gobierno de La Rioja",
+        "El Presidente",
+        "El Tribunal Superior de Justicia"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Gobierno ejerce las funciones ejecutivas y la administración de la Comunidad. Su potestad reglamentaria no abarca la que el Estatuto reserva al Parlamento (art. 24.1.a).",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 24.1"
+    },
+    {
+      "id": "g03-q07",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué tribunal culmina la organización de la Administración de Justicia en La Rioja?",
+      "o": [
+        "El Tribunal Supremo, a través de su Sala de lo Civil",
+        "El Tribunal Superior de Justicia de La Rioja",
+        "El Tribunal Constitucional, por la vía de amparo",
+        "La Audiencia Provincial de Logroño, en pleno"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 15.3: el Tribunal Superior de Justicia de La Rioja culmina la organización judicial en el territorio riojano. Lo regula el Título III (art. 35).",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.3 y art. 35.1"
+    },
+    {
+      "id": "g03-q08",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuántos títulos principales tiene el Estatuto de Autonomía de La Rioja además del Título Preliminar?",
+      "o": [
+        "Tres títulos",
+        "Dos títulos",
+        "Siete títulos",
+        "Cinco títulos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tras el Título Preliminar hay cinco títulos, numerados del I al V.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), índice del texto consolidado (Títulos I a V)"
+    },
+    {
+      "id": "g03-q09",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué título regula las competencias de la Comunidad Autónoma?",
+      "o": [
+        "Título I",
+        "Título II",
+        "Título III",
+        "Título IV"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título I (arts. 8 a 14) regula las competencias: recoge, entre otras, las exclusivas, las de desarrollo legislativo y ejecución, y las de función ejecutiva.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título I (arts. 8 a 14)"
+    },
+    {
+      "id": "g03-q10",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué título regula la financiación de la Comunidad Autónoma de La Rioja?",
+      "o": [
+        "Título I",
+        "Título IV",
+        "Título II",
+        "Título V"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Título IV se denomina «De la financiación de la Comunidad» y comprende los artículos 43 a 57, que regulan, entre otras materias, el patrimonio, la hacienda, los presupuestos y las operaciones de crédito.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título IV (arts. 43 a 57)"
+    },
+    {
+      "id": "g03-q11",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué ley de 2010 modificó el apartado relativo a los tributos cedidos en el Estatuto de Autonomía de La Rioja?",
+      "o": [
+        "Ley 7/1985",
+        "Ley Orgánica 3/1994",
+        "Ley 21/2010",
+        "Ley Orgánica 2/1999"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1 de la Ley 21/2010, de 16 de julio, modificó el apartado 1 de la disposición adicional primera del Estatuto (cesión de tributos).",
+      "src": "Ley 21/2010, de 16 de julio, del régimen de cesión de tributos del Estado a la Comunidad Autónoma de La Rioja (BOE-A-2010-11415), art. 1, que modifica el apartado 1 de la disposición adicional primera del Estatuto de La Rioja"
+    },
+    {
+      "id": "g03-q12",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué materias regula el Título Preliminar del Estatuto de La Rioja?",
+      "o": [
+        "El territorio, los símbolos, la capital y la condición política de riojano",
+        "La hacienda autonómica, los ingresos y los presupuestos propios",
+        "El Parlamento, el Gobierno y el Presidente de la Comunidad Autónoma",
+        "Las competencias exclusivas, de desarrollo legislativo y de ejecución"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título Preliminar regula, entre otras materias, el territorio (art. 2), los símbolos (art. 3), la capital (art. 4) y la condición política de riojano (art. 6).",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título Preliminar (arts. 1 a 7)"
+    },
+    {
+      "id": "g03-q13",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuáles son los símbolos de La Rioja según el Estatuto?",
+      "o": [
+        "Escudo e himno",
+        "Bandera e himno",
+        "Bandera, escudo y lema",
+        "Bandera, escudo e himno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Según el Título Preliminar, la comunidad tiene bandera, escudo e himno. La bandera tiene cuatro franjas: roja, blanca, verde y amarilla.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.1 y 3.2"
+    },
+    {
+      "id": "g03-q14",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué aprueba el Parlamento de La Rioja además de las leyes?",
+      "o": [
+        "La Constitución Española",
+        "Los presupuestos de la comunidad",
+        "Los estatutos de otras comunidades",
+        "Los tratados internacionales"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Además de las leyes, el Parlamento riojano aprueba los presupuestos y vigila al Gobierno autonómico.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 16.1 y art. 19.1.d"
+    },
+    {
+      "id": "g03-q15",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué título regula la reforma del Estatuto de Autonomía?",
+      "o": [
+        "Título IV",
+        "Título II",
+        "Título V",
+        "Título Preliminar"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Título V indica cómo se cambia el Estatuto: quién puede proponer la reforma y qué mayoría se necesita.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), Título V, art. 58"
+    },
+    {
+      "id": "g03-q16",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué órgano ostenta la más alta representación de la Comunidad Autónoma de La Rioja?",
+      "o": [
+        "El Gobierno de La Rioja",
+        "El Parlamento de La Rioja",
+        "El TSJ de La Rioja",
+        "El Presidente de La Rioja"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 23.1: el Presidente dirige y coordina la actuación del Gobierno y ostenta la más alta representación de la Comunidad.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.1"
+    },
+    {
+      "id": "g03-q17",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué reforma del Estatuto se aprobó en 1994?",
+      "o": [
+        "Ley Orgánica 3/1994",
+        "Ley 7/1985",
+        "Ley 21/2010",
+        "Ley Orgánica 2/1999"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La Ley Orgánica 3/1994, de 24 de marzo, modificó los artículos 8 a 13 del Estatuto, que regulan las competencias.",
+      "src": "Ley Orgánica 3/1994, de 24 de marzo (BOE-A-1994-6942), que modifica los artículos 8 a 13 del Estatuto de La Rioja"
+    },
+    {
+      "id": "g03-q18",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué reforma del Estatuto se aprobó en 1999?",
+      "o": [
+        "Ley 21/2010",
+        "Ley Orgánica 2/1999",
+        "Ley 7/1985",
+        "Ley Orgánica 3/1994"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La Ley Orgánica 2/1999, de 7 de enero, modificó numerosos artículos del Estatuto (por ejemplo, los arts. 15 a 25 y 43 a 46).",
+      "src": "Ley Orgánica 2/1999, de 7 de enero (BOE-A-1999-339), art. 1, que modifica el Estatuto de La Rioja"
+    },
+    {
+      "id": "g03-q19",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué condición política se define en el Título Preliminar del Estatuto?",
+      "o": [
+        "La condición de funcionario autonómico",
+        "La condición de europeo",
+        "La condición política de riojano",
+        "La condición de municipal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Título Preliminar regula la condición política de riojano, dentro del Estado español.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 6.1"
+    },
+    {
+      "id": "g03-q20",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuáles son los órganos institucionales de la Comunidad Autónoma según el artículo 15 del Estatuto?",
+      "o": [
+        "El Gobierno, la Diputación General y el Presidente de La Rioja",
+        "El Parlamento, el Presidente y el Tribunal Superior de Justicia",
+        "El Parlamento, el Gobierno y su Presidente",
+        "El Parlamento, el Consejo Social y el Gobierno regional"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El art. 15.1 enumera el Parlamento, el Gobierno y su Presidente. El Tribunal Superior de Justicia culmina la organización judicial dentro del territorio riojano, sin perjuicio de la jurisdicción que corresponde al Tribunal Supremo (art. 15.3).",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 15.1 y 15.3"
+    },
+    {
+      "id": "g03-q21",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué es el Estatuto de Autonomía respecto de la Comunidad de La Rioja?",
+      "o": [
+        "Su norma de desarrollo institucional",
+        "Su ley electoral autonómica",
+        "Su reglamento institucional de autogobierno",
+        "Su norma institucional básica"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El art. 1.1 constituye a La Rioja en Comunidad Autónoma y define el Estatuto como su norma institucional básica.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 1.1"
+    },
+    {
+      "id": "g03-q22",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuál es el territorio de la Comunidad Autónoma de La Rioja?",
+      "o": [
+        "Los municipios incluidos en los límites administrativos de la provincia de La Rioja",
+        "Los municipios y provincias limítrofes incluidos por ley autonómica",
+        "Los municipios comprendidos dentro de la Rioja Alta y la Rioja Media",
+        "Los municipios incluidos en la antigua provincia de Logroño y la de Álava"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El art. 2 fija como territorio el de los municipios comprendidos dentro de los límites administrativos de la provincia de La Rioja.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 2"
+    },
+    {
+      "id": "g03-q23",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué mayoría exige el Estatuto para modificar el himno o el escudo de La Rioja?",
+      "o": [
+        "Dos tercios de los miembros del Parlamento",
+        "Mayoría absoluta de los miembros del Parlamento",
+        "Mayoría simple de los diputados presentes en la sesión",
+        "Tres quintos de los miembros del Parlamento"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El art. 3.2 reserva esa modificación a una ley del Parlamento aprobada por dos tercios de sus miembros.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 3.2"
+    },
+    {
+      "id": "g03-q24",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Qué permite el artículo 5 del Estatuto respecto de la comarca?",
+      "o": [
+        "Que una ley del Gobierno la reconozca como entidad local propia",
+        "Que una ley estatal la reconozca sin intervención autonómica",
+        "Que una ley del Parlamento la reconozca sin personalidad jurídica",
+        "Que una ley del Parlamento la reconozca como entidad local con personalidad jurídica"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El art. 5.2 permite que una ley del Parlamento reconozca la comarca como entidad local con personalidad jurídica; no exige suprimir los municipios que la integran.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 5.2"
+    },
+    {
+      "id": "g03-q25",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿En qué materia tiene La Rioja competencia exclusiva según el Estatuto?",
+      "o": [
+        "Ordenación del territorio, urbanismo y vivienda",
+        "Enseñanza en todos sus niveles y especialidades",
+        "Régimen local y protección del medio ambiente",
+        "Sanidad e higiene y coordinación hospitalaria"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El art. 8.1.16 reserva como exclusiva la ordenación del territorio, urbanismo y vivienda; sanidad, medio ambiente, régimen local y enseñanza son de desarrollo legislativo y ejecución (arts. 9 y 10).",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), arts. 8.1.16, 9.1, 9.4, 9.5, 9.8 y 10.1"
+    },
+    {
+      "id": "g03-q26",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Entre qué límites debe fijar la ley electoral el número de diputados del Parlamento de La Rioja?",
+      "o": [
+        "Entre 35 y 45 diputados",
+        "Entre 25 y 35 diputados",
+        "Entre 32 y 40 diputados",
+        "Entre 40 y 50 diputados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El art. 17.2 establece un mínimo de 32 y un máximo de 40 diputados.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 17.2"
+    },
+    {
+      "id": "g03-q27",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuáles son los dos periodos ordinarios de sesiones del Parlamento riojano?",
+      "o": [
+        "Octubre a enero y marzo a julio",
+        "Septiembre a diciembre y febrero a junio",
+        "Enero a abril y septiembre a noviembre",
+        "Febrero a mayo y septiembre a octubre"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El art. 18.5 fija el primero de septiembre a diciembre y el segundo de febrero a junio.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 18.5"
+    },
+    {
+      "id": "g03-q28",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Con qué criterio designa el Parlamento de La Rioja a los senadores representantes de la Comunidad Autónoma?",
+      "o": [
+        "En proporción al número de votos obtenidos por cada grupo en las elecciones",
+        "En proporción al número de miembros de los grupos políticos representados en el Parlamento",
+        "En proporción al número de miembros de los grupos representados en el Gobierno",
+        "En proporción al número de votos obtenidos por cada candidatura al Senado"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El art. 19.1.l establece la proporción respecto del número de miembros de los grupos políticos con representación en el Parlamento. El mandato de los senadores está vinculado a su condición de diputados riojanos.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 19.1.l"
+    },
+    {
+      "id": "g03-q29",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "Si transcurren dos meses desde la primera votación de investidura sin que ningún candidato obtenga la confianza del Parlamento, ¿cuál es el plazo máximo legal para celebrar nuevas elecciones desde la disolución automática?",
+      "o": [
+        "30 días",
+        "45 días",
+        "60 días",
+        "90 días"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El art. 23.2 dispone que el Parlamento queda automáticamente disuelto y que se celebran nuevas elecciones dentro de los sesenta días siguientes.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 23.2"
+    },
+    {
+      "id": "g03-q30",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "Según el Estatuto, ¿qué ocurre si el presupuesto de La Rioja no se aprueba antes del primer día del ejercicio?",
+      "o": [
+        "Se prorroga el presupuesto anterior durante un máximo de tres meses",
+        "Se considera prorrogado el presupuesto anterior hasta la aprobación del nuevo",
+        "Se prorroga el presupuesto anterior hasta el final del ejercicio, aunque se apruebe otro",
+        "Se prorroga solo el presupuesto de ingresos hasta la aprobación del nuevo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El art. 56.4 considera prorrogado el presupuesto del ejercicio anterior hasta que se apruebe el nuevo.",
+      "src": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja (BOE-A-1982-15030), art. 56.4"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g03-guia",
+      "title": "General 3",
+      "d": "GEN",
+      "t": "General 3",
+      "md": "**Estatuto de Autonomía de La Rioja**\n- Ley Orgánica 3/1982, de 9 de junio; entró en vigor el 9 de julio de 1982.\n- Es la norma básica de autogobierno de La Rioja.\n- Capital: Logroño. Símbolos: bandera, escudo e himno.\n- Título Preliminar: identidad, territorio, símbolos, capital, condición política de riojano y remisión a los derechos y deberes fundamentales de la Constitución.\n- Título I: competencias de la Comunidad Autónoma.\n- Título II: organización institucional - Parlamento, Presidente, Gobierno.\n- Título III: De la administración y régimen jurídico; incluye la Administración de Justicia y el TSJ de La Rioja (art. 35).\n| Órgano | Función |\n| --- | --- |\n| Parlamento | Potestad legislativa, presupuestos y control |\n| Presidente | Dirige y coordina el Gobierno, representación suprema |\n| Gobierno | Función ejecutiva y potestad reglamentaria no reservada al Parlamento |\n| TSJ de La Rioja | Culmina la organización judicial autonómica |\n- Art. 1: el Estatuto es la norma institucional básica de la Comunidad; el art. 2 fija el territorio en los municipios de la provincia.\n- La comarca puede ser entidad local por ley del Parlamento, sin suprimir necesariamente los municipios (art. 5).\n- El Parlamento tiene entre 32 y 40 diputados; sesiona de septiembre a diciembre y de febrero a junio (arts. 17 y 18).\n- Investidura: mayoría absoluta, mayoría simple 48 horas después; sin acuerdo en dos meses, disolución y elecciones en 60 días (art. 23).\n- Si el presupuesto no se aprueba a tiempo, se prorroga el del ejercicio anterior (art. 56)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si pregunta por la ley del Estatuto",
+      "ans": "Ley Orgánica 3/1982, de 9 de junio",
+      "trap": "No confundir con la Constitución de 1978"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si cita la capital",
+      "ans": "Logroño",
+      "trap": "No es Haro ni Calahorra"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si habla de potestad legislativa",
+      "ans": "Parlamento de La Rioja",
+      "trap": "No es el Gobierno autonómico"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si cita representación suprema",
+      "ans": "El Presidente de La Rioja",
+      "trap": "No es el Parlamento"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si habla de reforma del Estatuto",
+      "ans": "Título V",
+      "trap": "No es el Título IV de financiación"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si preguntan cuántos diputados puede tener el Parlamento",
+      "ans": "Entre 32 y 40",
+      "trap": "No son 35 fijos: 35 fue el número de las primeras elecciones"
+    },
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Si hablan de la investidura sin acuerdo",
+      "ans": "Dos meses: se disuelve el Parlamento y se elige en 60 días",
+      "trap": "No hay tercera vuelta ni decide el Rey"
+    }
+  ]
+}

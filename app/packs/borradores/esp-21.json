@@ -1,0 +1,726 @@
+{
+  "sources": {
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 2.1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 2.1",
+      "apartado": "Artículo 2.1 (texto consolidado vigente, con modificación de Ref. BOE-A-2021-4572)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, gráfico 2-1, p. 14": {
+      "name": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, gráfico 2-1, p. 14",
+      "apartado": "§ 2.1, gráfico 2-1 (ciclo frigorífico de compresión), p. 14",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/Guias_IDAE_La_Bomba_de_calor_2023_V11.pdf"
+    },
+    "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1.1.1.1, p. 16": {
+      "name": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1.1.1.1, p. 16",
+      "apartado": "§ 2.1.1.1.1 (coeficientes de rendimiento instantáneo, definición de COP), p. 16",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/Guias_IDAE_La_Bomba_de_calor_2023_V11.pdf"
+    },
+    "Ministerio de Sanidad, Bloque Quirúrgico. Estándares y recomendaciones — p. 108 (p. 109 del PDF)": {
+      "name": "Ministerio de Sanidad, Bloque Quirúrgico. Estándares y recomendaciones — p. 108 (p. 109 del PDF)",
+      "apartado": "Programa funcional, punto 58, p. 108 (documento no normativo)",
+      "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/excelenciaClinica/docs/BQ.pdf"
+    },
+    "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, p. 14": {
+      "name": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, p. 14",
+      "apartado": "§ 2.1 (bomba de calor reversible: válvula de 4 vías e inversión del ciclo), p. 14",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/Guias_IDAE_La_Bomba_de_calor_2023_V11.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.1.2, apartado 1.a, y tabla 1.4.1.1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.1.2, apartado 1.a, y tabla 1.4.1.1",
+      "apartado": "IT 1.1.4.1.2, apartado 1.a, y tabla 1.4.1.1 (invierno: 21…23 °C operativa, 40…50 % HR)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Código Técnico de la Edificación, DB HS Salubridad — HS 3, § 3.1.1 Viviendas, apartado 1.a, p. 65": {
+      "name": "Código Técnico de la Edificación, DB HS Salubridad — HS 3, § 3.1.1 Viviendas, apartado 1.a, p. 65",
+      "apartado": "HS 3, § 3.1.1 Viviendas, apartado 1.a, p. 65",
+      "url": "https://www.codigotecnico.org/pdf/Documentos/HS/DBHS.pdf"
+    },
+    "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1, fig. 4.1, p. 64": {
+      "name": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1, fig. 4.1, p. 64",
+      "apartado": "§ 4.1, figura 4.1 (proceso de recuperación de energía en un sistema de climatización por aire), p. 64",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    },
+    "IDAE, Guía técnica de torres de refrigeración — § 2.4.7, p. 17": {
+      "name": "IDAE, Guía técnica de torres de refrigeración — § 2.4.7, p. 17",
+      "apartado": "§ 2.4.7 (comparación condensación por aire, opción A, y por agua, opción B), p. 17",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/RITE/documentosreconocidosrite/Gu%C3%ADas%20t%C3%A9cnicas/Guia_Torres_Refrigeracion.pdf"
+    },
+    "IDAE, Guía técnica de instalaciones de climatización por agua — «Ejemplos de aplicación de sistemas», p. 47, nota de condiciones Eurovent": {
+      "name": "IDAE, Guía técnica de instalaciones de climatización por agua — «Ejemplos de aplicación de sistemas», p. 47, nota de condiciones Eurovent",
+      "apartado": "«Ejemplos de aplicación de sistemas», ficha de bomba de calor aire-agua, nota Eurovent, p. 47",
+      "url": "https://www.idae.es/sites/default/files/publications/documents/documentos_18_Guia_tecnica_instalaciones_de_climatizacion_por_agua_ed78f988.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.2, apartado 1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.2, apartado 1",
+      "apartado": "IT 1.2.4.5.2, apartado 1 (caudal de aire expulsado superior a 0,28 m³/s)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 2, y tabla 1.4.2.5": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 2, y tabla 1.4.2.5",
+      "apartado": "IT 1.1.4.2.4, apartado 2, y tabla 1.4.2.5 (fila ODA 1)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 5": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 5",
+      "apartado": "IT 1.1.4.2.4, apartado 5 (filtros finales en locales sensibles, después del ventilador de impulsión)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "IDAE, Guía técnica de instalaciones de climatización por agua — «Sistemas mixtos», p. 9": {
+      "name": "IDAE, Guía técnica de instalaciones de climatización por agua — «Sistemas mixtos», p. 9",
+      "apartado": "«Sistemas mixtos», UTA con baterías de frío y/o calor, p. 9",
+      "url": "https://www.idae.es/sites/default/files/publications/documents/documentos_18_Guia_tecnica_instalaciones_de_climatizacion_por_agua_ed78f988.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.3.3, apartado 1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.3.3, apartado 1",
+      "apartado": "IT 1.1.4.3.3, apartado 1 (agua de aportación con calidad sanitaria)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.3.3, pp. 172–173 (máquinas multiciclo)": {
+      "name": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.3.3, pp. 172–173 (máquinas multiciclo)",
+      "apartado": "§ 4.3.3 (máquinas multiciclo: equipo de 4 tubos y demanda simultánea de frío y calor), pp. 172–173",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    },
+    "Real Decreto 736/2020, sobre contabilización de consumos individuales en instalaciones térmicas de edificios — arts. 2 y 3.1": {
+      "name": "Real Decreto 736/2020, sobre contabilización de consumos individuales en instalaciones térmicas de edificios — arts. 2 y 3.1",
+      "apartado": "arts. 2 y 3.1 (contadores individuales en el intercambiador o punto de entrega, si son técnica y económicamente viables)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272"
+    },
+    "IDAE, Guía técnica de instalaciones de climatización con equipos autónomos — § 1.3.2.3, fig. 15, p. 24": {
+      "name": "IDAE, Guía técnica de instalaciones de climatización con equipos autónomos — § 1.3.2.3, fig. 15, p. 24",
+      "apartado": "§ 1.3.2.3 (sistema con ventilación conectada a equipo compacto), figura 15, p. 24",
+      "url": "https://miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/RITE/documentosreconocidosrite/Gu%C3%ADas%20t%C3%A9cnicas/Guia_Instalaciones_Equipos_Autonomos.pdf"
+    },
+    "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64 y 67": {
+      "name": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64 y 67",
+      "apartado": "§ 4.1.2.1 (recuperador de placas; flujos paralelos), pp. 64 y 67",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    },
+    "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.2, pp. 79–80 (recuperador rotativo)": {
+      "name": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.2, pp. 79–80 (recuperador rotativo)",
+      "apartado": "§ 4.1.2.2 (recuperador rotativo sensible y entálpico; contracorriente), pp. 79–80",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.1, apartados 1 y 2": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.1, apartados 1 y 2",
+      "apartado": "IT 1.2.4.5.1, apartados 1 y 2 (enfriamiento gratuito: umbral de 70 kW, 6 m/s y eficiencia de mezcla del 75 %)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.2.1.1, apartado 7": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.2.1.1, apartado 7",
+      "apartado": "IT 1.2.4.2.1.1, apartado 7 (método alternativo obligatorio para el aislamiento de más de 70 kW)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 15.1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 15.1",
+      "apartado": "Artículo 15.1 (proyecto por encima de 70 kW; memoria técnica entre 5 y 70 kW)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.4, apartado 2": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.4, apartado 2",
+      "apartado": "IT 1.2.4.5.4, apartado 2 (criterios de zonificación en subsistemas)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.5, apartado 1": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.5, apartado 1",
+      "apartado": "IT 1.2.4.5.5, apartado 1 (barrera térmica sobre la lámina de agua de piscinas climatizadas)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.6.3": {
+      "name": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.6.3",
+      "apartado": "IT 1.2.4.6.3 (climatización de espacios abiertos solo con energías renovables o residuales)",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.2.1.3, p. 31 — fuente técnica (no normativa)": {
+      "name": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.2.1.3, p. 31 — fuente técnica (no normativa)",
+      "apartado": "§ 2.2.1.3 (clasificación por el medio exterior y nomenclatura aire-agua), p. 31",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/Guias_IDAE_La_Bomba_de_calor_2023_V11.pdf"
+    },
+    "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64–65 (recuperador de placas de flujos cruzados) — fuente técnica (no normativa)": {
+      "name": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64–65 (recuperador de placas de flujos cruzados) — fuente técnica (no normativa)",
+      "apartado": "§ 4.1.2.1 (recuperador de placas de flujos cruzados: aluminio sensible y cartón entálpico), pp. 64–65",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    },
+    "RITE — IT 1.2.4.5.3, estratificación": {
+      "name": "RITE — IT 1.2.4.5.3, estratificación",
+      "apartado": "IT 1.2.4.5.3",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    },
+    "RITE — IT 1.2.4.5.5, apartado 2": {
+      "name": "RITE — IT 1.2.4.5.5, apartado 2",
+      "apartado": "IT 1.2.4.5.5, apartado 2",
+      "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15820-consolidado.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e21-q01",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, ¿qué tres funciones abarca la climatización fija?",
+      "o": [
+        "Calefacción, refrigeración y alumbrado.",
+        "Calefacción, refrigeración y ventilación.",
+        "Calefacción, ventilación y suministro de gas.",
+        "Refrigeración, ventilación y saneamiento."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 2.1 incluye calefacción, refrigeración y ventilación en la climatización fija. También incluye la producción de ACS en el ámbito de las instalaciones térmicas, pero la distingue de la climatización.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 2.1"
+    },
+    {
+      "id": "e21-q02",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "¿Qué cuatro componentes forman el ciclo de compresión de vapor?",
+      "o": [
+        "Caldera, radiador, válvula de tres vías y depósito de inercia.",
+        "Compresor, condensador, válvula de expansión y evaporador.",
+        "Compresor, turbina, caldera y condensador del circuito.",
+        "Evaporador, caldera, ventilador y filtro de aire exterior."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El ciclo de compresión consta de compresor (sube presión y temperatura), condensador (cede calor), válvula de expansión (baja presión y temperatura) y evaporador (absorbe calor).",
+      "src": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, gráfico 2-1, p. 14"
+    },
+    {
+      "id": "e21-q03",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En calefacción, ¿cómo se calcula el COP instantáneo de una bomba de calor?",
+      "o": [
+        "Potencia eléctrica consumida dividida por potencia calorífica aportada.",
+        "Potencia calorífica aportada dividida por potencia eléctrica consumida.",
+        "Potencia extraída del foco frío dividida por potencia calorífica aportada.",
+        "Potencia calorífica aportada dividida por potencia extraída del foco frío."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El COP de calefacción es la potencia calorífica aportada dividida por la potencia eléctrica consumida, en las mismas condiciones de funcionamiento.",
+      "src": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1.1.1.1, p. 16"
+    },
+    {
+      "id": "e21-q04",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "¿Qué relación de presión recomienda Sanidad para un quirófano respecto a pasillos y áreas adyacentes?",
+      "o": [
+        "Presión inferior a la de ambas zonas.",
+        "Presión igual a la de ambas zonas.",
+        "Presión alternante respecto a ambas zonas.",
+        "Presión superior a la de ambas zonas."
+      ],
+      "a": [
+        3
+      ],
+      "e": "Sanidad recomienda que el quirófano se mantenga en presión positiva respecto a los pasillos y las áreas adyacentes. Es una recomendación no normativa y no fija un diferencial en pascales.",
+      "src": "Ministerio de Sanidad, Bloque Quirúrgico. Estándares y recomendaciones — p. 108 (p. 109 del PDF)"
+    },
+    {
+      "id": "e21-q05",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el ciclo reversible descrito por IDAE, ¿qué componente invierte el recorrido del refrigerante?",
+      "o": [
+        "La válvula de expansión del equipo.",
+        "El compresor de velocidad variable.",
+        "La válvula inversora de cuatro vías.",
+        "El intercambiador de la unidad exterior."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La válvula de cuatro vías invierte el ciclo: los intercambiadores intercambian sus funciones de evaporador y condensador.",
+      "src": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.1, p. 14"
+    },
+    {
+      "id": "e21-q06",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según la tabla 1.4.1.1 del RITE, ¿qué humedad relativa interior de diseño corresponde al invierno?",
+      "o": [
+        "Del 40 % al 50 %.",
+        "Del 35 % al 45 %.",
+        "Del 45 % al 60 %.",
+        "Del 50 % al 65 %."
+      ],
+      "a": [
+        0
+      ],
+      "e": "Para actividad sedentaria (1,2 met), vestimenta de 1 clo en invierno y PPD menor del 10 %, la tabla 1.4.1.1 fija del 40 % al 50 % de humedad relativa en invierno. El 35 % solo se admite en condiciones extremas de invierno durante periodos cortos (apartado 2).",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.1.2, apartado 1.a, y tabla 1.4.1.1"
+    },
+    {
+      "id": "e21-q07",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el sistema general de ventilación de una vivienda, ¿dónde exige el DB HS 3 aberturas de admisión?",
+      "o": [
+        "En los comedores, las cocinas y los aseos.",
+        "En los dormitorios, las cocinas y los baños.",
+        "En las cocinas, los aseos y los baños.",
+        "En comedores, dormitorios y salas de estar."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El DB HS 3 hace circular el aire de los locales secos a los húmedos: admisión en comedores, dormitorios y salas de estar; extracción en cocinas, aseos y baños.",
+      "src": "Código Técnico de la Edificación, DB HS Salubridad — HS 3, § 3.1.1 Viviendas, apartado 1.a, p. 65"
+    },
+    {
+      "id": "e21-q08",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En un sistema de climatización por aire con recuperación de energía, ¿qué elemento intercambia energía entre el aire expulsado y el aire exterior?",
+      "o": [
+        "Un silenciador instalado al final del conducto de extracción del local.",
+        "Una compuerta de equilibrado entre dos ramales de impulsión.",
+        "Un recuperador de energía entre el aire expulsado y el aire exterior.",
+        "Un filtro final situado en el conducto de aire de impulsión."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La figura 4.1 de la guía muestra el recuperador entre el aire expulsado y el aire exterior. Todos los equipos de recuperación introducen una pérdida de carga que aumenta el consumo de los ventiladores.",
+      "src": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1, fig. 4.1, p. 64"
+    },
+    {
+      "id": "e21-q09",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Al comparar una enfriadora condensada por aire con otra condensada por agua con torre, ¿qué recibe el calor en cada condensador?",
+      "o": [
+        "Agua de torre en la primera; aire exterior en la segunda.",
+        "Aire exterior en las dos; cambia el refrigerante empleado.",
+        "Aire exterior en la primera; agua de torre en la segunda.",
+        "Agua de torre en las dos; cambia el tipo de compresor."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La primera cede calor directamente al aire; en la segunda el condensador cede calor al agua del circuito que va a la torre. Eso no describe el circuito de agua fría del evaporador.",
+      "src": "IDAE, Guía técnica de torres de refrigeración — § 2.4.7, p. 17"
+    },
+    {
+      "id": "e21-q10",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el ejemplo de bomba de calor aire-agua con fancoils de la guía de IDAE, ¿qué temperaturas del agua corresponden a las condiciones Eurovent de la capacidad frigorífica nominal?",
+      "o": [
+        "7 °C de entrada y 12 °C de salida.",
+        "10 °C de entrada y 5 °C de salida.",
+        "12 °C de entrada y 7 °C de salida.",
+        "15 °C de entrada y 10 °C de salida."
+      ],
+      "a": [
+        2
+      ],
+      "e": "La nota Eurovent de la ficha da, para la capacidad frigorífica nominal, 12 °C de entrada y 7 °C de salida del agua en el evaporador. Es una condición de ensayo, no un valor universal.",
+      "src": "IDAE, Guía técnica de instalaciones de climatización por agua — «Ejemplos de aplicación de sistemas», p. 47, nota de condiciones Eurovent"
+    },
+    {
+      "id": "e21-q11",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "¿Qué condición de caudal de aire expulsado mecánicamente al exterior activa la recuperación de energía según la IT 1.2.4.5.2 del RITE?",
+      "o": [
+        "Caudal de 0,10 m³/s o mayor.",
+        "Caudal de 0,28 m³/s o mayor.",
+        "Caudal superior a 0,5 m³/s.",
+        "Caudal superior a 0,28 m³/s."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El RITE exige recuperar la energía del aire expulsado si ese caudal supera 0,28 m³/s. El valor exacto de 0,28 m³/s no cumple la condición «superior a».",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.2, apartado 1"
+    },
+    {
+      "id": "e21-q12",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el recuperador rotativo descrito en la guía de IDAE, ¿qué hace que el rotor sea entálpico y no solo sensible?",
+      "o": [
+        "Un rotor de material impermeable al aire.",
+        "Un tratamiento higroscópico del rotor, que transfiere también humedad.",
+        "Que el aire de renovación y el de extracción circulen en el mismo sentido.",
+        "Una masa acumuladora sin ningún tratamiento superficial."
+      ],
+      "a": [
+        1
+      ],
+      "e": "El rotor entálpico lleva tratamiento higroscópico y transfiere calor sensible y latente. El rotor sensible solo tiene una masa acumuladora sin tratamiento superficial. Para máximo rendimiento, el aire de renovación y el de extracción van en contracorriente.",
+      "src": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.2, pp. 79–80 (recuperador rotativo)"
+    },
+    {
+      "id": "e21-q13",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el tramo a contracorriente de un recuperador de placas, ¿cómo circulan el aire nuevo y el aire extraído?",
+      "o": [
+        "En canales separados y en sentidos opuestos.",
+        "En canales separados y en el mismo sentido.",
+        "En un conducto común y en el mismo sentido.",
+        "En canales separados y en sentidos perpendiculares."
+      ],
+      "a": [
+        0
+      ],
+      "e": "Las placas forman canales separados. En el recuperador de placas de flujos paralelos, el aire exterior y el extraído se desplazan en contracorriente, es decir, en sentidos opuestos.",
+      "src": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64 y 67"
+    },
+    {
+      "id": "e21-q14",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según la tabla 1.4.2.5 del RITE, para aire exterior ODA 1 e interior requerido IDA 2, ¿qué clase mínima de filtración figura?",
+      "o": [
+        "Clase F8.",
+        "Clase F9.",
+        "Clase F5.",
+        "Clase F7."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La fila ODA 1 asigna F9 a IDA 1, F8 a IDA 2, F7 a IDA 3 y F5 a IDA 4.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 2, y tabla 1.4.2.5"
+    },
+    {
+      "id": "e21-q15",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, ¿dónde va el filtro final de ventilación en un local especialmente sensible, como un quirófano?",
+      "o": [
+        "En la entrada de aire de retorno.",
+        "En la entrada de aire exterior.",
+        "Después del ventilador de impulsión.",
+        "Antes del ventilador de impulsión."
+      ],
+      "a": [
+        2
+      ],
+      "e": "En locales especialmente sensibles a la suciedad, el filtro final se instala después del ventilador de impulsión. Las entradas de aire exterior y de retorno son ubicaciones de prefiltros según el apartado 4.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.2.4, apartado 5"
+    },
+    {
+      "id": "e21-q16",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En una unidad de tratamiento de aire de un sistema mixto, ¿para qué sirve la batería de frío?",
+      "o": [
+        "Para enfriar el aire antes de impulsarlo.",
+        "Para regular el caudal de aire impulsado.",
+        "Para filtrar el aire antes de impulsarlo.",
+        "Para humectar el aire antes de impulsarlo."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La batería de frío enfría el aire que pasa por la UTA; no es el filtro ni el humidificador. La temperatura del agua depende del diseño.",
+      "src": "IDAE, Guía técnica de instalaciones de climatización por agua — «Sistemas mixtos», p. 9"
+    },
+    {
+      "id": "e21-q17",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "¿Qué exige el RITE al agua de aportación para la humectación o el enfriamiento adiabático?",
+      "o": [
+        "Calidad sanitaria solo en humectación.",
+        "Calidad sanitaria en ambos usos.",
+        "Calidad sanitaria solo en enfriamiento.",
+        "Calidad técnica, sin requisito sanitario."
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 1.1.4.3.3, apartado 1: el agua de aportación para humectación o enfriamiento adiabático debe tener calidad sanitaria. El apartado 2 prohíbe inyectar vapor de calderas salvo que tenga calidad sanitaria.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.1.4.3.3, apartado 1"
+    },
+    {
+      "id": "e21-q18",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según la guía de IDAE, ¿qué situación aprovecha un equipo multiciclo de cuatro tubos?",
+      "o": [
+        "Una demanda simultánea de frío y calor, recuperando calor del frío.",
+        "Una demanda únicamente de frío, sin recuperación de calor.",
+        "Una demanda únicamente de calor, con el ciclo de frío parado y sin recuperación de energía.",
+        "Un cambio de refrigerante en el circuito de frío."
+      ],
+      "a": [
+        0
+      ],
+      "e": "El equipo multiciclo de cuatro tubos detecta la demanda simultánea de frío y calor e intenta cubrir el calor con la recuperación del frío; si no basta, completa con el ciclo de bomba de calor.",
+      "src": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.3.3, pp. 172–173 (máquinas multiciclo)"
+    },
+    {
+      "id": "e21-q19",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En una instalación centralizada existente incluida en el RD 736/2020, si instalar contadores individuales es viable y rentable, ¿qué exige el art. 3.1?",
+      "o": [
+        "Medir el consumo de combustible que corresponde a cada usuario.",
+        "Medir el consumo eléctrico de cada usuario con un contador individual.",
+        "Medir el consumo térmico con un único contador para todo el edificio.",
+        "Medir el consumo térmico de cada usuario con un contador individual."
+      ],
+      "a": [
+        3
+      ],
+      "e": "Se debe medir el consumo de energía térmica de cada consumidor en el intercambiador o punto de entrega. El apartado distingue la alternativa de repartidores para calefacción cuando el contador no es técnicamente viable.",
+      "src": "Real Decreto 736/2020, sobre contabilización de consumos individuales en instalaciones térmicas de edificios — arts. 2 y 3.1"
+    },
+    {
+      "id": "e21-q20",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el equipo autónomo compacto de la guía de IDAE, ¿cómo se disponen las unidades interior y exterior?",
+      "o": [
+        "Las dos se separan y se enlazan mediante un circuito de agua.",
+        "La unidad interior y la exterior forman un mismo conjunto.",
+        "Las dos van separadas, unidas por tuberías de refrigerante.",
+        "Las dos se conectan por separado a una central de agua fría."
+      ],
+      "a": [
+        1
+      ],
+      "e": "En el equipo compacto, las unidades interior y exterior forman un conjunto. El aire necesario para la unidad exterior se toma y se expulsa por la fachada del local.",
+      "src": "IDAE, Guía técnica de instalaciones de climatización con equipos autónomos — § 1.3.2.3, fig. 15, p. 24"
+    },
+    {
+      "id": "e21-q21",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, en un local de gran altura, ¿cómo debe tratarse la estratificación térmica durante la demanda de refrigeración y de calefacción?",
+      "o": [
+        "Favorecerla en refrigeración y combatirla en calefacción.",
+        "Combatirla en refrigeración y favorecerla en calefacción.",
+        "Combatirla tanto en refrigeración como en calefacción.",
+        "Favorecerla tanto en refrigeración como en calefacción."
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.2.4.5.3 exige estudiar y favorecer la estratificación térmica en refrigeración y combatirla en calefacción.",
+      "src": "RITE — IT 1.2.4.5.3, estratificación"
+    },
+    {
+      "id": "e21-q22",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el diseño de las secciones de compuertas de un sistema todo aire conforme a los apartados 6.6 y 6.7 de las UNE-EN 13053 y UNE-EN 1751, ¿qué velocidad frontal máxima se indica para las compuertas de toma y expulsión?",
+      "o": [
+        "3 m/s.",
+        "9 m/s.",
+        "12 m/s.",
+        "6 m/s."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.2.4.5.1.2 fija en 6 m/s la velocidad frontal máxima en las compuertas de toma y expulsión, siguiendo las normas UNE-EN 13053 y UNE-EN 1751.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.1, apartados 1 y 2"
+    },
+    {
+      "id": "e21-q23",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En el diseño de las secciones de compuertas de un sistema todo aire conforme a los apartados 6.6 y 6.7 de las UNE-EN 13053 y UNE-EN 1751, ¿qué eficiencia de temperatura debe superar la sección de mezcla?",
+      "o": [
+        "El 60 %.",
+        "El 90 %.",
+        "El 50 %.",
+        "El 75 %."
+      ],
+      "a": [
+        3
+      ],
+      "e": "El diseño de las compuertas conforme a las normas citadas exige una eficiencia de temperatura en la sección de mezcla mayor que el 75 %.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.1, apartados 1 y 2"
+    },
+    {
+      "id": "e21-q24",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Para una instalación nueva de generación de calor de 50 kW, distinta de las excepciones del artículo 15.1.c del RITE, ¿qué documento puede sustituir al proyecto?",
+      "o": [
+        "Un certificado de dirección de obra obligatorio.",
+        "Un proyecto firmado por técnico competente.",
+        "Una memoria técnica, que puede sustituir al proyecto.",
+        "Un estudio de viabilidad económica previo."
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 15.1 permite sustituir el proyecto por memoria técnica cuando la potencia térmica nominal de generación de calor o frío está entre 5 y 70 kW, con las excepciones del apartado c).",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — art. 15.1"
+    },
+    {
+      "id": "e21-q25",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, ¿qué energía admite para generar calor o frío para climatizar un espacio abierto?",
+      "o": [
+        "Con combustibles líquidos del depósito.",
+        "Con energía eléctrica de la red general.",
+        "Con gas natural o gasóleo de la red.",
+        "Con energías renovables o residuales."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.2.4.6.3 prohíbe la energía convencional para generar calor o frío destinado a climatizar espacios abiertos; solo admite renovables o residuales.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.6.3"
+    },
+    {
+      "id": "e21-q26",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En una piscina climatizada, ¿qué exige el RITE a la lámina de agua mientras está fuera de servicio?",
+      "o": [
+        "Mantenerla a 30 °C con aporte solar.",
+        "Cubrirla con una barrera térmica.",
+        "Bajarla hasta el nivel mínimo del vaso.",
+        "Renovar el agua con un caudal constante."
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 1.2.4.5.5.1 exige proteger la lámina de agua con barreras térmicas frente a las pérdidas de calor por evaporación cuando la piscina no se usa.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.5, apartado 1"
+    },
+    {
+      "id": "e21-q27",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, ¿cómo debe ser la distribución de calor para calentar el agua y climatizar el ambiente de una piscina?",
+      "o": [
+        "Compartida obligatoriamente con la instalación de ACS.",
+        "Independiente de otras instalaciones térmicas.",
+        "Compartida obligatoriamente con la calefacción del edificio.",
+        "Independiente solo cuando la piscina esté al aire libre."
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 1.2.4.5.5.2 exige que la distribución de calor para el calentamiento del agua y la climatización del ambiente de piscinas sea independiente de otras instalaciones térmicas.",
+      "src": "RITE — IT 1.2.4.5.5, apartado 2"
+    },
+    {
+      "id": "e21-q28",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según el RITE, ¿qué criterios deben tenerse en cuenta al dividir una instalación de climatización en subsistemas?",
+      "o": [
+        "Compartimentación, orientación, uso, ocupación y antigüedad.",
+        "Compartimentación, orientación, uso, potencia instalada y horario.",
+        "Compartimentación, orientación, uso, ocupación y tarifa eléctrica.",
+        "Compartimentación, orientación, uso, ocupación y horario."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La zonificación busca bienestar y ahorro: la IT 1.2.4.5.4.2 manda considerar la compartimentación de los espacios, su orientación, uso, ocupación y horario.",
+      "src": "Real Decreto 1027/2007, Reglamento de Instalaciones Térmicas en los Edificios (RITE) — IT 1.2.4.5.4, apartado 2"
+    },
+    {
+      "id": "e21-q29",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "Según la guía técnica de IDAE, en la denominación «aire-agua» de una bomba de calor, ¿qué indica el primer término?",
+      "o": [
+        "El refrigerante que emplea el circuito frigorífico.",
+        "El tipo de compresor que incorpora la máquina.",
+        "El fluido que circula por los emisores de calor.",
+        "El medio exterior con el que intercambia calor."
+      ],
+      "a": [
+        3
+      ],
+      "e": "IDAE: el primer término es el medio exterior (aire o agua) y el segundo, el medio interior al que se transfiere el calor. Aire-agua toma calor del aire y lo cede al agua.",
+      "src": "Guía IDAE 025: La bomba de calor en la rehabilitación energética de edificios — § 2.2.1.3, p. 31 — fuente técnica (no normativa)"
+    },
+    {
+      "id": "e21-q30",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "q": "En los ejemplos de recuperadores de placas de flujos cruzados de la guía técnica de IDAE, ¿qué material permite intercambiar también humedad entre las corrientes?",
+      "o": [
+        "El polietileno, con canales estancos.",
+        "El cartón, permeable al vapor de agua.",
+        "El acero inoxidable, con juntas soldadas.",
+        "El aluminio, con sellado entre placas."
+      ],
+      "a": [
+        1
+      ],
+      "e": "IDAE: el recuperador de aluminio recupera solo calor sensible; el de cartón, al ser permeable al vapor, intercambia además humedad y funciona como entálpico.",
+      "src": "IDAE, Guía técnica de ahorro y recuperación de energía en instalaciones de climatización — § 4.1.2.1, pp. 64–65 (recuperador de placas de flujos cruzados) — fuente técnica (no normativa)"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e21-guia",
+      "title": "Especifico 21",
+      "d": "ESP",
+      "t": "Especifico 21",
+      "md": "El RITE incluye calefacción, refrigeración y ventilación en la climatización fija.\nEl ciclo frigorífico de compresión usa compresor, condensador, válvula de expansión y evaporador.\nEn una bomba de calor reversible, la válvula de cuatro vías invierte el ciclo. El COP instantáneo de calefacción es potencia calorífica aportada dividida por potencia eléctrica consumida.\nEn una vivienda, el DB HS 3 sitúa la admisión en comedores, dormitorios y salas de estar, y la extracción en cocinas, aseos y baños.\nEl RITE exige recuperar energía si el aire expulsado mecánicamente al exterior supera 0,28 m³/s. Un recuperador de placas separa las corrientes en canales; el rotativo sensible transfiere solo calor y el entálpico también humedad.\nEn la UTA, los filtros limpian el aire y las baterías lo enfrían o calientan. El agua de humectación o de enfriamiento adiabático debe tener calidad sanitaria. En locales sensibles el filtro final va después del ventilador de impulsión.\nUna enfriadora puede condensar por aire o ceder calor al agua de una torre. El régimen de agua fría de 12 °C de entrada y 7 °C de salida es una condición de ensayo Eurovent, no una regla.\nSanidad recomienda presión positiva del quirófano frente a pasillos y áreas adyacentes. Es una recomendación no normativa y no fija un diferencial en pascales.\nUn equipo multiciclo de cuatro tubos aprovecha la demanda simultánea de frío y calor.\nEn un equipo autónomo compacto, las unidades interior y exterior forman un conjunto.\nEn el RD 736/2020, los contadores individuales se exigen si son técnicamente viables y económicamente rentables.\nEn los sistemas todo aire de más de 70 kW en refrigeración, el RITE exige enfriamiento gratuito por aire exterior.\nEn el diseño de las secciones de compuertas conforme a las UNE-EN citadas en la IT 1.2.4.5.1.2, la velocidad frontal máxima es 6 m/s y la eficiencia de temperatura en mezcla supera el 75 %.\nLa documentación técnica es proyecto si la potencia de generación supera 70 kW, y puede sustituirse por memoria técnica entre 5 y 70 kW, con las excepciones del artículo 15.1.c.\nLos espacios abiertos solo se climatizan con energías renovables o residuales, y la lámina de agua de una piscina climatizada lleva barrera térmica fuera de servicio.\nEl aislamiento de tuberías de más de 70 kW se calcula por el método alternativo.\nEn la denominación aire-agua, el primer término es el medio exterior; el recuperador de placas de flujos cruzados usa aluminio para calor sensible y cartón para intercambiar humedad."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Funciones de la climatización fija en el RITE",
+      "ans": "Calefacción, refrigeración y ventilación",
+      "trap": "El ACS es otro uso de las instalaciones térmicas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Componente que invierte el ciclo frío/calor",
+      "ans": "La válvula inversora de cuatro vías",
+      "trap": "La válvula de expansión cumple otra función."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Admisión del aire en la ventilación general de vivienda",
+      "ans": "Aberturas en comedores, dormitorios y salas de estar",
+      "trap": "En cocinas, aseos y baños se sitúa la extracción."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Umbral de recuperación de energía del aire expulsado",
+      "ans": "Caudal superior a 0,28 m³/s",
+      "trap": "No incluye el valor exacto de 0,28 m³/s."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Filtro final de ventilación en un quirófano",
+      "ans": "Después del ventilador de impulsión",
+      "trap": "Los prefiltros tienen otra ubicación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Potencia a partir de la cual el RITE pide enfriamiento gratuito",
+      "ans": "Más de 70 kW en refrigeración, en sistemas todo aire",
+      "trap": "No es el umbral de recuperación del aire expulsado (0,28 m³/s)."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 21",
+      "cue": "Material del recuperador de placas que intercambia humedad",
+      "ans": "El cartón, permeable al vapor de agua",
+      "trap": "El aluminio solo recupera calor sensible."
+    }
+  ]
+}

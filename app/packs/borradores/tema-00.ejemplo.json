@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "Documento de ejemplo, apartado 1": {
+      "name": "Documento de ejemplo, apartado 1"
+    }
+  },
+  "questions": [
+    {
+      "id": "ej-q01",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuál es la respuesta de ejemplo?",
+      "o": [
+        "Primera respuesta",
+        "Segunda respuesta",
+        "Tercera respuesta",
+        "Cuarta respuesta"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Esta explicación es solo una plantilla.",
+      "src": "Documento de ejemplo, apartado 1"
+    },
+    {
+      "id": "ej-q02",
+      "d": "GEN",
+      "t": "General 3",
+      "q": "¿Cuál es la segunda respuesta de ejemplo?",
+      "o": [
+        "Primera opción",
+        "Segunda opción",
+        "Tercera opción",
+        "Cuarta opción"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Esta segunda explicación es una plantilla.",
+      "src": "Documento de ejemplo, apartado 1"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g03-guia",
+      "title": "General 3",
+      "d": "GEN",
+      "t": "General 3",
+      "md": "Línea de ejemplo; sustituir por 8 a 15 líneas propias."
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 3",
+      "cue": "Pista de ejemplo",
+      "ans": "Respuesta de ejemplo",
+      "trap": "Confusión de ejemplo"
+    }
+  ]
+}

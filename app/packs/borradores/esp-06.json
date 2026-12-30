@@ -1,0 +1,646 @@
+{
+  "sources": {
+    "REBT (RD 842/2002), ITC-BT-40, apartado 1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 2": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 3": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.2": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 6": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.2.1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.3.2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.2.2": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "4.3.2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 5 Cables de conexión": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 7 Protecciones": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 8.2.1": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "8.2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    },
+    "REBT (RD 842/2002), ITC-BT-40, apartado 9 Puesta en marcha": {
+      "name": "Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-40 (BOE consolidado, actualización 03/09/2025)",
+      "apartado": "9",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-40"
+    }
+  },
+  "questions": [
+    {
+      "id": "e06-q01",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué son las instalaciones generadoras según la ITC-BT-40?",
+      "o": [
+        "las que elevan la tensión de la red de distribución pública",
+        "las que transforman energía no eléctrica en eléctrica",
+        "las que almacenan energía eléctrica en acumuladores",
+        "las que transforman energía eléctrica en energía mecánica"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-40, apartado 1, se aplica a las instalaciones destinadas a transformar cualquier tipo de energía no eléctrica en energía eléctrica.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 1"
+    },
+    {
+      "id": "e06-q02",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Cómo se clasifican las instalaciones generadoras según su funcionamiento respecto a la red de distribución?",
+      "o": [
+        "monofásicas, bifásicas y trifásicas",
+        "aisladas, asistidas e interconectadas",
+        "de emergencia, de socorro y de reserva",
+        "fijas, portátiles y móviles"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 2 de la ITC-BT-40 las clasifica en aisladas, asistidas e interconectadas, según su funcionamiento respecto a la Red de Distribución Pública.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 2"
+    },
+    {
+      "id": "e06-q03",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué caracteriza a una instalación generadora aislada?",
+      "o": [
+        "que solo puede funcionar como socorro de la red",
+        "que vierte sus excedentes a la red de distribución",
+        "que puede trabajar en todo momento en paralelo con la red pública",
+        "que no puede existir conexión eléctrica con la red"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La instalación aislada es aquella en la que no puede existir conexión eléctrica alguna con la Red de Distribución Pública.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 2"
+    },
+    {
+      "id": "e06-q04",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "En régimen normal, ¿qué distingue a una instalación generadora asistida?",
+      "o": [
+        "no tiene conexión eléctrica con la red pública",
+        "tiene conexión con la red, pero no en paralelo con ella",
+        "admite únicamente generadores de menos de 5 kVA",
+        "tiene conexión con la red y trabaja siempre en paralelo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "En régimen normal no trabaja en paralelo con la red. La transferencia de carga sin corte es excepcional y exige los requisitos del apartado 4.2.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 2"
+    },
+    {
+      "id": "e06-q05",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué caracteriza a una instalación generadora interconectada?",
+      "o": [
+        "solo se conecta a la red en caso de avería de la red",
+        "trabaja siempre de forma aislada de la red pública",
+        "no puede verter energía a la red de distribución",
+        "trabaja normalmente en paralelo con la red pública"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Las interconectadas son las que están normalmente trabajando en paralelo con la Red de Distribución Pública.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 2"
+    },
+    {
+      "id": "e06-q06",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué deben hacer las instalaciones de autoconsumo sin excedentes respecto al vertido de energía a la red?",
+      "o": [
+        "Pueden verter toda la producción sin ningún límite",
+        "Deben disponer de un sistema que evite el vertido de energía a la red",
+        "Quedan exentas de cualquier protección frente a la red",
+        "Deben conectarse siempre a la red de alta tensión"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.3 exige que las instalaciones de autoconsumo sin excedentes dispongan de un sistema que evite el vertido de energía a la red de distribución, cumpliendo los requisitos del anexo I.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3"
+    },
+    {
+      "id": "e06-q07",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué es un autogenerador según la ITC-BT-40?",
+      "o": [
+        "la empresa cuya actividad principal es vender energía eléctrica",
+        "el particular que vierte toda su producción a la red eléctrica",
+        "el titular de la red de distribución pública de la zona",
+        "la empresa que produce energía para cubrir necesidades propias de forma subsidiaria"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 1 define al autogenerador como la empresa que produce, individualmente o en común, energía destinada total o parcialmente a sus necesidades propias, de forma subsidiaria a su actividad principal.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 1"
+    },
+    {
+      "id": "e06-q08",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Cuando una instalación generadora está alojada en un edificio o establecimiento industrial, ¿qué deben cumplir sus locales?",
+      "o": [
+        "Las mismas condiciones que las viviendas del edificio",
+        "Sin normativa específica, por tratarse de un generador",
+        "Las normas de señalización vial del entorno",
+        "Las disposiciones reguladoras de protección contra incendios, siendo de uso exclusivo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 3 de la ITC-BT-40 indica que los locales, de uso exclusivo, cumplirán las disposiciones reguladoras de protección contra incendios.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 3"
+    },
+    {
+      "id": "e06-q09",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué es una Red de Distribución Pública según la ITC-BT-40?",
+      "o": [
+        "la red interior de una industria que reparte energía a sus talleres",
+        "la red de una empresa cuyo fin principal es distribuir energía eléctrica para venderla a terceros",
+        "la red de comunicaciones del operador que da servicio al edificio",
+        "la red de alumbrado público de titularidad exclusivamente municipal"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Son redes de distribución pública las que pertenecen o son explotadas por empresas cuyo fin principal es distribuir energía eléctrica para su venta a terceros.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 1"
+    },
+    {
+      "id": "e06-q10",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Según la ITC-BT-40, ¿qué forma debe tener la tensión generada?",
+      "o": [
+        "Triangular, sin límites de armónicos",
+        "Continua y constante en todo momento",
+        "Cuadrada, con armónicos de orden par libres",
+        "Prácticamente senoidal, con una tasa máxima de armónicos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 6 de la ITC-BT-40 indica que la tensión generada será prácticamente senoidal, con tasas máximas de armónicos según el orden.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 6"
+    },
+    {
+      "id": "e06-q11",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué umbral de potencia debe superar un generador para realizar una transferencia de carga sin corte a la red?",
+      "o": [
+        "100 kVA",
+        "630 kVA",
+        "1 kVA",
+        "10 kVA"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 4.2 solo permite maniobras de transferencia de carga sin corte a los generadores de potencia superior a 100 kVA, con un punto único de conexión.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q12",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué se hace con el neutro del generador al interconectarlo con la red para transferir sin corte?",
+      "o": [
+        "se conecta el neutro del generador a una pica propia",
+        "se conecta el neutro del generador al borne de tierra de la red",
+        "se desconecta el neutro del generador de tierra",
+        "se deja el neutro del generador unido a su toma de tierra"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En el momento de la interconexión entre el generador y la red de distribución pública se desconectará el neutro del generador de tierra.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q13",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Cuánto tiempo como máximo se puede mantener la interconexión con la red en una transferencia sin corte?",
+      "o": [
+        "no se puede mantener más de 60 segundos",
+        "no se puede mantener más de 1 segundo",
+        "no se puede mantener más de 5 segundos",
+        "no se puede mantener más de 15 segundos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 4.2 exige equipo de sincronización y prohíbe mantener la interconexión más de 5 segundos.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q14",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "En una instalación asistida con transferencia de carga sin corte, ¿dónde debe instalarse el sistema de conmutación?",
+      "o": [
+        "en la arqueta de entrada de la acometida del edificio",
+        "en el interior del local del motor térmico del grupo",
+        "junto a los aparatos de medida de la distribuidora",
+        "junto al cuadro general de mando y protección del generador"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El sistema de conmutación se instala junto a los aparatos de medida de la Red de Distribución pública, con accesibilidad para la empresa distribuidora.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q15",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué protección debe incluir una transferencia de carga sin corte respecto a la red?",
+      "o": [
+        "un sistema que mida la potencia enviada a la red",
+        "un sistema que limite el envío de potencia a la red eléctrica",
+        "un sistema que imposibilite enviar potencia a la red",
+        "un sistema que facture la potencia enviada a la red"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Entre los requisitos del apartado 4.2 figura un sistema de protección que imposibilite el envío de potencia del generador a la red, junto a las protecciones de tensión y frecuencia.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q16",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Según la ITC-BT-40 (apartado 3), ¿qué exige a los locales donde se instalan motores térmicos?",
+      "o": [
+        "que tengan extinción automática por agua pulverizada",
+        "que estén insonorizados, sea cual sea su potencia",
+        "que estén suficientemente ventilados, con cualquier potencia",
+        "que estén en el sótano más profundo del edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 3 exige que los locales donde estén instalados los motores térmicos estén suficientemente ventilados, cualquiera que sea su potencia.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 3"
+    },
+    {
+      "id": "e06-q17",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué protecciones deben incorporar los generadores portátiles?",
+      "o": [
+        "sobreintensidades y contactos directos e indirectos",
+        "cortocircuitos y protección contra sobretensiones transitorias",
+        "sobretensiones y contactos directos solamente",
+        "sobreintensidades y protección contra incendios"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Los generadores portátiles deben incorporar las protecciones generales contra sobreintensidades y contra contactos directos e indirectos necesarias para la instalación que alimenten.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.1"
+    },
+    {
+      "id": "e06-q18",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "En una instalación asistida con alimentación alternativa, ¿qué conductores debe conmutar el sistema?",
+      "o": [
+        "todos los conductores activos y el neutro",
+        "solo el neutro",
+        "el neutro y el conductor de protección de la instalación",
+        "el neutro y el conductor de protección"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-40, apartado 4.2, exige conmutación para todos los conductores activos y el neutro, sin acoplar simultáneamente ambas alimentaciones.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.2"
+    },
+    {
+      "id": "e06-q19",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué necesita una instalación aislada con más de un generador que exija sincronización?",
+      "o": [
+        "un equipo manual o automático para sincronizar",
+        "un equipo de medida de la energía vertida a la red",
+        "un sistema de conmutación con enclavamiento mecánico",
+        "un transformador elevador de tensión de salida"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Cuando existan más de un generador y su conexión exija sincronización, se dispondrá de un equipo manual o automático para realizar esa operación.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.1"
+    },
+    {
+      "id": "e06-q20",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "En una instalación aislada sin posible acoplamiento con la red ni con otro generador, ¿qué dispositivo se requiere en la salida?",
+      "o": [
+        "un dispositivo para conectar y desconectar la carga",
+        "un contador bidireccional de energía con telemedida y registro horario",
+        "un sincronizador automático de fases",
+        "un transformador elevador de tensión"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-40, apartado 4.1, exige un dispositivo que permita conectar y desconectar la carga en los circuitos de salida del generador.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.1"
+    },
+    {
+      "id": "e06-q21",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué exige la ITC-BT-40 a los conductos de salida de los gases de combustión de un grupo electrógeno?",
+      "o": [
+        "que sean de material aislante y evacuen por la cubierta del edificio",
+        "que sean metálicos y evacuen a un patio interior del edificio",
+        "que sean incombustibles y evacuen al exterior o a un aprovechamiento energético",
+        "que sean flexibles y evacuen a la ventilación del local del grupo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 3 de la ITC-BT-40 exige conductos de material incombustible que descarguen directamente al exterior o pasen por un sistema de aprovechamiento energético.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 3"
+    },
+    {
+      "id": "e06-q22",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Salvo autoconsumo sin excedentes, ¿qué límites establece con carácter general la ITC-BT-40 para la suma de potencias nominales de una central interconectada a 3x400/230 V?",
+      "o": [
+        "250 kVA, y nunca más de la mitad de la capacidad de salida del centro de transformación",
+        "100 kVA, y nunca más de la mitad de la capacidad de salida del centro de transformación",
+        "60 kVA, y nunca más de la mitad de la capacidad de salida del centro de transformación",
+        "630 kVA, y nunca más de la mitad de la capacidad de salida del centro de transformación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.3.1 limita la suma de potencias a 100 kVA y a la mitad de la capacidad de la salida del centro de transformación; en redes de 3x220/127 V el tope baja a 60 kVA. El apartado 4.3 excluye el autoconsumo sin excedentes de la aplicación del 4.3.1.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.1"
+    },
+    {
+      "id": "e06-q23",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Cuál es el intervalo completo de velocidad de sincronismo indicado en la ITC-BT-40 para conectar a la red un generador asíncrono?",
+      "o": [
+        "entre el 70 y el 80 % de la velocidad de sincronismo",
+        "entre el 80 y el 90 % de la velocidad de sincronismo",
+        "entre el 90 y el 100 % de la velocidad de sincronismo",
+        "entre el 100 y el 110 % de la velocidad de sincronismo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 4.3.2.1 no permite conectar hasta que el generador, movido por la turbina o el motor, alcanza entre el 90 y el 100 % de la velocidad de sincronismo.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.2.1"
+    },
+    {
+      "id": "e06-q24",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Al sincronizar un generador síncrono con la red, ¿qué márgenes máximos admite la ITC-BT-40?",
+      "o": [
+        "±8 % de tensión, ±0,1 Hz de frecuencia y ±10º de fase",
+        "±8 % de tensión, ±0,1 Hz de frecuencia y ±30º de fase",
+        "±8 % de tensión, ±0,5 Hz de frecuencia y ±10º de fase",
+        "±5 % de tensión, ±0,1 Hz de frecuencia y ±10º de fase"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 4.3.2.2 fija esos tres márgenes para cerrar el paralelo: tensión, frecuencia y desfase entre generador y red.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 4.3.2.2"
+    },
+    {
+      "id": "e06-q25",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué intensidad admisible mínima y qué caída de tensión máxima exige la ITC-BT-40 para los cables de conexión de una instalación generadora?",
+      "o": [
+        "para el 150 % de la intensidad máxima del generador y un 1,5 % de caída",
+        "para el 125 % de la intensidad máxima del generador y un 1,5 % de caída",
+        "para el 110 % de la intensidad máxima del generador y un 5 % de caída",
+        "para el 125 % de la intensidad máxima del generador y un 3 % de caída"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 5 exige intensidad admisible no inferior al 125 % de la intensidad máxima del generador y caída no superior al 1,5 %, calculada para la intensidad nominal, hasta la red o la instalación interior.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 5 Cables de conexión"
+    },
+    {
+      "id": "e06-q26",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "¿Qué tasa máxima de armónicos de orden 3 admite la ITC-BT-40 para la tensión generada?",
+      "o": [
+        "el 25 %",
+        "el 5 %",
+        "el 8 %",
+        "el 4 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 6 fija la tasa de armónicos en 4/n para los pares, 5 para el de orden 3 y 25/n para los impares desde el 5. La tasa se refiere al valor eficaz de la fundamental.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 6"
+    },
+    {
+      "id": "e06-q27",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Según el ajuste indicado en el apartado 7 de la ITC-BT-40, ¿cuándo debe actuar la protección de mínima tensión de una instalación generadora?",
+      "o": [
+        "en menos de 0,5 s cuando la tensión sube al 110 % del valor asignado",
+        "en menos de 0,5 s cuando la tensión baja al 85 % del valor asignado",
+        "en menos de 0,5 s cuando la tensión baja al 70 % del valor asignado",
+        "en menos de 1 s cuando la tensión baja al 85 % del valor asignado"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 7 marca el disparo por mínima tensión en menos de 0,5 s al llegar al 85 %; el 110 % corresponde a la protección de sobretensión. Estos ajustes pueden modificarse según la normativa del sector eléctrico aplicable.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 7 Protecciones"
+    },
+    {
+      "id": "e06-q28",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Según el ajuste indicado en el apartado 7 de la ITC-BT-40, ¿qué límites vigila la protección de máxima y mínima frecuencia?",
+      "o": [
+        "menos de 47,5 Hz o más de 51,5 Hz durante más de 5 períodos",
+        "menos de 49 Hz o más de 51 Hz durante más de 10 períodos",
+        "menos de 48 Hz o más de 52 Hz durante más de 5 períodos",
+        "menos de 49 Hz o más de 51 Hz durante más de 5 períodos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 7 exige disparo cuando la frecuencia sale de la banda de 49 a 51 Hz durante más de cinco períodos. Estos ajustes pueden modificarse según la normativa del sector eléctrico aplicable.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 7 Protecciones"
+    },
+    {
+      "id": "e06-q29",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "En una instalación generadora aislada, ¿cuándo se consideran independientes dos redes de puesta a tierra, midiendo la tensión respecto a la tierra de referencia?",
+      "o": [
+        "cuando la corriente máxima de defecto de una no crea más de 30 V en la otra",
+        "cuando la corriente máxima de defecto de una no crea más de 24 V en la otra",
+        "cuando la corriente máxima de defecto de una no crea más de 100 V en la otra",
+        "cuando la corriente máxima de defecto de una no crea más de 50 V en la otra"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 8.2.1 fija 50 V: la corriente máxima de defecto de una red no debe provocar en la otra una diferencia superior a 50 V respecto a la tierra de referencia.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 8.2.1"
+    },
+    {
+      "id": "e06-q30",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "q": "Salvo autoconsumo sin excedentes, ¿qué trámite exige la ITC-BT-40 antes de poner en marcha una instalación asistida o interconectada?",
+      "o": [
+        "presentar a la distribuidora el certificado de la instalación eléctrica",
+        "presentar a la distribuidora la memoria de mantenimiento anual",
+        "presentar a la distribuidora el boletín de la instalación térmica",
+        "presentar a la distribuidora el proyecto de las partes que afectan al acoplamiento"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 9 exige presentar a la distribuidora el proyecto de las partes que afectan al acoplamiento y a la seguridad del suministro. El apartado 4.3 exceptúa de los requisitos relacionados con la distribuidora del apartado 9 al autoconsumo sin excedentes.",
+      "src": "REBT (RD 842/2002), ITC-BT-40, apartado 9 Puesta en marcha"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e06-guia",
+      "title": "Especifico 6",
+      "d": "ESP",
+      "t": "Especifico 6",
+      "md": "Este tema cubre las instalaciones generadoras de baja tensión según la ITC-BT-40 del REBT (texto consolidado del BOE).\nUna instalación generadora transforma cualquier tipo de energía no eléctrica en energía eléctrica.\nRespecto a la Red de Distribución Pública se clasifican en aisladas, asistidas e interconectadas: la aislada no se conecta, la asistida no trabaja en paralelo en régimen normal y la interconectada sí.\nEl autogenerador produce energía para sus propias necesidades, de forma subsidiaria a su actividad principal.\nLa tensión generada debe ser prácticamente senoidal, con tasas máximas de armónicos.\nLa transferencia de carga sin corte solo se admite en generadores de más de 100 kVA; se desconecta el neutro de tierra y no dura más de 5 segundos.\nEn esa transferencia el sistema de conmutación va junto a los aparatos de medida de la distribuidora y una protección impide enviar potencia a la red.\nLos locales de motores térmicos deben estar ventilados, sea cual sea su potencia, y los conductos de humos son incombustibles y evacuan directamente al exterior o a través de un sistema de aprovechamiento energético.\nLos generadores portátiles llevan protección contra sobreintensidades y contactos directos e indirectos.\nLas instalaciones de autoconsumo sin excedentes deben evitar el vertido de energía a la red (apartado 4.3).\nSalvo autoconsumo sin excedentes, la suma nominal de una central interconectada a 3x400/230 V no pasa de 100 kVA ni de la mitad de la capacidad de salida del centro de transformación.\nUn generador asíncrono se acopla entre el 90 y el 100 % de la velocidad de sincronismo y su caída de tensión no supera el 3 %.\nPara sincronizar un síncrono se admiten ±8 % de tensión, ±0,1 Hz y ±10º de fase.\nLos cables de conexión se dimensionan al 125 % de la intensidad máxima del generador, con caída máxima del 1,5 %.\nLas protecciones actúan por mínima tensión al 85 % en menos de 0,5 s y por frecuencia fuera de 49-51 Hz durante más de 5 períodos.\nEn instalaciones aisladas, dos redes de tierra son independientes si el defecto máximo de una no provoca más de 50 V en la otra respecto a tierra de referencia, y los neutros de varios generadores se unen a tierra en un solo punto.\nLas instalaciones asistidas o interconectadas presentan a la distribuidora el proyecto de las partes que afectan al acoplamiento y a la seguridad antes de la puesta en marcha. El autoconsumo sin excedentes queda exceptuado de los requisitos del apartado 9 relacionados con la distribuidora."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Clasificación de las instalaciones generadoras",
+      "ans": "aisladas, asistidas e interconectadas",
+      "trap": "No se clasifican por número de fases ni por combustible."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Diferencia entre asistida e interconectada",
+      "ans": "la interconectada trabaja normalmente en paralelo con la red",
+      "trap": "La asistida no trabaja en paralelo en régimen normal; la transferencia sin corte tiene requisitos propios."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Potencia mínima para transferencia de carga sin corte",
+      "ans": "más de 100 kVA",
+      "trap": "No son 10 ni 630 kVA."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Tiempo máximo de interconexión en transferencia sin corte",
+      "ans": "5 segundos",
+      "trap": "No son 1, 15 ni 60 segundos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Qué exige la ITC-BT-40 a los locales de motores térmicos",
+      "ans": "que estén suficientemente ventilados, con cualquier potencia",
+      "trap": "No se exige insonorización ni extinción automática."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Acoplamiento de un generador asíncrono a la red",
+      "ans": "entre el 90 y el 100 % de la velocidad de sincronismo",
+      "trap": "No se acopla parado ni por encima de la velocidad de sincronismo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 6",
+      "cue": "Tolerancias para sincronizar un generador síncrono",
+      "ans": "±8 % de tensión, ±0,1 Hz y ±10º de fase",
+      "trap": "No son ±2 % de tensión ni ±0,5 Hz de frecuencia."
+    }
+  ]
+}

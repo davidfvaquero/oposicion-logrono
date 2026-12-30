@@ -1,0 +1,669 @@
+{
+  "sources": {
+    "RD 614/2001, preámbulo": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 1.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 1.3": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 2.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 3.2": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 3.3": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 3.4": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 4.2": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 4.3.a": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 4.4.a": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 4.5": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 4.8 y anexo VI": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 5": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, art. 6": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo I, definición 14": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo III, apdo. C.1.a": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo V, apdo. A.1.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, disposición final primera": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, disposición final tercera": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, disposición derogatoria única": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo II, apdo. A.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo II, apdo. A": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo II, apdo. A.1.3": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo II, apdo. A.1.4": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo III, apdo. A.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo III, apdo. A.6": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo III, apdo. B.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo III, apdo. B.2 y B.3": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo IV, apdo. A.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo V, apdo. A.2.2": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    },
+    "RD 614/2001, anexo V, apdo. B.1": {
+      "name": "Real Decreto 614/2001, de 8 de junio, protección de los trabajadores frente al riesgo eléctrico (BOE-A-2001-11881), texto consolidado"
+    }
+  },
+  "questions": [
+    {
+      "id": "e24-q01",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué protege este Real Decreto?",
+      "o": [
+        "A las instalaciones y máquinas eléctricas de alta y baja tensión",
+        "A los empresarios del sector eléctrico y a sus instalaciones de producción",
+        "A los trabajadores frente al riesgo eléctrico en su puesto de trabajo",
+        "A los equipos informáticos y de ofimática de los centros de trabajo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 1.1 establece las disposiciones mínimas de seguridad para la protección de los trabajadores frente al riesgo eléctrico en los lugares de trabajo.",
+      "src": "RD 614/2001, art. 1.1"
+    },
+    {
+      "id": "e24-q02",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Bajo qué ley se aprueba?",
+      "o": [
+        "La Ley 22/2011, de 28 de julio, de residuos y suelos contaminados de España",
+        "La Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+        "La Ley 21/2003, de 7 de julio, de Seguridad Aérea y sus normas de desarrollo",
+        "La Ley 21/1992, de 16 de julio, de Industria, y sus reglamentos de desarrollo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El preámbulo dice que el real decreto se dicta de conformidad con el artículo 6 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
+      "src": "RD 614/2001, preámbulo"
+    },
+    {
+      "id": "e24-q03",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué obligación general tiene el empresario frente al riesgo eléctrico?",
+      "o": [
+        "Cortar siempre la corriente antes de cualquier trabajo y sin excepción",
+        "Entregar al trabajador un equipo de protección individual y nada más",
+        "Contratar una empresa externa para todas las operaciones eléctricas",
+        "Adoptar medidas para evitarlo o, si no es posible, reducirlo al mínimo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 2.1 exige al empresario adoptar medidas para que el riesgo eléctrico no derive en daños, o para reducirlo al mínimo si no es posible evitarlo.",
+      "src": "RD 614/2001, art. 2.1"
+    },
+    {
+      "id": "e24-q04",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cómo se trabaja en instalaciones eléctricas con riesgo?",
+      "o": [
+        "Sin tensión, salvo los casos previstos en el artículo 4.3 y 4.4",
+        "Siempre con tensión, usando guantes aislantes y alfombra dieléctrica",
+        "Preferentemente con tensión si la instalación es de baja tensión",
+        "De noche, con la instalación desenergizada y la zona señalizada"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.2: todo trabajo con riesgo eléctrico se efectúa sin tensión, salvo en los casos de los apartados 3 y 4.",
+      "src": "RD 614/2001, art. 4.2"
+    },
+    {
+      "id": "e24-q05",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué operaciones elementales se pueden hacer con tensión en baja tensión?",
+      "o": [
+        "Cambiar el cuadro general, los fusibles y las protecciones de toda la instalación",
+        "Trabajar en los postes y apoyos de alta tensión sin descargo ni puesta a tierra",
+        "Conectar y desconectar con material diseñado para uso inmediato y seguro del público",
+        "Soldar, cortar y empalmar conductores con la instalación en tensión y sin descargo previo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 4.3.a permite conectar y desconectar en baja tensión con material concebido para su utilización inmediata y sin riesgos por parte del público, previa verificación del buen estado del material.",
+      "src": "RD 614/2001, art. 4.3.a"
+    },
+    {
+      "id": "e24-q06",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Según el artículo 4.4.a, ¿qué operaciones pueden hacerse con la instalación en tensión cuando su naturaleza lo exige?",
+      "o": [
+        "Maniobras, mediciones, ensayos y verificaciones, como abrir interruptores o medir intensidad",
+        "La lectura de la factura eléctrica y la comprobación de los contadores de la empresa",
+        "Trabajos de montaje, desmontaje y sustitución de conductores y de los cuadros de la instalación",
+        "Tareas de limpieza, pintura y mantenimiento de los locales donde está la instalación"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.4.a permite con tensión las maniobras, mediciones, ensayos y verificaciones cuya naturaleza lo exija, como abrir interruptores o medir una intensidad.",
+      "src": "RD 614/2001, art. 4.4.a"
+    },
+    {
+      "id": "e24-q07",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Quién determina la viabilidad de un trabajo en proximidad de elementos en tensión?",
+      "o": [
+        "El titular del edificio o su vecino más próximo a la instalación",
+        "El jefe del equipo de trabajo, sin necesidad de conocer la instalación",
+        "El técnico del organismo de control que inspecciona la instalación",
+        "Trabajador autorizado en baja tensión, o cualificado en alta tensión"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo V, apartado A.1.1, dice que un trabajador autorizado (baja tensión) o cualificado (alta tensión) determina la viabilidad del trabajo.",
+      "src": "RD 614/2001, anexo V, apdo. A.1.1"
+    },
+    {
+      "id": "e24-q08",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué formación reciben los trabajadores?",
+      "o": [
+        "Información sobre el uso de los equipos y la ubicación de los cuadros eléctricos",
+        "Formación práctica sobre primeros auxilios y evacuación del centro de trabajo",
+        "Formación e información sobre el riesgo eléctrico y sus medidas preventivas",
+        "Formación teórica sobre trabajos verticales y uso de andamios y escaleras"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 5 obliga a garantizar formación e información adecuadas sobre el riesgo eléctrico y las medidas de prevención, conforme a los artículos 18 y 19 de la Ley de Prevención de Riesgos Laborales.",
+      "src": "RD 614/2001, art. 5"
+    },
+    {
+      "id": "e24-q09",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cómo se consulta a los trabajadores?",
+      "o": [
+        "Con el encargado de la contrata, sin intervención de la plantilla del centro",
+        "Por correo electrónico, sin respuesta ni plazo de alegaciones para la plantilla",
+        "A través del comité de empresa, con voto decisorio del empresario en la reunión",
+        "Con consulta y participación de los trabajadores o sus representantes"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 6 remite al apartado 2 del artículo 18 de la Ley de Prevención de Riesgos Laborales para la consulta y participación de los trabajadores o sus representantes.",
+      "src": "RD 614/2001, art. 6"
+    },
+    {
+      "id": "e24-q10",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cuándo entró en vigor el Real Decreto 614/2001?",
+      "o": [
+        "A los dos meses de su publicación en el Boletín Oficial del Estado",
+        "Al día siguiente de su publicación en el Boletín Oficial del Estado",
+        "Al año de su publicación en el Boletín Oficial del Estado",
+        "A los veinte días de su publicación en el Boletín Oficial del Estado"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Disposición final tercera: entra en vigor a los dos meses de su publicación en el BOE (publicado el 21 de junio de 2001).",
+      "src": "RD 614/2001, disposición final tercera"
+    },
+    {
+      "id": "e24-q11",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cómo se usan y mantienen las instalaciones eléctricas?",
+      "o": [
+        "Con los precintos y protecciones retirados para facilitar el trabajo",
+        "De forma provisional, hasta que llegue la inspección reglamentaria del órgano",
+        "Sin revisiones, ya que la instalación no cambia con el paso de los años",
+        "De forma adecuada, controlando periódicamente los sistemas de protección"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 3.3: las instalaciones se utilizan y mantienen de forma adecuada, y el funcionamiento de los sistemas de protección se controla periódicamente.",
+      "src": "RD 614/2001, art. 3.3"
+    },
+    {
+      "id": "e24-q12",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué equipos eléctricos se pueden usar?",
+      "o": [
+        "Aquellos cuyo modo de protección, según el fabricante, sea compatible con la instalación y con los factores de riesgo del lugar de trabajo",
+        "Cualquier equipo eléctrico del mercado, con tal de que esté conectado a tierra y tenga marcado CE",
+        "Los equipos más económicos, siempre que cuenten con marcado CE y garantía del fabricante",
+        "Los equipos nuevos y homologados, sea cual sea el lugar de trabajo y los factores de riesgo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 3.2 exige que el sistema o modo de protección del equipo sea compatible con el tipo de instalación y con los factores del apartado 1, por ejemplo la humedad o las atmósferas explosivas.",
+      "src": "RD 614/2001, art. 3.2"
+    },
+    {
+      "id": "e24-q13",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "En baja tensión, si la maniobra del portafusible desconecta el fusible y el dispositivo protege completamente de contactos directos y del arco eléctrico, ¿quién puede reponerlo sin ser trabajador cualificado?",
+      "o": [
+        "Un ingeniero técnico o superior adscrito a la instalación",
+        "Un trabajador autorizado por el empresario para esa maniobra",
+        "El fabricante del portafusible o su servicio técnico oficial",
+        "Cualquier persona que haya recibido el curso básico de la empresa"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anexo III, apartado C.1.a: en baja tensión, la reposición de fusibles puede hacerla un trabajador autorizado si la maniobra desconecta el fusible y el material ofrece protección completa frente a contactos directos y arcos.",
+      "src": "RD 614/2001, anexo III, apdo. C.1.a"
+    },
+    {
+      "id": "e24-q14",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué es un trabajador cualificado?",
+      "o": [
+        "Cualquier trabajador con experiencia práctica de un año en instalaciones de baja tensión",
+        "El trabajador que haya superado el curso básico de prevención de riesgos laborales del centro de trabajo",
+        "El trabajador con más antigüedad en la empresa y buen conocimiento de la instalación eléctrica",
+        "Un trabajador autorizado con conocimientos especializados acreditados por formación o experiencia"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo I, definición 14, define al trabajador cualificado como trabajador autorizado con conocimientos especializados, acreditados por formación profesional o universitaria, o por una experiencia certificada de dos o más años.",
+      "src": "RD 614/2001, anexo I, definición 14"
+    },
+    {
+      "id": "e24-q15",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Salvo los supuestos del artículo 4.3, ¿qué requisitos se aplican al procedimiento de trabajo en tensión en alta tensión?",
+      "o": [
+        "Únicamente los requisitos generales del anexo III.A, sin condiciones adicionales",
+        "Únicamente los requisitos del anexo III.B, que sustituyen a los del anexo III.A",
+        "Los requisitos generales del anexo III.A y, además, los adicionales del anexo III.B",
+        "Los requisitos del anexo VI, por tratarse de locales con riesgo de incendio o explosión"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 4.5: los trabajos en tensión en alta tensión se ajustan a los requisitos generales del anexo III.A y a los adicionales del anexo III.B.",
+      "src": "RD 614/2001, art. 4.5"
+    },
+    {
+      "id": "e24-q16",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Según el artículo 4.8, ¿cómo se efectúan los trabajos en emplazamientos con riesgo de incendio o explosión y los procesos con posible acumulación peligrosa de carga electrostática?",
+      "o": [
+        "Se prohíben, salvo autorización expresa del jefe de la planta",
+        "Se efectúan según el anexo III, como cualquier otro trabajo",
+        "Se efectúan con tensión, usando herramientas antichispa",
+        "Se efectúan según lo dispuesto en el anexo VI de este Real Decreto"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 4.8 remite ambos supuestos al anexo VI, sin perjuicio de lo dispuesto en los apartados anteriores del artículo 4.",
+      "src": "RD 614/2001, art. 4.8 y anexo VI"
+    },
+    {
+      "id": "e24-q17",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué es la guía técnica de este Real Decreto?",
+      "o": [
+        "Una guía técnica no vinculante del Instituto Nacional de Seguridad y Salud en el Trabajo",
+        "Una norma UNE de carácter voluntario publicada por la asociación AENOR en España",
+        "Una instrucción técnica complementaria del Reglamento de baja tensión vigente en España",
+        "Un reglamento de obligado cumplimiento aprobado por el Ministerio de Industria"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Disposición final primera: el INSST elabora y mantiene una guía técnica de carácter no vinculante.",
+      "src": "RD 614/2001, disposición final primera"
+    },
+    {
+      "id": "e24-q18",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué norma queda derogada?",
+      "o": [
+        "El artículo 4 del Reglamento de instalaciones eléctricas de alta tensión",
+        "El capítulo VI del título II de la Ordenanza General de Seguridad e Higiene en el Trabajo",
+        "La instrucción técnica complementaria ITC-BT-40 del Reglamento de baja tensión",
+        "El capítulo III del título I de la Ordenanza de trabajo en la construcción"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Disposición derogatoria única: quedan derogadas las disposiciones que se opongan y, expresamente, el capítulo VI del título II de la Ordenanza General de Seguridad e Higiene en el Trabajo, aprobada por Orden de 9 de marzo de 1971.",
+      "src": "RD 614/2001, disposición derogatoria única"
+    },
+    {
+      "id": "e24-q19",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Según el artículo 3.4, ¿qué normativa deben cumplir las instalaciones eléctricas de los lugares de trabajo, su uso y su mantenimiento?",
+      "o": [
+        "Las normas UNE de carácter voluntario, sin otra exigencia legal",
+        "La reglamentación electrotécnica, la normativa general de lugares de trabajo, equipos de trabajo y señalización, y la específica que les sea de aplicación",
+        "Únicamente las instrucciones del fabricante de cada equipo eléctrico",
+        "Las indicaciones de la compañía suministradora de energía"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3.4 exige cumplir la reglamentación electrotécnica, la normativa general de seguridad y salud sobre lugares de trabajo, equipos de trabajo y señalización, y cualquier otra normativa específica aplicable.",
+      "src": "RD 614/2001, art. 3.4"
+    },
+    {
+      "id": "e24-q20",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Según el artículo 1.3, ¿qué norma se aplica plenamente al ámbito de este Real Decreto?",
+      "o": [
+        "La Ley 21/1992, de 16 de julio, de Industria",
+        "El Real Decreto 39/1997, por el que se aprueba el Reglamento de los Servicios de Prevención",
+        "El Real Decreto 2060/2008, Reglamento de equipos a presión",
+        "Las normas UNE sobre instalaciones eléctricas, de carácter obligatorio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 1.3: las disposiciones del Real Decreto 39/1997, Reglamento de los Servicios de Prevención, se aplican plenamente al conjunto del ámbito, sin perjuicio de las disposiciones específicas de este Real Decreto.",
+      "src": "RD 614/2001, art. 1.3"
+    },
+    {
+      "id": "e24-q21",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "Al dejar una instalación sin tensión, ¿cuál es la cuarta de las cinco etapas del anexo II?",
+      "o": [
+        "Proteger elementos próximos en tensión",
+        "Poner a tierra y en cortocircuito",
+        "Verificar la ausencia de tensión",
+        "Bloquear los dispositivos de maniobra"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo II, apartado A.1, ordena: desconectar, prevenir realimentación, verificar la ausencia de tensión, poner a tierra y en cortocircuito, y proteger y señalizar.",
+      "src": "RD 614/2001, anexo II, apdo. A.1"
+    },
+    {
+      "id": "e24-q22",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Quién realiza las maniobras para dejar sin tensión una instalación de alta tensión?",
+      "o": [
+        "Trabajadores designados por el jefe de obra",
+        "Cualquier trabajador con formación básica",
+        "Trabajadores cualificados",
+        "Trabajadores autorizados con carácter general"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo II, apartado A, reserva estas maniobras a trabajadores autorizados y exige que sean cualificados cuando la instalación sea de alta tensión.",
+      "src": "RD 614/2001, anexo II, apdo. A"
+    },
+    {
+      "id": "e24-q23",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "En alta tensión, ¿cómo se verifica la ausencia de tensión?",
+      "o": [
+        "Comprobando el verificador antes y después de usarlo",
+        "Comprobando el verificador solo después de la verificación",
+        "Comprobando el verificador solo si se sospecha que está averiado",
+        "Comprobando el verificador solo antes de la verificación"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo II, apartado A.1.3, exige que en alta tensión se compruebe el buen funcionamiento de los dispositivos de verificación antes y después de verificar la ausencia de tensión.",
+      "src": "RD 614/2001, anexo II, apdo. A.1.3"
+    },
+    {
+      "id": "e24-q24",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cómo se conectan los equipos de puesta a tierra y cortocircuito?",
+      "o": [
+        "Primero a los elementos a poner a tierra y luego a la toma de tierra",
+        "Primero a la toma de tierra y luego a los elementos a poner a tierra",
+        "Solo a los elementos activos, sin conectar a la toma de tierra general",
+        "Solo a la toma de tierra, sin unir entre sí los conductores activos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo II, apartado A.1.4, ordena conectarlos primero a la toma de tierra y después a los elementos que se ponen a tierra, y que sean visibles desde la zona de trabajo.",
+      "src": "RD 614/2001, anexo II, apdo. A.1.4"
+    },
+    {
+      "id": "e24-q25",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Qué trabajadores realizan los trabajos en tensión?",
+      "o": [
+        "Trabajadores designados por el empresario, con un curso básico de formación",
+        "Trabajadores cualificados, según procedimiento previamente estudiado",
+        "Trabajadores con formación básica, si usan guantes aislantes",
+        "Trabajadores designados, con un año de experiencia en la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo III, apartado A.1, atribuye los trabajos en tensión a trabajadores cualificados, con procedimiento estudiado y, si su complejidad o novedad lo exige, ensayado sin tensión.",
+      "src": "RD 614/2001, anexo III, apdo. A.1"
+    },
+    {
+      "id": "e24-q26",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Cuándo se suspenden o prohíben los trabajos en tensión al aire libre?",
+      "o": [
+        "Con tormenta, lluvia o viento fuertes, nevadas o cualquier condición que dificulte la visibilidad o el manejo de herramientas",
+        "Con temperatura superior a treinta grados o humedad ambiental alta",
+        "Con viento moderado o cielo cubierto durante toda la jornada",
+        "Con lluvia débil, aunque la visibilidad y las herramientas no sufran"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo III, apartado A.6, manda suspender los trabajos al aire libre ante tormenta, lluvia o viento fuertes, nevadas o cualquier condición que dificulte la visibilidad o el manejo de herramientas.",
+      "src": "RD 614/2001, anexo III, apdo. A.6"
+    },
+    {
+      "id": "e24-q27",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "La autorización escrita a un trabajador cualificado para un tipo de trabajo en alta tensión se renueva cuando...",
+      "o": [
+        "cambia significativamente el procedimiento o deja de hacer ese trabajo más de tres años",
+        "cambia significativamente el procedimiento o deja de hacer ese trabajo más de dos años",
+        "cambia cualquier detalle del procedimiento o deja de hacer ese trabajo más de un mes",
+        "cambia significativamente el procedimiento o deja de hacer ese trabajo más de un año"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo III, apartado B.2 y B.3, exige autorización escrita del empresario y su renovación, tras nueva comprobación, cuando el procedimiento cambia significativamente o cuando el trabajador deja de hacer ese trabajo durante más de un año.",
+      "src": "RD 614/2001, anexo III, apdo. B.2 y B.3"
+    },
+    {
+      "id": "e24-q28",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "En un trabajo en tensión en alta tensión, ¿quién dirige y vigila el trabajo?",
+      "o": [
+        "El responsable de la instalación del titular, que fija las condiciones del trabajo",
+        "Un trabajador autorizado con más antigüedad en la empresa",
+        "Un jefe de trabajo, trabajador cualificado que asume la responsabilidad directa del trabajo",
+        "El técnico del servicio de prevención ajeno, presente en el lugar"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo III, apartado B.1, exige que el trabajo en alta tensión se efectúe bajo la dirección y vigilancia de un jefe de trabajo, trabajador cualificado que asume su responsabilidad directa. Si la zona es amplia, debe pedir la ayuda de otro cualificado.",
+      "src": "RD 614/2001, anexo III, apdo. B.1"
+    },
+    {
+      "id": "e24-q29",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "En trabajos en proximidad de elementos en tensión, ¿cuándo no se exige la vigilancia de un trabajador autorizado?",
+      "o": [
+        "Fuera de la zona de proximidad o en instalaciones de baja tensión",
+        "Dentro de la zona de peligro o en instalaciones de alta tensión",
+        "Dentro de la zona de proximidad si se usan pantallas aislantes",
+        "Fuera de la zona de peligro, siempre que sea baja o alta tensión"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo V, apartado A.2.2, exime de la vigilancia cuando los trabajos se realizan fuera de la zona de proximidad o en instalaciones de baja tensión.",
+      "src": "RD 614/2001, anexo V, apdo. A.2.2"
+    },
+    {
+      "id": "e24-q30",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "q": "¿Quién puede acceder a un centro de transformación?",
+      "o": [
+        "El personal de limpieza, siempre que la instalación esté sin tensión",
+        "Cualquier trabajador de la contrata con permiso del jefe de obra",
+        "Trabajadores autorizados, o personal bajo su vigilancia continuada e informado de los riesgos",
+        "Los trabajadores designados, tras un curso básico de la empresa"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo V, apartado B.1, restringe el acceso a recintos de servicio, como los centros de transformación, a trabajadores autorizados o a personal bajo su vigilancia continuada, previamente informado de los riesgos.",
+      "src": "RD 614/2001, anexo V, apdo. B.1"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e24-guia",
+      "title": "Especifico 24",
+      "d": "ESP",
+      "t": "Especifico 24",
+      "md": "El Real Decreto 614/2001 protege a los trabajadores frente al riesgo eléctrico.\nSe dicta de conformidad con la Ley 31/1995 de Prevención de Riesgos Laborales.\nEl empresario debe evitar el riesgo eléctrico o reducirlo al mínimo si no puede evitarlo.\nComo regla general se trabaja sin tensión. Las excepciones y condiciones están en los apartados 3 y 4 del artículo 4.\nEn trabajos en proximidad de elementos en tensión, la viabilidad la determina un trabajador autorizado en baja tensión o cualificado en alta tensión.\nEl empresario forma e informa sobre el riesgo eléctrico.\nSe consulta y participa a los trabajadores o sus representantes.\nEntra en vigor a los dos meses de su publicación en el BOE.\nDeroga el capítulo VI del título II de la Ordenanza General de Seguridad e Higiene en el Trabajo.\nPara dejar sin tensión se cumplen cinco etapas: desconectar, bloquear, verificar ausencia, poner a tierra y señalizar.\nLos trabajos en tensión los hacen trabajadores cualificados con procedimiento estudiado y autorización escrita en alta tensión.\nLas maniobras y mediciones son de trabajadores autorizados; en alta tensión, las mediciones, de cualificados.\nEn proximidad no se exige vigilancia fuera de la zona de proximidad o en baja tensión.\nEl acceso a recintos eléctricos queda restringido a autorizados o personal vigilado e informado."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Riesgo eléctrico",
+      "ans": "El empresario debe evitar el riesgo eléctrico o reducirlo al mínimo si no puede evitarlo.",
+      "trap": "No son solo descargas: incluye quemaduras y arcos eléctricos."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Sin tensión",
+      "ans": "El trabajo eléctrico con riesgo se hace sin tensión, salvo excepciones.",
+      "trap": "No se puede tocar todo con tensión."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Trabajador autorizado",
+      "ans": "En baja tensión decide la viabilidad; en alta tensión, el cualificado.",
+      "trap": "El autorizado no basta para alta tensión."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Formación",
+      "ans": "Formación e información sobre el riesgo eléctrico y medidas de prevención.",
+      "trap": "No basta con saber enchufar un aparato."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Entrada en vigor",
+      "ans": "A los dos meses de su publicación en el Boletín Oficial del Estado.",
+      "trap": "No es al día siguiente ni al año."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Cinco etapas",
+      "ans": "Desconectar, prevenir realimentación, verificar ausencia, poner a tierra y señalizar.",
+      "trap": "Poner a tierra no es lo primero."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 24",
+      "cue": "Autorización en alta tensión",
+      "ans": "Escrita; se renueva si cambia significativamente el procedimiento o tras más de un año sin hacerlo.",
+      "trap": "No basta la experiencia sin autorización escrita."
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "sources": {
+    "RD 524/2023, art. 12 y 14": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, art. 15, 16 y 19": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, art. 18 y 20": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, disposiciones finales": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "Orden INT/1068/2026": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)"
+    },
+    "RD 524/2023, art. 14.4": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, art. 12 y 17": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, disposición derogatoria única": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, anexo: catálogo de riesgos de protección civil": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, art. 14.1": {
+      "name": "Real Decreto 524/2023, de 20 de junio. Norma Básica de Protección Civil (BOE-A-2023-14679)"
+    },
+    "RD 524/2023, art. 18.1": {
+      "name": "RD 524/2023 (BOE-A-2023-14679)",
+      "apartado": "artículo 18.1"
+    },
+    "Orden INT/1068/2026, anexo II": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 2": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 2"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 3": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 3"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 4": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 4"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 5": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 5"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 6.1": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 6.1"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 6.2": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 6.2"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 7": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 7"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 8.3": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 8.3"
+    },
+    "Orden INT/1068/2026, anexo II, cap. 9": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "anexo II, capítulo 9"
+    },
+    "Orden INT/1068/2026, apdo. 2.2.2": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.2.2"
+    },
+    "Orden INT/1068/2026, apdo. 2.2.3": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.2.3, criterio c)"
+    },
+    "Orden INT/1068/2026, apdo. 2.3.2": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.3.2"
+    },
+    "Orden INT/1068/2026, apdo. 2.3.4": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.3.4, letra b)"
+    },
+    "Orden INT/1068/2026, apdo. 2.5.2": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.5.2"
+    },
+    "Orden INT/1068/2026, apdo. 2.6": {
+      "name": "Orden INT/1068/2026, de 7 de octubre. Directriz Básica de Planificación de autoprotección (BOE A-2026-21144)",
+      "apartado": "apartado 2.6"
+    },
+    "INSST NTP 361": {
+      "name": "INSST, NTP 361: «Planes de emergencia en lugares de pública concurrencia» — Fuente técnica (no normativa)"
+    }
+  },
+  "questions": [
+    {
+      "id": "e25-q01",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué es el Real Decreto 524/2023?",
+      "o": [
+        "Un reglamento técnico de ascensores, grúas y aparatos de elevación",
+        "Una ley de carreteras y seguridad vial del Estado",
+        "Un plan especial de incendios forestales de la comunidad",
+        "La Norma Básica de Protección Civil vigente en España"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Real Decreto 524/2023, de 20 de junio, aprueba la Norma Básica de Protección Civil.",
+      "src": "RD 524/2023, art. 12 y 14"
+    },
+    {
+      "id": "e25-q02",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cuándo entró en vigor?",
+      "o": [
+        "A los tres meses de su publicación en el Boletín Oficial del Estado",
+        "A los dos meses de su publicación en el Boletín Oficial del Estado (BOE)",
+        "Al día siguiente de su publicación en el Boletín Oficial del Estado",
+        "A los veinte días de su publicación en el Boletín Oficial del Estado"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Disposición final cuarta: entra en vigor a los veinte días de su publicación en el BOE.",
+      "src": "RD 524/2023, disposiciones finales"
+    },
+    {
+      "id": "e25-q03",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Quién hace el plan de autoprotección?",
+      "o": [
+        "El Estado, a través de la Dirección General de Protección Civil y Emergencias",
+        "El servicio de bomberos del municipio donde está la actividad",
+        "El titular de la actividad, centro, establecimiento o instalación",
+        "La comunidad autónoma, por medio de su consejería competente"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 12: los titulares establecen los planes de autoprotección con sus propios medios y recursos.",
+      "src": "RD 524/2023, art. 12 y 14"
+    },
+    {
+      "id": "e25-q04",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cuándo es obligatorio el plan de autoprotección?",
+      "o": [
+        "Cuando la actividad pueda ocasionar riesgos de protección civil",
+        "En verano, por el riesgo de incendios forestales en el entorno",
+        "Siempre, sea cual sea la actividad y el tamaño de la instalación",
+        "En las ciudades de más de 50.000 habitantes empadronados"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 12: planes para actividades, centros, establecimientos e instalaciones que puedan ocasionar riesgos de protección civil.",
+      "src": "RD 524/2023, art. 12 y 14"
+    },
+    {
+      "id": "e25-q05",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Quién aprueba el plan de autoprotección?",
+      "o": [
+        "El jefe del parque de bomberos que cubre la zona donde está la actividad",
+        "El órgano competente de la comunidad autónoma, sin intervención del titular en ningún caso",
+        "El titular de la actividad, que lo comunica a la Administración para registrarlo",
+        "El alcalde del municipio, que lo aprueba por decreto en el pleno municipal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 14.4: el titular lo aprueba y se comunica a la Administración competente para registro e integración.",
+      "src": "RD 524/2023, art. 14.4"
+    },
+    {
+      "id": "e25-q06",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Dónde se registra el plan de autoprotección?",
+      "o": [
+        "En un cuaderno foliado que guarda el titular en su despacho",
+        "En la notaría del municipio, mediante escritura pública de la entidad",
+        "En el registro mercantil de la provincia donde está la actividad",
+        "En el registro de planes de la Administración Pública competente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 15.4: los planes de autoprotección se registran en cada Administración, con carácter complementario.",
+      "src": "RD 524/2023, art. 15, 16 y 19"
+    },
+    {
+      "id": "e25-q07",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué incluye el plan de autoprotección?",
+      "o": [
+        "Un listado con los nombres y teléfonos del personal de la plantilla y de la empresa",
+        "Un plano de evacuación y un directorio de teléfonos de emergencia del centro",
+        "Un sistema de acciones y medios propios para prevenir riesgos y responder a emergencias",
+        "Un protocolo de primeros auxilios y de aviso a los servicios sanitarios públicos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Artículo 12: el plan protege personas y bienes y da respuesta adecuada a emergencias.",
+      "src": "RD 524/2023, art. 12 y 14"
+    },
+    {
+      "id": "e25-q08",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿En qué plan debe prever su integración un plan de autoprotección?",
+      "o": [
+        "No se integra: se aplica de forma autónoma en toda la comunidad autónoma",
+        "Sustituye al plan territorial, que queda derogado en su ámbito",
+        "En el plan de autoprotección de la administración local del municipio afectado",
+        "En el plan territorial o especial correspondiente a su ámbito territorial"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 17.e exige prever la integración en el plan territorial o especial correspondiente al ámbito del plan de autoprotección.",
+      "src": "RD 524/2023, art. 12 y 17"
+    },
+    {
+      "id": "e25-q09",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué busca la implantación y mantenimiento de los planes?",
+      "o": [
+        "Aprobar cada año el presupuesto estatal de emergencias",
+        "Asegurar la aplicación eficaz y la plena operatividad del plan",
+        "Delegar la dirección del plan en los servicios de intervención",
+        "Sustituir la evaluación de activaciones por auditorías externas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 16 define implantación y mantenimiento como acciones para la aplicación eficaz del plan y garantizar su plena operatividad.",
+      "src": "RD 524/2023, art. 15, 16 y 19"
+    },
+    {
+      "id": "e25-q10",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cómo se revisa el plan?",
+      "o": [
+        "Revisión periódica y memoria anual sobre su aplicación",
+        "Revisión únicamente cuando cambie el titular de la actividad",
+        "Revisión cada cien años, junto al plan territorial de la zona",
+        "Revisión solo si se produce un accidente con daños personales"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 19: revisión periódica y memoria anual de aplicación y funcionamiento del plan.",
+      "src": "RD 524/2023, art. 15, 16 y 19"
+    },
+    {
+      "id": "e25-q11",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué norma de autoprotección deroga expresamente el Real Decreto 524/2023?",
+      "o": [
+        "La Norma Básica de Autoprotección, aprobada por el Real Decreto 393/2007",
+        "El Reglamento de instalaciones de protección contra incendios de 2017",
+        "La Ley 2/1985, de 21 de enero, sobre Protección Civil y Emergencias",
+        "La Norma Básica de Protección Civil del Real Decreto 393/2007 y su anexo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La disposición derogatoria única 2.d derogó la Norma Básica de Autoprotección del RD 393/2007. La aplicación transitoria cesó con la publicación del acuerdo que la sustituye (apartado cuarto del Acuerdo publicado por la Orden INT/1068/2026).",
+      "src": "RD 524/2023, disposición derogatoria única"
+    },
+    {
+      "id": "e25-q12",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué acuerdo publica la Orden INT/1068/2026?",
+      "o": [
+        "El del Consejo Nacional de Protección Civil de 29 de julio de 2026 que aprueba la Directriz",
+        "El que aprueba una guía de la Unión Europea sobre planes de autoprotección",
+        "El del Consejo de Ministros de 6 de octubre de 2026 que aprueba la Directriz Básica de Planificación de Autoprotección",
+        "El que modifica el Código Técnico de la Edificación en materia de evacuación"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La Orden INT/1068/2026, de 7 de octubre, publica ese Acuerdo del Consejo de Ministros, adoptado el día 6. El BOE lo publicó el 10 de octubre de 2026 y el Acuerdo produjo efectos al día siguiente.",
+      "src": "Orden INT/1068/2026"
+    },
+    {
+      "id": "e25-q13",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué regula el anexo I de la Directriz?",
+      "o": [
+        "La composición y funciones de los comités de autoprotección",
+        "El contenido mínimo del plan y su formato de presentación",
+        "Las normas de señalización, los planos y las fichas de actuación",
+        "El catálogo de actividades que pueden dar origen a situaciones de emergencia"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Anexo I de la Directriz Básica: catálogo de actividades.",
+      "src": "Orden INT/1068/2026"
+    },
+    {
+      "id": "e25-q14",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué regula el anexo II de la Directriz?",
+      "o": [
+        "El catálogo de actividades y sus titulares responsables",
+        "El contenido mínimo del Plan de Autoprotección",
+        "El régimen de sanciones y las infracciones de la norma",
+        "La estructura orgánica del órgano competente en la materia"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anexo II de la Directriz Básica: contenido mínimo del Plan de Autoprotección.",
+      "src": "Orden INT/1068/2026"
+    },
+    {
+      "id": "e25-q15",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué pasa con una activación en situación operativa 2 o 3?",
+      "o": [
+        "Evaluación específica de cada activación y de sus consecuencias",
+        "Se solicita la intervención de la Unidad Militar de Emergencias",
+        "Se aplica el protocolo de emergencia sin evaluación posterior",
+        "Se elabora un informe anual sin esperar al cierre de la emergencia"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Artículo 18.2: las activaciones en situaciones operativas 2 y 3 dan lugar a evaluación específica.",
+      "src": "RD 524/2023, art. 18 y 20"
+    },
+    {
+      "id": "e25-q16",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué trío de riesgos incluye el anexo de la Norma Básica de Protección Civil?",
+      "o": [
+        "Inundaciones, terremotos e incendios forestales",
+        "Guerra, terrorismo y emergencias nucleares en el territorio",
+        "Inundaciones, sequías y heladas en el medio rural y urbano",
+        "Accidentes aéreos, marítimos y ferroviarios en el transporte"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Anexo de la Norma Básica: catálogo de riesgos de protección civil (inundaciones, terremotos, incendios forestales, entre otros).",
+      "src": "RD 524/2023, anexo: catálogo de riesgos de protección civil"
+    },
+    {
+      "id": "e25-q17",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Quién aprueba los planes estatales?",
+      "o": [
+        "El órgano competente de la comunidad autónoma afectada",
+        "El Consejo de Ministros, a propuesta del Ministerio del Interior",
+        "El alcalde del municipio afectado, por acuerdo de su pleno",
+        "El titular de la actividad, mediante declaración responsable ante el órgano"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 14.1 prevé su aprobación por Acuerdo del Consejo de Ministros, a propuesta de la persona titular de Interior y previo informe del Consejo Nacional de Protección Civil.",
+      "src": "RD 524/2023, art. 14.1"
+    },
+    {
+      "id": "e25-q18",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cómo se dirigen las actuaciones operativas?",
+      "o": [
+        "Cada uno por su lado, según el plan de cada administración",
+        "Por el principio de dirección única del órgano competente",
+        "Por el principio de cooperación entre administraciones",
+        "Por el que llegue primero al lugar de la emergencia"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Artículo 20: las actuaciones operativas se rigen por el principio de dirección única.",
+      "src": "RD 524/2023, art. 18 y 20"
+    },
+    {
+      "id": "e25-q19",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿En qué se basa la evaluación de los planes?",
+      "o": [
+        "En la antigüedad del plan y en su fecha de aprobación inicial por el pleno",
+        "En el análisis crítico de las activaciones y el estado de la técnica",
+        "En el coste económico del plan y de sus medios materiales",
+        "En el número de habitantes del municipio donde se aplica"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Artículo 18.1: evaluación basada en activaciones y conocimiento y estado de la técnica.",
+      "src": "RD 524/2023, art. 18.1"
+    },
+    {
+      "id": "e25-q20",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué lleva el plan además de la revisión?",
+      "o": [
+        "Un inventario de los medios materiales adscritos al plan",
+        "Un listado de las empresas colaboradoras en emergencias",
+        "Un resumen de las sanciones impuestas durante el año",
+        "Una memoria anual sobre su aplicación y funcionamiento"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Artículo 19: memoria anual sobre aplicación y funcionamiento del plan.",
+      "src": "RD 524/2023, art. 15, 16 y 19"
+    },
+    {
+      "id": "e25-q21",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "Según el anexo II de la Directriz, ¿qué estructura mínima tiene el documento del plan?",
+      "o": [
+        "Diez capítulos y cuatro anexos: riesgos, medios, planos y registro",
+        "Ocho capítulos y tres anexos: memoria, directorio y fichas de actuación",
+        "Nueve capítulos y tres anexos: directorio, fichas de actuación y planos",
+        "Siete capítulos y dos anexos: directorio de medios y planos de plantas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo II fija nueve capítulos y tres anexos: directorio de comunicación, fichas de actuación y planos.",
+      "src": "Orden INT/1068/2026, anexo II"
+    },
+    {
+      "id": "e25-q22",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿En qué capítulo se describe la actividad, el edificio y su entorno, con plano de situación y planos de plantas?",
+      "o": [
+        "En el capítulo 3, dedicado al inventario y análisis de riesgos",
+        "En el capítulo 4, dedicado a las medidas y medios disponibles",
+        "En el capítulo 1, dedicado a los titulares y al emplazamiento",
+        "En el capítulo 2, dedicado a la actividad y al medio físico"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El capítulo 2 describe la actividad, el centro, la plantilla, el entorno y los accesos, con plano de situación y planos de plantas.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 2"
+    },
+    {
+      "id": "e25-q23",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué comprende el capítulo 3 del plan?",
+      "o": [
+        "El mantenimiento preventivo y el registro de las inspecciones periódicas",
+        "Los riesgos propios y externos y las personas que pueden verse afectadas",
+        "Los medios humanos y materiales y los planos de evacuación",
+        "La formación del personal y la información a los usuarios"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El capítulo 3 inventaría los elementos de riesgo y analiza los riesgos propios y externos, incluida la tipología de personas expuestas.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 3"
+    },
+    {
+      "id": "e25-q24",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "Además de los planos de ubicación de los medios, ¿qué planos exige el capítulo 4?",
+      "o": [
+        "Los de secciones y alzados del conjunto del edificio",
+        "Los de recorridos de evacuación y áreas de confinamiento",
+        "Los de detalle de las instalaciones y de los equipos de bombeo",
+        "Los de estructura y resistencia al fuego de las plantas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El capítulo 4 exige planos de ubicación de medios conforme a norma UNE, de recorridos de evacuación y áreas de confinamiento y de compartimentación.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 4"
+    },
+    {
+      "id": "e25-q25",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué recoge el capítulo 5 del plan?",
+      "o": [
+        "La clasificación de las emergencias y los mecanismos de alarma",
+        "El inventario de medios y los planos de compartimentación",
+        "El programa de formación del personal y la sustitución de medios y recursos",
+        "El mantenimiento preventivo y el registro de inspecciones de seguridad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El capítulo 5 describe el mantenimiento preventivo de las instalaciones de riesgo y de los equipos de protección, con el registro de inspecciones.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 5"
+    },
+    {
+      "id": "e25-q26",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cómo clasifica el anexo II las emergencias que debe prever el plan?",
+      "o": [
+        "Por el tipo de riesgo, por la gravedad y por la ocupación y los medios",
+        "Por la titularidad, por el aforo autorizado y por la superficie útil",
+        "Por el sector de actividad, por la provincia y por el tipo de seguro",
+        "Por el turno de trabajo, por la planta afectada y por la antigüedad del plan"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El capítulo 6.1 pide clasificar las emergencias en función del tipo de riesgo, de la gravedad y de la ocupación y los medios humanos.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 6.1"
+    },
+    {
+      "id": "e25-q27",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué debe identificar el apartado de mecanismos de alarma?",
+      "o": [
+        "Cuántos extintores hay instalados y dónde se encuentran las bocas de incendio",
+        "Quién da los avisos y cuál es el centro de coordinación de emergencias",
+        "Quién redacta el plan y cuándo se revisa la documentación",
+        "Qué empresas colaboran y cuánto cuesta su intervención anual"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El capítulo 6.2 pide identificar a la persona que dará los avisos y el centro de coordinación de atención de emergencias.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 6.2"
+    },
+    {
+      "id": "e25-q28",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué regula el capítulo 7 del plan?",
+      "o": [
+        "La integración del plan en otros instrumentos de ámbito superior",
+        "La identificación del titular y del técnico que lo redacta",
+        "La implantación del plan y la formación de todo el personal del centro",
+        "El mantenimiento de los equipos y las revisiones periódicas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El capítulo 7 recoge la notificación de la emergencia, la coordinación entre direcciones y la colaboración con el sistema público.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 7"
+    },
+    {
+      "id": "e25-q29",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué formación específica exige el capítulo 8?",
+      "o": [
+        "La relativa al uso de extintores y mangueras por parte de todo el personal",
+        "La necesaria para tramitar las licencias y permisos de actividad",
+        "La dirigida a atender a personas de alta vulnerabilidad en la emergencia",
+        "La destinada al manejo del sistema de climatización del edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El capítulo 8.3 pide formación específica de los intervinientes sobre actuaciones operativas dirigidas a personas de alta vulnerabilidad.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 8.3"
+    },
+    {
+      "id": "e25-q30",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Qué contiene el capítulo 9 del plan?",
+      "o": [
+        "El programa de mantenimiento de la eficacia y actualización del plan",
+        "La estructura orgánica de la Dirección General de Protección Civil",
+        "El catálogo de actividades del anexo I y sus umbrales de aplicación en cada caso",
+        "El régimen de infracciones y sanciones aplicable a los titulares"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El capítulo 9 programa el reciclaje formativo, los simulacros, la sustitución de medios, la revisión documental y las auditorías.",
+      "src": "Orden INT/1068/2026, anexo II, cap. 9"
+    },
+    {
+      "id": "e25-q31",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Quién debe redactar y firmar el plan según los criterios de elaboración?",
+      "o": [
+        "El titular por sí solo, sin intervención de ningún otro técnico",
+        "El jefe del servicio de bomberos y el alcalde de la localidad",
+        "Un funcionario de la comunidad autónoma junto con el delegado del gobierno",
+        "Un técnico capacitado, con la suscripción del titular de la actividad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 2.2.3.c exige que lo redacte y firme un técnico capacitado y que lo suscriba el titular o su representante.",
+      "src": "Orden INT/1068/2026, apdo. 2.2.3"
+    },
+    {
+      "id": "e25-q32",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Con qué periodicidad mínima hay que hacer simulacros?",
+      "o": [
+        "Al menos una vez al año, evaluando sus resultados",
+        "Solo cuando se produzca una emergencia real en el centro",
+        "Al menos una vez cada dos años, con informe previo",
+        "Al menos una vez cada cuatro años, junto a la auditoría"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 2.5.2 fija la periodicidad del propio plan y, en todo caso, al menos un simulacro al año con evaluación de resultados.",
+      "src": "Orden INT/1068/2026, apdo. 2.5.2"
+    },
+    {
+      "id": "e25-q33",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Cuánto tiempo puede pasar como máximo entre revisiones del plan?",
+      "o": [
+        "Diez años, salvo que la normativa sectorial exija menos",
+        "Cuatro años, salvo que la normativa sectorial exija menos",
+        "Cinco años, salvo que la normativa sectorial exija menos",
+        "Dos años, salvo que la normativa sectorial exija menos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 2.6 da al plan vigencia indeterminada, pero obliga a revisarlo al menos cada cinco años, o antes si la norma sectorial lo pide.",
+      "src": "Orden INT/1068/2026, apdo. 2.6"
+    },
+    {
+      "id": "e25-q34",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿Quién establece el Registro Estatal de Planes de Autoprotección?",
+      "o": [
+        "El Consejo Nacional de Protección Civil, en su pleno anual",
+        "La unidad de protección civil de cada delegación del gobierno",
+        "La Dirección General de Protección Civil y Emergencias",
+        "El ayuntamiento donde se ubica cada establecimiento"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 2.3.4.b atribuye a la Dirección General de Protección Civil y Emergencias el establecimiento del Registro Estatal, sin perjuicio de otros registros.",
+      "src": "Orden INT/1068/2026, apdo. 2.3.4"
+    },
+    {
+      "id": "e25-q35",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "¿A quién corresponde designar a los directores del plan de autoprotección y del plan de actuación?",
+      "o": [
+        "Al órgano de protección civil de la comunidad autónoma correspondiente",
+        "Al técnico que redacta el plan, al inicio de su trabajo",
+        "Al titular de la actividad, dentro de su propia organización",
+        "Al jefe del parque de bomberos que cubre la zona"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 2.3.2: el titular designa al Director del Plan de Autoprotección y al Director del Plan de Actuación ante Emergencias.",
+      "src": "Orden INT/1068/2026, apdo. 2.3.2"
+    },
+    {
+      "id": "e25-q36",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "q": "En la práctica habitual de los planes, ¿qué hace el jefe de intervención?",
+      "o": [
+        "Convoca al pleno municipal y aprueba el presupuesto anual de la emergencia local",
+        "Dirige a los equipos en el lugar del siniestro e informa al jefe de emergencia",
+        "Atiende a los heridos y decide su traslado a los hospitales",
+        "Redacta el plan y lo presenta en el registro de la administración"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La NTP describe al jefe de intervención como quien dirige las operaciones de extinción en el lugar y mantiene informado al jefe de emergencia; es fuente técnica, no norma.",
+      "src": "INSST NTP 361"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e25-guia",
+      "title": "Especifico 25",
+      "d": "ESP",
+      "t": "Especifico 25",
+      "md": "El Real Decreto 524/2023, de 20 de junio, aprueba la Norma Básica de Protección Civil.\nEntra en vigor a los veinte días de su publicación en el BOE.\nEl titular de la actividad hace el plan de autoprotección si hay riesgos de protección civil.\nEl titular lo aprueba y se comunica a la Administración para su registro.\nEl plan se integra con el sistema público de protección civil.\nIncluye formación y ejercicios y simulacros.\nSe revisa periódicamente y se escribe una memoria anual.\nDeroga la Norma Básica de Autoprotección (RD 393/2007), que siguió aplicándose transitoriamente hasta publicarse el nuevo Acuerdo el 10 de octubre de 2026.\nLa Orden INT/1068/2026 publica el Acuerdo del Consejo de Ministros que aprueba la Directriz Básica de Planificación de Autoprotección.\nSu anexo I es el catálogo de actividades y su anexo II el contenido mínimo del plan.\nEl plan completo se recoge en un documento único ordenado según el anexo II.\nEmpieza identificando al titular, al emplazamiento y al técnico que lo redacta.\nEl capítulo 2 describe la actividad, el edificio, la plantilla, el entorno y los accesos.\nEl capítulo 3 inventaría los elementos de riesgo y evalúa los riesgos propios y externos.\nEl capítulo 4 reúne los medios humanos y materiales y los planos de evacuación y confinamiento.\nEl capítulo 5 programa el mantenimiento, y el 9 el mantenimiento de la eficacia y la actualización.\nEl capítulo 6 fija alarma, evacuación, confinamiento y primeras ayudas y asigna funciones a los equipos.\nEl capítulo 7 integra el plan en el territorial; el 8 forma e informa; cierra con directorio, fichas y planos."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Autoprotección",
+      "ans": "El titular de la actividad hace el plan con sus propios medios.",
+      "trap": "No lo hace el Estado por él."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Aprobación",
+      "ans": "Lo aprueba el titular y se comunica a la Administración para registro.",
+      "trap": "No lo aprueba cualquier persona cualquier día."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Directriz",
+      "ans": "Orden INT/1068/2026, efectos desde el 11 de octubre de 2026.",
+      "trap": "No es una norma del año 2000."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Anexo II",
+      "ans": "Contenido mínimo del Plan de Autoprotección.",
+      "trap": "No es el catálogo de actividades: ese es el anexo I."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Revisión",
+      "ans": "Revisión periódica y memoria anual.",
+      "trap": "No es solo cuando hay una emergencia."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Estructura",
+      "ans": "Nueve capítulos y tres anexos: directorio, fichas y planos.",
+      "trap": "No es un índice libre: sigue el anexo II."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Simulacros",
+      "ans": "Al menos uno al año, con evaluación de resultados.",
+      "trap": "No basta con uno al implantar el plan."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 25",
+      "cue": "Cinco años",
+      "ans": "Plazo máximo de revisión del plan, salvo norma sectorial menor.",
+      "trap": "No es la vigencia: la vigencia es indeterminada."
+    }
+  ]
+}

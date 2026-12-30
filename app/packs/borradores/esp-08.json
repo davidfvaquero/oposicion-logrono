@@ -1,0 +1,676 @@
+{
+  "sources": {
+    "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas": {
+      "name": "Real Decreto 2032/2009, de 30 de diciembre, por el que se establecen las unidades legales de medida (BOE-A-2010-927)",
+      "apartado": "Anexo, unidades SI derivadas con nombres especiales"
+    },
+    "REBT, ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.9"
+    },
+    "REBT, ITC-BT-18, apartado 3.3 Bornes de puesta a tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 3.3"
+    },
+    "REBT, ITC-BT-18, apartado 9 Resistencia de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 9"
+    },
+    "REBT, ITC-BT-18, apartado 12 Revisión de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 12"
+    },
+    "REBT, ITC-BT-01, terminología (alta sensibilidad)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-01, Terminología"
+    },
+    "Guía técnica de aplicación Anexo 4, verificación por examen": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 1, verificación por examen"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de la puesta a tierra con telurómetro": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.2, medida de la resistencia de puesta a tierra"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de la resistencia de aislamiento": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.3, medida de la resistencia de aislamiento"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 3.3 Bornes de puesta a tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 3.3 Bornes de puesta a tierra"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 12 Revisión de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 12 Revisión de las tomas de tierra"
+    },
+    "REBT (RD 842/2002), ITC-BT-18, apartado 9 Resistencia de las tomas de tierra": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-18, 9 Resistencia de las tomas de tierra"
+    },
+    "REBT (RD 842/2002), ITC-BT-01, apartado terminología (alta sensibilidad)": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-01, terminología (alta sensibilidad)"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de la continuidad de los conductores de protección": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.1, continuidad de los conductores de protección"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de la impedancia de bucle": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.7, medida de la impedancia de bucle"
+    },
+    "Guía técnica de aplicación Anexo 4, tiempos de interrupción en esquemas TN": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.7, tiempos de interrupción (tabla 2)"
+    },
+    "Guía técnica de aplicación Anexo 4, comprobación de los interruptores diferenciales": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.8, comprobación de los interruptores diferenciales"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de corrientes de fuga": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.6, medida de corrientes de fuga"
+    },
+    "Guía técnica de aplicación Anexo 4, medida de la tensión de contacto": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.8, medida de la tensión de contacto"
+    },
+    "Guía técnica de aplicación Anexo 4, comprobación de la secuencia de fases": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.9, comprobación de la secuencia de fases"
+    },
+    "Guía técnica de aplicación Anexo 4, resistencia de aislamiento de suelos y paredes": {
+      "name": "Guía técnica de aplicación, Anexo 4: verificación de las instalaciones eléctricas (Ministerio de Industria, GUÍA-BT-ANEXO 4); fuente técnica (no normativa)",
+      "apartado": "Apartado 2.4, resistencia de aislamiento de suelos y paredes"
+    },
+    "REBT (RD 842/2002), ITC-BT-24, apartado 4.1.1 tabla 1": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-24, 4.1.1 tabla 1"
+    },
+    "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Rigidez dieléctrica": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-19, 2.9 Rigidez dieléctrica"
+    },
+    "REBT (RD 842/2002), ITC-BT-24, apartado 4.3 Locales o emplazamientos no conductores": {
+      "name": "Reglamento electrotécnico para baja tensión (RD 842/2002) e instrucciones técnicas complementarias",
+      "apartado": "ITC-BT-24, 4.3 Protección en locales o emplazamientos no conductores"
+    }
+  },
+  "questions": [
+    {
+      "id": "e08-q01",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad del Sistema Internacional se mide la tensión eléctrica o diferencia de potencial?",
+      "o": [
+        "amperio (A)",
+        "ohmio (Ω)",
+        "vatio (W)",
+        "voltio (V)"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RD 2032/2009, anexo: la diferencia de potencial eléctrico (tensión) se mide en voltios (V).",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q02",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Para medir la resistencia de aislamiento de una instalación con el megóhmetro, ¿en qué estado debe estar la instalación?",
+      "o": [
+        "solo con la fase conectada al cuadro",
+        "sin tensión, desconectada de su fuente de alimentación habitual",
+        "con tensión y con la carga conectada",
+        "en marcha y a plena carga"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Guía Anexo 4, apartado 2.3: las medidas de aislamiento se efectúan en circuitos sin tensión, desconectados de su fuente de alimentación habitual.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la resistencia de aislamiento"
+    },
+    {
+      "id": "e08-q03",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué mide el megóhmetro?",
+      "o": [
+        "la impedancia de las líneas de alimentación",
+        "la corriente de fuga, en amperios",
+        "la resistencia de puesta a tierra, en ohmios",
+        "la resistencia de aislamiento, en megaohmios"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-19, 2.9: el aislamiento se mide con un generador de corriente continua (megóhmetro) y los mínimos se expresan en MΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e08-q04",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué mide el telurómetro?",
+      "o": [
+        "la resistencia de aislamiento de los cables del cuadro",
+        "la corriente de fuga de los diferenciales",
+        "la resistencia de puesta a tierra de los electrodos",
+        "la impedancia de las líneas de alimentación"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Guía Anexo 4, apartado 2.2: el telurómetro mide la resistencia de puesta a tierra del electrodo.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la puesta a tierra con telurómetro"
+    },
+    {
+      "id": "e08-q05",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué tensión de ensayo en corriente continua indica la tabla 3 de la ITC-BT-19 hasta 500 V, fuera de los casos MBTS y MBTP?",
+      "o": [
+        "500 V",
+        "250 V",
+        "380 V",
+        "1000 V"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-19, 2.9, tabla 3: 500 V en continua y mínimo de 0,5 MΩ para esta fila; MBTS y MBTP tienen una fila propia.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e08-q06",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Cuál es la resistencia de aislamiento mínima de una instalación MBTS o MBTP?",
+      "o": [
+        "0,25 MΩ",
+        "0,1 MΩ",
+        "0,5 MΩ",
+        "1 MΩ"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-19, 2.9, tabla 3: MBTS y MBTP se ensayan a 250 V en corriente continua con un mínimo de 0,25 MΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e08-q07",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué resistencia de aislamiento mínima exige la ITC-BT-19 a una instalación de más de 500 V?",
+      "o": [
+        "0,25 MΩ",
+        "5 MΩ",
+        "1 MΩ",
+        "0,5 MΩ"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ITC-BT-19, 2.9, tabla 3: más de 500 V, ensayo a 1000 V en corriente continua y mínimo de 1 MΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e08-q08",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la ITC-BT-19, ¿hasta qué longitud de canalizaciones valen los valores mínimos de aislamiento sin fraccionar la instalación?",
+      "o": [
+        "50 metros",
+        "100 metros",
+        "250 metros",
+        "500 metros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-19, 2.9: los valores se aplican hasta 100 m de longitud total de canalizaciones. Por encima, se fracciona en tramos de unos 100 m si es posible; si no, se admite un mínimo inversamente proporcional a la longitud en hectómetros.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Resistencia de aislamiento (tabla 3)"
+    },
+    {
+      "id": "e08-q09",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según el método de tres electrodos descrito en la Guía-BT, Anexo 4, ¿a qué frecuencia inyecta corriente el telurómetro?",
+      "o": [
+        "en corriente continua",
+        "a 50 Hz exactamente",
+        "a una frecuencia superior a 50 Hz",
+        "a una frecuencia inferior a 50 Hz"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Guía Anexo 4, apartado 2.2: el telurómetro inyecta una corriente alterna conocida, a una frecuencia superior a 50 Hz, y mide la caída de tensión.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la puesta a tierra con telurómetro"
+    },
+    {
+      "id": "e08-q10",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "En la medición por tres electrodos descrita por la Guía-BT, Anexo 4, ¿en qué estado debe estar el electrodo de tierra que se mide?",
+      "o": [
+        "conectado a la red",
+        "desconectado de los conductores de puesta a tierra",
+        "mojado con agua del grifo",
+        "conectado al neutro"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Guía Anexo 4, apartado 2.2: durante la medida, el electrodo debe estar desconectado de los conductores de puesta a tierra.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la puesta a tierra con telurómetro"
+    },
+    {
+      "id": "e08-q11",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la Guía-BT, Anexo 4, ¿cuál es la distancia mínima inicial de la sonda S al electrodo en el método de tres electrodos?",
+      "o": [
+        "5 metros",
+        "20 metros",
+        "50 metros",
+        "2 metros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anexo 4, §2.2: al menos 20 m de S a cada uno de los otros dos electrodos. Se aumenta la separación si al desplazar la sonda cambia la lectura.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la puesta a tierra con telurómetro"
+    },
+    {
+      "id": "e08-q12",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Dónde debe preverse el dispositivo que permite medir la resistencia de la toma de tierra?",
+      "o": [
+        "dentro del contador de energía",
+        "sobre los conductores de tierra, en lugar accesible",
+        "a 1 m bajo el suelo",
+        "en el cuadro de la vivienda, junto al ICP"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-18, 3.3: sobre los conductores de tierra y en lugar accesible, desmontable con útil y con continuidad eléctrica.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 3.3 Bornes de puesta a tierra"
+    },
+    {
+      "id": "e08-q13",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Con qué periodicidad mínima debe medirse la resistencia de la toma de tierra?",
+      "o": [
+        "cada 2 años",
+        "al menos una vez al año, en la época más seca",
+        "cada 10 años",
+        "cada 5 años"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-18, 12: personal técnicamente competente la comprueba al menos anualmente, en la época en que el terreno está más seco.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 12 Revisión de las tomas de tierra"
+    },
+    {
+      "id": "e08-q14",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué tensión de contacto máxima admite la ITC-BT-18 en un local o emplazamiento conductor?",
+      "o": [
+        "50 V",
+        "12 V",
+        "220 V",
+        "24 V"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-18, 9: 24 V en local o emplazamiento conductor y 50 V en los demás casos.",
+      "src": "REBT (RD 842/2002), ITC-BT-18, apartado 9 Resistencia de las tomas de tierra"
+    },
+    {
+      "id": "e08-q15",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la ITC-BT-01, ¿cuándo se considera de alta sensibilidad un interruptor diferencial?",
+      "o": [
+        "cuando su sensibilidad es de 500 mA",
+        "cuando su sensibilidad es igual o inferior a 30 mA",
+        "cuando su sensibilidad es superior a 30 mA",
+        "solo a partir de 300 mA"
+      ],
+      "a": [
+        1
+      ],
+      "e": "ITC-BT-01: se consideran de alta sensibilidad los interruptores diferenciales cuya sensibilidad es igual o inferior a 30 mA.",
+      "src": "REBT (RD 842/2002), ITC-BT-01, apartado terminología (alta sensibilidad)"
+    },
+    {
+      "id": "e08-q16",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad del Sistema Internacional se mide la resistencia eléctrica?",
+      "o": [
+        "voltio",
+        "henrio",
+        "ohmio",
+        "siemens"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RD 2032/2009, anexo: resistencia eléctrica, ohmio (Ω), igual a V/A.",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q17",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad del Sistema Internacional se mide la potencia eléctrica?",
+      "o": [
+        "julio",
+        "hercio",
+        "lux",
+        "vatio"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RD 2032/2009, anexo: potencia, vatio (W), igual a julio por segundo (J/s).",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q18",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad del Sistema Internacional se mide la energía, el trabajo o la cantidad de calor?",
+      "o": [
+        "culombio",
+        "voltio",
+        "julio",
+        "vatio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RD 2032/2009, anexo: energía, trabajo y cantidad de calor, julio (J).",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q19",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad del Sistema Internacional se mide la frecuencia?",
+      "o": [
+        "hercio",
+        "lux",
+        "culombio",
+        "faradio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RD 2032/2009, anexo: frecuencia, hercio (Hz), igual a s⁻¹.",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q20",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿En qué unidad se expresa la iluminancia en el Sistema Internacional?",
+      "o": [
+        "becquerel",
+        "candela",
+        "lumen",
+        "lux"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RD 2032/2009, anexo: iluminancia, lux (lx), igual a lumen por metro cuadrado.",
+      "src": "RD 2032/2009, unidades legales de medida, anexo: unidades SI derivadas"
+    },
+    {
+      "id": "e08-q21",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "¿Qué fase de la verificación de una instalación se hace sin efectuar medidas?",
+      "o": [
+        "verificación por examen",
+        "verificación mediante medidas eléctricas",
+        "medida con telurómetro",
+        "ensayo con tensión de red"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Guía Anexo 4, apartado 1: la verificación por examen no requiere medidas, precede a los ensayos y normalmente se realiza con la instalación sin tensión.",
+      "src": "Guía técnica de aplicación Anexo 4, verificación por examen"
+    },
+    {
+      "id": "e08-q22",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio (Anexo 4), ¿qué corriente aplica el ohmímetro al medir la continuidad de un conductor de protección?",
+      "o": [
+        "unos 20 mA de continua sin cambio de polaridad",
+        "unos 200 mA de continua con cambio de polaridad",
+        "unos 2 A de alterna a la frecuencia de red",
+        "unos 500 mA de alterna rectificada en media onda"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Guía Anexo 4, 2.1: ohmímetro de unos 200 mA continuos, con cambio de polaridad y fuente de 4 a 24 V, sobre circuitos sin tensión.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la continuidad de los conductores de protección"
+    },
+    {
+      "id": "e08-q23",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio (Anexo 4), ¿qué magnitudes divide el medidor para obtener la impedancia de bucle?",
+      "o": [
+        "La caída de tensión entre la intensidad de carga conocida",
+        "La tensión nominal entre la resistencia de aislamiento",
+        "La corriente diferencial asignada entre la tensión de contacto",
+        "La tensión de ensayo entre la intensidad de fuga permanente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Guía Anexo 4, 2.7: el medidor provoca una breve carga conocida y divide la caída de tensión por la intensidad de carga.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la impedancia de bucle"
+    },
+    {
+      "id": "e08-q24",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la tabla 1 de la ITC-BT-24 para esquema TN, ¿qué tiempo máximo de interrupción corresponde a U0 de 230 V?",
+      "o": [
+        "0,4 s",
+        "0,1 s",
+        "0,8 s",
+        "0,2 s"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-24, 4.1.1, tabla 1: 0,4 s a 230 V; la norma UNE citada prevé condiciones especiales para tiempos mayores.",
+      "src": "REBT (RD 842/2002), ITC-BT-24, apartado 4.1.1 tabla 1"
+    },
+    {
+      "id": "e08-q25",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio (Anexo 4), al ensayar un diferencial de tipo general con una vez su intensidad residual asignada, ¿qué límite de tiempo de disparo indica?",
+      "o": [
+        "150 ms",
+        "500 ms",
+        "40 ms",
+        "menos de 200 ms"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Guía Anexo 4, 2.8: para un diferencial de tipo general, con una vez la intensidad asignada indica menos de 200 ms; los selectivos S tienen otros límites.",
+      "src": "Guía técnica de aplicación Anexo 4, comprobación de los interruptores diferenciales"
+    },
+    {
+      "id": "e08-q26",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la ITC-BT-19, ¿en qué instalaciones no se realiza el ensayo de rigidez dieléctrica descrito en su apartado 2.9?",
+      "o": [
+        "En locales que presenten riesgo de incendio o explosión",
+        "En cualquier vivienda con electrificación básica",
+        "En toda instalación protegida por interruptor diferencial",
+        "En cualquier instalación con canalizaciones de más de 100 metros"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ITC-BT-19, 2.9: el ensayo de rigidez dieléctrica no se realiza en instalaciones correspondientes a locales con riesgo de incendio o explosión.",
+      "src": "REBT (RD 842/2002), ITC-BT-19, apartado 2.9 Rigidez dieléctrica"
+    },
+    {
+      "id": "e08-q27",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio, ¿cómo se coloca la pinza para medir la corriente de fuga de un circuito monofásico con neutro?",
+      "o": [
+        "Abrazando fase, neutro y conductor de protección a la vez",
+        "Abrazando el neutro y el conductor de protección, sin fase",
+        "Abrazando a la vez la fase y el neutro del circuito",
+        "Abrazando fase y conductor de protección, sin el neutro"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Guía Anexo 4, 2.6: la pinza abraza fase y neutro y mide su suma vectorial; si no es cero, hay fuga. Sensibilidad mínima, 1 mA.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de corrientes de fuga"
+    },
+    {
+      "id": "e08-q28",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio, ¿cómo calcula el medidor la tensión de contacto a partir de la impedancia de bucle?",
+      "o": [
+        "multiplicando la impedancia por la intensidad asignada del diferencial",
+        "dividiendo la tensión de red entre la intensidad del diferencial",
+        "dividiendo la impedancia de bucle entre la tensión nominal",
+        "multiplicando la resistencia de tierra por la corriente de fuga"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Guía Anexo 4, 2.8.a: Uc = Zs · Ia, siendo Ia la intensidad diferencial asignada programada en el medidor; la guía considera el resultado conservador.",
+      "src": "Guía técnica de aplicación Anexo 4, medida de la tensión de contacto"
+    },
+    {
+      "id": "e08-q29",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la guía técnica no normativa del Ministerio, ¿qué secuencia de fases se comprueba antes de conectar un motor trifásico?",
+      "o": [
+        "La secuencia alternante",
+        "La secuencia inversa",
+        "La secuencia directa",
+        "La secuencia homopolar"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Guía Anexo 4, 2.9: como ejemplo, antes de conectar motores trifásicos se comprueba que la secuencia de fases sea directa.",
+      "src": "Guía técnica de aplicación Anexo 4, comprobación de la secuencia de fases"
+    },
+    {
+      "id": "e08-q30",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "q": "Según la ITC-BT-24, para la protección en locales o emplazamientos no conductores, ¿qué resistencia mínima deben presentar suelos y paredes aislantes si la tensión nominal no supera 500 V?",
+      "o": [
+        "0,5 MΩ",
+        "1 MΩ",
+        "100 kΩ",
+        "50 kΩ"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ITC-BT-24, 4.3: resistencia no inferior a 50 kΩ si la tensión nominal no supera 500 V; por encima, 100 kΩ.",
+      "src": "REBT (RD 842/2002), ITC-BT-24, apartado 4.3 Locales o emplazamientos no conductores"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e08-guia",
+      "title": "Especifico 8",
+      "d": "ESP",
+      "t": "Especifico 8",
+      "md": "Este tema cubre la verificación de instalaciones y la medida de parámetros eléctricos con sus unidades.\nLa verificación comienza por examen, normalmente sin tensión y sin medidas; después vienen los ensayos y las medidas (Guía Anexo 4).\nUnidades SI (RD 2032/2009): tensión en voltios (V), resistencia en ohmios (Ω), potencia en vatios (W), energía en julios (J), frecuencia en hercios (Hz) e iluminancia en lux (lx).\nEl aislamiento se mide con megóhmetro, sin tensión y desconectada la instalación de su fuente habitual.\nITC-BT-19, 2.9: ensayo a 500 V en corriente continua y 0,5 MΩ mínimo hasta 500 V excepto MBTS y MBTP; 250 V y 0,25 MΩ en MBTS y MBTP; 1000 V y 1 MΩ por encima de 500 V.\nLos valores de aislamiento valen para canalizaciones de hasta 100 metros; si la instalación es mayor, se fracciona si es posible.\nEn el método de tres electrodos de la Guía Anexo 4, el telurómetro mide la resistencia de puesta a tierra con corriente alterna de frecuencia superior a 50 Hz.\nDurante la medida, el electrodo se desconecta de los conductores de puesta a tierra y la sonda S queda inicialmente a al menos 20 m de cada uno de los otros electrodos.\nITC-BT-18, 3.3: el dispositivo para medir la toma de tierra va sobre los conductores de tierra, en lugar accesible.\nITC-BT-18, 12: la resistencia de tierra se comprueba al menos una vez al año, en la época más seca.\nITC-BT-18, 9: tensión de contacto máxima de 24 V en locales conductores y 50 V en los demás casos.\nITC-BT-01: un interruptor diferencial es de alta sensibilidad si su sensibilidad es igual o inferior a 30 mA.\nContinuidad de los conductores de protección (Guía Anexo 4, 2.1): ohmímetro de unos 200 mA continuos con cambio de polaridad, sin tensión.\nImpedancia de bucle: la guía técnica no normativa del Ministerio (2.7) describe medición en tensión y cálculo Icc = U0/Zs. No se deben puentear protecciones salvo bajo procedimiento profesional y controlado.\nTiempos de la tabla 1 de ITC-BT-24, 4.1.1, en esquemas TN (existen condiciones especiales para tiempos mayores): 0,4 s con 230 V, 0,2 s con 400 V y 0,1 s por encima de 400 V.\nComprobación de diferenciales de tipo general (guía técnica no normativa, 2.8): con una vez Ia debe disparar en menos de 200 ms; con dos veces, en 150 ms; con cinco veces, en 40 ms.\nCorrientes de fuga (2.6): pinza de al menos 1 mA abrazando fase y neutro; el valor debe quedar por debajo de la mitad de la sensibilidad del diferencial.\nITC-BT-19, 2.9: el ensayo de rigidez dieléctrica no se realiza en locales con riesgo de incendio o explosión.\nOtras medidas: tensión de contacto Uc = Zs · Ia; secuencia de fases antes de conectar motores trifásicos; suelos y paredes aislantes con 50 kΩ hasta 500 V (2.4)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Tensión de ensayo del aislamiento hasta 500 V, excepto MBTS y MBTP",
+      "ans": "500 V en corriente continua, con mínimo 0,5 MΩ",
+      "trap": "250 V es el ensayo de MBTS y MBTP."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Qué mide el telurómetro",
+      "ans": "la resistencia de puesta a tierra de los electrodos",
+      "trap": "La resistencia de aislamiento la mide el megóhmetro."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Frecuencia del telurómetro en el método de tres electrodos de la Guía Anexo 4",
+      "ans": "a una frecuencia superior a 50 Hz",
+      "trap": "No es corriente continua ni la de red exacta."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Alta sensibilidad de un interruptor diferencial (ITC-BT-01)",
+      "ans": "sensibilidad igual o inferior a 30 mA",
+      "trap": "300 mA no es alta sensibilidad."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Unidad SI de energía, trabajo o cantidad de calor",
+      "ans": "julio (J)",
+      "trap": "El vatio es de potencia y el lux, de iluminancia."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Cálculo de impedancia de bucle por un medidor",
+      "ans": "caída de tensión dividida entre intensidad de carga conocida",
+      "trap": "La guía técnica describe la medición en tensión; no es una autorización general para anular protecciones."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 8",
+      "cue": "Disparo de un diferencial de tipo general con cinco veces su intensidad asignada",
+      "ans": "menos de 40 ms",
+      "trap": "Con una vez la intensidad asignada se admiten 200 ms."
+    }
+  ]
+}

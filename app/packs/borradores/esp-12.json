@@ -1,0 +1,651 @@
+{
+  "sources": {
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 1 Objeto": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 1",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 3 Puesta en servicio": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 3",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 4 Inspecciones": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 4",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 5 Mantenimiento": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 5",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 6 Empresas conservadoras": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 6",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 7 Averías y rescate": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 7",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 9 Modificaciones": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 9",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspecciones": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 11, apartado 4",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, anexo VII": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, anexo VII",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), disposiciones finales y derogatoria": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "disposición derogatoria única; disposición final quinta",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 2 Definiciones": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 2, letras a) y af)",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 4 Baja temporal": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 4, apartado 7",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 7 Aviso y garantía": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 7, apartados 4 y 6",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspección inicial y plazos": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, artículo 11, apartados 3, 9 y 10",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    },
+    "RD 355/2024 (ascensores), ITC AEM 1, anexo VII, medidas del RD 57/2005": {
+      "name": "Real Decreto 355/2024, por el que se aprueba la ITC AEM 1 Ascensores (BOE-A-2024-7258)",
+      "apartado": "ITC AEM 1, anexo VII, apartado 8, letras b) y j)",
+      "url": "https://www.boe.es/eli/es/rd/2024/04/02/355/con"
+    }
+  },
+  "questions": [
+    {
+      "id": "e12-q01",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué norma regula hoy las condiciones de seguridad de los ascensores en España?",
+      "o": [
+        "el Real Decreto 355/2024, que aprueba la ITC AEM 1",
+        "el Real Decreto 57/2005, que aprueba la ITC AEM 1",
+        "el Real Decreto 88/2013, que aprueba la ITC AEM 1",
+        "el Real Decreto 842/2002, que aprueba la ITC AEM 1"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El RD 355/2024, de 2 de abril, aprueba la Instrucción Técnica Complementaria AEM 1 «Ascensores», que sustituye a la anterior ITC AEM 1 de 2013.",
+      "src": "RD 355/2024 (ascensores), disposiciones finales y derogatoria"
+    },
+    {
+      "id": "e12-q02",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Cuándo entraron en vigor el RD 355/2024 y su ITC AEM 1?",
+      "o": [
+        "el 13 de abril de 2024",
+        "el 1 de julio de 2024",
+        "el 2 de abril de 2024",
+        "el 1 de enero de 2025"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La disposición final quinta fija la entrada en vigor el 1 de julio de 2024; el 2 de abril es la fecha del real decreto y el 13 de abril la de publicación en el BOE.",
+      "src": "RD 355/2024 (ascensores), disposiciones finales y derogatoria"
+    },
+    {
+      "id": "e12-q03",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué normas anteriores derogó el RD 355/2024?",
+      "o": [
+        "el RD 57/2005 y el RD 842/2002",
+        "el RD 355/2011 y el RD 57/2005",
+        "el RD 88/2013 y el RD 57/2005",
+        "el RD 88/2013 y el RD 355/2011"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La disposición derogatoria única deroga el RD 57/2005, por el que se establecen los requisitos de seguridad de los ascensores, y el RD 88/2013, que aprobó la ITC AEM 1 anterior.",
+      "src": "RD 355/2024 (ascensores), disposiciones finales y derogatoria"
+    },
+    {
+      "id": "e12-q04",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Cuál es el objeto de la ITC AEM 1 según su artículo 1?",
+      "o": [
+        "fijar las condiciones de fabricación de los ascensores y de sus componentes en fábrica, con independencia del uso",
+        "fijar la seguridad y los trámites de puesta en servicio, modificación, mantenimiento e inspección",
+        "fijar el precio máximo de las revisiones y de las inspecciones periódicas de los ascensores",
+        "fijar las condiciones de trabajo del personal que monta y desmonta los ascensores"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 1 define el objeto: las condiciones de seguridad de los ascensores y los procedimientos de puesta en servicio, modificación, mantenimiento e inspección.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 1 Objeto"
+    },
+    {
+      "id": "e12-q05",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué aparatos excluye expresamente la ITC AEM 1 de su ámbito?",
+      "o": [
+        "las escaleras mecánicas y andenes móviles",
+        "los ascensores de los edificios de uso industrial",
+        "los ascensores de las viviendas unifamiliares",
+        "los ascensores que dan servicio a una comunidad de propietarios"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La letra j) del artículo 1.2 excluye del ámbito las escaleras mecánicas y los andenes móviles; el resto de exclusiones figura en las letras a) a l).",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 1 Objeto"
+    },
+    {
+      "id": "e12-q06",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué es el número RAE de un ascensor?",
+      "o": [
+        "el número de la póliza del seguro obligatorio que paga el titular cada año",
+        "el número de serie del grupo tractor del aparato, que figura en la placa",
+        "el número de registro de la empresa conservadora en el registro mercantil",
+        "el número de identificación y registro del aparato"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El órgano competente de la comunidad autónoma otorga el número de identificación y registro del aparato (RAE) al recibir la comunicación de puesta en servicio.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 3 Puesta en servicio"
+    },
+    {
+      "id": "e12-q07",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué documentación exige el artículo 3.1 para la puesta en servicio de un ascensor?",
+      "o": [
+        "ficha técnica, contrato de mantenimiento, recibo del IAE de la empresa y seguro de vida del titular",
+        "ficha técnica, declaración de conformidad y certificado de inspección inicial",
+        "certificado de inspección inicial, libro del edificio y licencia de obra",
+        "declaración de conformidad, póliza de seguro y boletín de la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 3.1 exige, entre otros documentos, la ficha técnica de la instalación, la declaración CE o UE de conformidad y el certificado de inspección inicial favorable.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 3 Puesta en servicio"
+    },
+    {
+      "id": "e12-q08",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Con cuánta antelación máxima puede ser el certificado de inspección inicial favorable antes de comunicar la puesta en servicio?",
+      "o": [
+        "un mes como máximo",
+        "doce meses como máximo",
+        "seis meses como máximo",
+        "tres meses como máximo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 3.1.f exige que el certificado de inspección inicial favorable se realice como máximo con tres meses de antelación a la comunicación al órgano competente.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 3 Puesta en servicio"
+    },
+    {
+      "id": "e12-q09",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Quién debe contratar la inspección periódica del ascensor?",
+      "o": [
+        "el titular de la instalación",
+        "el instalador que montó el aparato",
+        "el fabricante de los componentes",
+        "la empresa conservadora"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 4.5 obliga al titular a contratar la inspección periódica y añade que no podrá contratarla en ningún caso la empresa conservadora.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 4 Inspecciones"
+    },
+    {
+      "id": "e12-q10",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿En qué plazo debe el titular comunicar a la conservadora una anomalía de funcionamiento sin accidente?",
+      "o": [
+        "en un plazo máximo de 30 días",
+        "en un plazo máximo de 48 horas",
+        "en un plazo máximo de 7 días",
+        "en un plazo máximo de 24 horas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 4.3 exige comunicación inmediata en caso de accidente y en un plazo máximo de 24 horas cuando se trate de una anomalía de funcionamiento.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 4 Inspecciones"
+    },
+    {
+      "id": "e12-q11",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Con qué frecuencia se revisan presencialmente los ascensores no incluidos en la excepción del artículo 5.4.a?",
+      "o": [
+        "cada mes, entre 25 y 60 días",
+        "cada cuatro meses, entre 90 y 120 días",
+        "cada mes, entre 20 y 45 días",
+        "cada dos meses, entre 45 y 75 días"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 5.4.b fija revisiones mensuales, con un mínimo de 20 días y un máximo de 45 días entre revisiones presenciales.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 5 Mantenimiento"
+    },
+    {
+      "id": "e12-q12",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Cuál es la frecuencia mínima de revisión presencial de un ascensor de vivienda unifamiliar?",
+      "o": [
+        "cada mes o cada 45 días",
+        "cada cuatro meses",
+        "cada seis meses",
+        "cada dos meses"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 5.4.a fija una revisión cada cuatro meses para viviendas unifamiliares y para ciertos ascensores de edificios de hasta tres paradas y veinte viviendas.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 5 Mantenimiento"
+    },
+    {
+      "id": "e12-q13",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿En qué plazo máximo entrega la conservadora el boletín de mantenimiento tras cada actuación?",
+      "o": [
+        "veinticuatro horas",
+        "un mes",
+        "tres meses",
+        "diez días"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 5.5.a obliga a entregar el boletín de mantenimiento de forma fidedigna en un plazo máximo de diez días tras cada actuación.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 5 Mantenimiento"
+    },
+    {
+      "id": "e12-q14",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué cobertura mínima debe tener el seguro de responsabilidad civil de la empresa conservadora?",
+      "o": [
+        "600.000 euros por accidente",
+        "300.000 euros por accidente",
+        "900.000 euros por accidente",
+        "100.000 euros por accidente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 6.9.d exige un seguro de responsabilidad civil con una cobertura mínima de 600.000 euros por accidente.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 6 Empresas conservadoras"
+    },
+    {
+      "id": "e12-q15",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué personal mínimo debe tener una empresa conservadora de ascensores?",
+      "o": [
+        "dos conservadores con carné y un jefe de taller que supervisa el trabajo en la oficina",
+        "un delineante y un administrativo con carné",
+        "un administrativo y un peón de mantenimiento",
+        "una persona técnica titulada universitaria y una persona conservadora"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 6.9.b exige como mínimo una persona técnica titulada universitaria como responsable técnico y una persona conservadora, que puede ser la misma si cumple ambos requisitos.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 6 Empresas conservadoras"
+    },
+    {
+      "id": "e12-q16",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿En qué plazo máximo debe garantizar la conservadora el envío de personal para una avería que para el ascensor sin personas atrapadas?",
+      "o": [
+        "en un plazo máximo de 4 horas",
+        "en un plazo máximo de 48 horas",
+        "en un plazo máximo de 24 horas",
+        "en un plazo máximo de 72 horas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 7.2 garantiza el envío de personal en un plazo máximo de 24 horas para averías con parada sin atrapamiento; si hay personas atrapadas, la asistencia es inmediata.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 7 Averías y rescate"
+    },
+    {
+      "id": "e12-q17",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué cambio se considera modificación importante de un ascensor?",
+      "o": [
+        "cambiar la pintura de las puertas de piso",
+        "cambiar el espejo de la cabina",
+        "cambiar la velocidad nominal del aparato",
+        "cambiar la lámpara del techo de la cabina"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 9.1.a considera modificación importante el cambio de la velocidad nominal, así como el de la carga nominal, la masa de la cabina, el recorrido o el número de paradas.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 9 Modificaciones"
+    },
+    {
+      "id": "e12-q18",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Cada cuánto se inspecciona periódicamente un ascensor instalado en un lugar de pública concurrencia?",
+      "o": [
+        "cada diez años",
+        "cada seis años",
+        "cada dos años",
+        "cada cuatro años"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 11, apartado 4, letra a), fija la inspección periódica cada dos años para edificios de uso industrial o lugares de pública concurrencia; cada cuatro años para más de veinte viviendas o más de cuatro plantas, y cada seis años en el resto.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspecciones"
+    },
+    {
+      "id": "e12-q19",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué precisión de parada y nivelación exige el anexo VII a los ascensores existentes?",
+      "o": [
+        "± 20 mm de parada y ± 10 mm de nivelación",
+        "± 10 mm de parada y ± 20 mm de nivelación",
+        "± 15 mm de parada y ± 30 mm de nivelación",
+        "± 5 mm de parada y ± 10 mm de nivelación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo VII pide una precisión de parada de al menos ± 10 mm y una precisión de nivelación de ± 20 mm, conforme a la UNE EN 81-20, con deceleraciones no superiores a la de la gravedad.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, anexo VII"
+    },
+    {
+      "id": "e12-q20",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué debe incorporar un ascensor existente que no tiene sistema de comunicación bidireccional en cabina, según el anexo VII?",
+      "o": [
+        "un dispositivo de comunicación bidireccional con un centro de rescate",
+        "un dispositivo de apertura manual de las puertas de cabina",
+        "un dispositivo de alarma acústica sin conexión a central",
+        "un dispositivo de comunicación unidireccional con el portero del edificio y el vecino"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Anexo VII, apartado 4: un dispositivo de comunicación bidireccional que permita a los usuarios atrapados pedir auxilio en cualquier momento a un centro de rescate, accesible a personas con discapacidad; se instala en el plazo de un año desde la primera inspección periódica que detecte su ausencia.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, anexo VII"
+    },
+    {
+      "id": "e12-q21",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Qué inclinación sobre la horizontal debe superar un aparato para ser ascensor según la ITC AEM 1?",
+      "o": [
+        "más de 60 grados",
+        "más de 15 grados",
+        "más de 30 grados",
+        "más de 45 grados"
+      ],
+      "e": "El artículo 2.a) incluye la inclinación superior a 15 grados junto con los demás requisitos de la definición; superar ese ángulo no basta por sí solo.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 2 Definiciones",
+      "a": [
+        1
+      ]
+    },
+    {
+      "id": "e12-q22",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Cuándo se considera «avería» una interrupción del servicio según la ITC AEM 1?",
+      "o": [
+        "cuando dura más de 24 horas, incluido el corte de suministro eléctrico",
+        "cuando afecta a más de una parada del mismo edificio",
+        "cuando dura más de 48 horas aunque no requiera reparación",
+        "Cuando, salvo fallo del suministro eléctrico, requiere intervención de la conservadora para restablecerlo, o una reparación deja el aparato fuera de servicio más de 12 horas"
+      ],
+      "e": "El artículo 2.af) incluye los sucesos que interrumpen el servicio y requieren intervención de la conservadora para restablecerlo, salvo fallo del suministro eléctrico, así como las reparaciones que dejan el aparato fuera de servicio más de 12 horas.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 2 Definiciones",
+      "a": [
+        3
+      ]
+    },
+    {
+      "id": "e12-q23",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "Si un ascensor lleva más de tres meses de baja temporal y no ha vencido el plazo de inspección periódica, ¿qué revisión exige el artículo 4.7 antes del alta?",
+      "o": [
+        "una revisión con el alcance de la revisión anual de la UNE 58720",
+        "una revisión trimestral con ensayo de carga y frenado",
+        "una revisión mensual ordinaria de la empresa conservadora",
+        "una inspección periódica completa del organismo de control"
+      ],
+      "e": "El artículo 4.7 pide, tras más de tres meses de baja temporal, una revisión con el alcance de la revisión anual de la UNE 58720. Si durante la baja vence la inspección periódica, también se exige una inspección periódica favorable sin defectos.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 4 Baja temporal",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e12-q24",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Con qué antelación mínima debe la conservadora avisar al titular de la próxima inspección periódica?",
+      "o": [
+        "tres meses",
+        "seis meses",
+        "quince días",
+        "un mes"
+      ],
+      "e": "El artículo 7.6 obliga a notificar de forma fidedigna la fecha de la próxima inspección con al menos tres meses de antelación.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 7 Aviso y garantía",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e12-q25",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Durante cuánto tiempo responde la conservadora de las deficiencias por mala ejecución de sus operaciones?",
+      "o": [
+        "dos años",
+        "tres años",
+        "un año",
+        "seis meses"
+      ],
+      "e": "El artículo 7.4 garantiza durante dos años la corrección de las deficiencias atribuidas a una mala ejecución de sus operaciones. También cubre las consecuencias derivadas de esas deficiencias.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 7 Aviso y garantía",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e12-q26",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "¿Quién realiza la inspección inicial previa a la primera puesta en servicio de un ascensor?",
+      "o": [
+        "el instalador que montó el aparato, con su propio certificado",
+        "el mismo organismo de control que evaluó la conformidad",
+        "un organismo de control distinto del que evaluó la conformidad",
+        "la empresa conservadora que firmó el contrato de mantenimiento"
+      ],
+      "e": "El artículo 11.3 exige una inspección inicial por un organismo de control habilitado distinto del que intervino en la evaluación de la conformidad.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspección inicial y plazos",
+      "a": [
+        2
+      ]
+    },
+    {
+      "id": "e12-q27",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "Según la regla general del artículo 11.9 de la ITC AEM 1, sin considerar regímenes transitorios, ¿en qué plazo máximo se subsanan los defectos leves detectados en una inspección periódica?",
+      "o": [
+        "tres meses desde su detección",
+        "un año desde la visita de inspección",
+        "seis meses desde su detección",
+        "quince días desde el certificado"
+      ],
+      "e": "El artículo 11.9.a.2 fija seis meses como máximo desde la detección para subsanar los defectos leves. Hasta el 1 de julio de 2026 la disposición transitoria quinta estableció un año para defectos leves de inspecciones periódicas.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspección inicial y plazos",
+      "a": [
+        2
+      ]
+    },
+    {
+      "id": "e12-q28",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "Con carácter general, ¿en qué plazo entrega el organismo de control los certificados de inspección al órgano competente, al titular y a la conservadora?",
+      "o": [
+        "veinticuatro horas desde la fecha de la inspección",
+        "un mes desde la fecha de la inspección",
+        "quince días desde la fecha de la inspección",
+        "diez días desde la fecha de la inspección"
+      ],
+      "e": "El artículo 11.10 fija quince días desde la inspección. Si hay defectos muy graves, el artículo 11.9.c exige además remitir copia del certificado desfavorable al órgano autonómico en 24 horas.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, artículo 11 Inspección inicial y plazos",
+      "a": [
+        2
+      ]
+    },
+    {
+      "id": "e12-q29",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "Según el anexo VII.8, para ascensores existentes a la entrada en vigor del real decreto, ¿cuándo debe instalarse una barandilla en el techo de la cabina?",
+      "o": [
+        "cuando el espacio libre entre el borde del techo y la pared del hueco supera 30 cm",
+        "cuando el espacio libre entre el borde del techo y la pared del hueco supera 20 cm",
+        "cuando el espacio libre entre el borde del techo y la pared del hueco supera 50 cm",
+        "cuando el espacio libre entre el borde del techo y la pared del hueco alcanza 30 cm"
+      ],
+      "e": "El anexo VII, apartado 8.j), exige barandilla en el techo si el espacio libre entre el borde del techo y la pared del hueco supera 30 cm.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, anexo VII, medidas del RD 57/2005",
+      "a": [
+        0
+      ]
+    },
+    {
+      "id": "e12-q30",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "q": "Según el anexo VII.8.b, para ascensores existentes a la entrada en vigor del real decreto, ¿qué altura exige al modificar el faldón bajo el umbral de cabina?",
+      "o": [
+        "50 cm, con independencia de la profundidad del foso",
+        "30 cm, salvo que se cambie la cabina",
+        "la mayor posible compatible con el foso, hasta un máximo de 75 cm",
+        "100 cm, si el hueco dispone de espacio libre"
+      ],
+      "e": "El anexo VII, apartado 8.b), pide el faldón de la mayor altura posible, compatible con el foso, hasta un máximo de 75 cm.",
+      "src": "RD 355/2024 (ascensores), ITC AEM 1, anexo VII, medidas del RD 57/2005",
+      "a": [
+        2
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "e12-guia",
+      "title": "Especifico 12",
+      "d": "ESP",
+      "t": "Especifico 12",
+      "md": "Este tema cubre los aparatos elevadores: ascensores y montacargas, seguridad, pruebas e inspecciones.\nEl Real Decreto 355/2024, de 2 de abril, aprueba la ITC AEM 1 «Ascensores» y entró en vigor el 1 de julio de 2024.\nDeroga el RD 88/2013 y el RD 57/2005 y excluye las escaleras mecánicas y los andenes móviles.\nSu objeto son las condiciones de seguridad y los trámites de puesta en servicio, modificación, mantenimiento e inspección.\nEn la puesta en servicio se exige ficha técnica, declaración de conformidad y certificado de inspección inicial favorable hecho como máximo tres meses antes de la comunicación.\nEl órgano autonómico otorga el número RAE al recibir la comunicación de puesta en servicio.\nEl titular contrata la inspección periódica y comunica las anomalías en 24 horas.\nLa inspección periódica es cada 2 años en uso industrial o pública concurrencia, cada 4 años en más de veinte viviendas o más de cuatro plantas, y cada 6 años en el resto.\nLas revisiones presenciales son mensuales (20 a 45 días), salvo viviendas unifamiliares, cada cuatro meses.\nEl boletín se entrega en diez días; el seguro de la conservadora cubre 600.000 euros por accidente.\nLa conservadora necesita una persona técnica titulada universitaria y una persona conservadora, y envía personal en 24 horas si hay parada sin atrapamiento.\nEl anexo VII exige nivelación de ± 10 mm de parada y ± 20 mm, y comunicación bidireccional en cabina.\nLa definición de ascensor exige una inclinación sobre la horizontal superior a 15 grados, junto a otros requisitos (art. 2).\nUna avería es una interrupción que exige intervención de la conservadora para restablecer el servicio, salvo fallo del suministro eléctrico, o una reparación que deje el aparato fuera de servicio más de 12 horas.\nLa conservadora avisa de la inspección con tres meses y responde de las deficiencias de mala ejecución durante dos años (art. 7).\nSegún la regla general, los defectos leves se subsanan en seis meses desde su detección y los certificados se entregan en quince días desde la inspección (art. 11).\nUna baja temporal de más de tres meses exige una revisión con alcance anual antes del alta; si venció la inspección periódica, exige también inspección favorable sin defectos (art. 4.7).\nEn los existentes sujetos al anexo VII.8, el faldón debe ser lo más alto posible compatible con el foso, hasta 75 cm, y hay barandilla si el espacio entre el borde del techo y la pared del hueco supera 30 cm."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Norma vigente de ascensores y entrada en vigor",
+      "ans": "RD 355/2024, con la ITC AEM 1, en vigor desde el 1 de julio de 2024",
+      "trap": "No es el RD 88/2013, que queda derogado."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Quién contrata la inspección periódica",
+      "ans": "el titular de la instalación",
+      "trap": "La empresa conservadora no puede contratarla."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Plazos de inspección periódica según el uso",
+      "ans": "2 años en uso industrial o pública concurrencia, 4 años en más de veinte viviendas y 6 años en el resto",
+      "trap": "No son plazos anuales ni de diez años."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Frecuencia de revisión presencial de un ascensor de vivienda unifamiliar",
+      "ans": "cada cuatro meses",
+      "trap": "El régimen general es mensual, entre 20 y 45 días."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Precisión de parada y nivelación del anexo VII",
+      "ans": "± 10 mm de parada y ± 20 mm de nivelación",
+      "trap": "No son ± 5 mm ni ± 30 mm."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Plazo para subsanar defectos leves de inspección",
+      "ans": "seis meses desde su detección",
+      "trap": "Los graves también admiten hasta seis meses, pero desde la visita."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 12",
+      "cue": "Parada que obliga a revisión anual antes de volver a servicio",
+      "ans": "más de tres meses de baja temporal",
+      "trap": "No basta un mes ni seis meses."
+    }
+  ]
+}

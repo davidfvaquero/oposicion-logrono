@@ -1,0 +1,9 @@
+[
+ {
+  "id": "ejemplo-git",
+  "name": "Ejemplo · Git básico",
+  "short": "Git básico",
+  "file": "packs/ejemplo-git.json",
+  "questions": 12
+ }
+]

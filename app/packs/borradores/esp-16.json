@@ -1,0 +1,655 @@
+{
+  "sources": {
+    "RITE, art. 15": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.1.2.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.1.2.2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.2.7": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.2.9": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.3.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.3.2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.2.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.2.3": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.2.7": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.3.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.2.4": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.2.5": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RD 487/2022 (legionelosis), anexo III": {
+      "name": "RD 487/2022, de 21 de junio, legionelosis, anexo III (BOE A-2022-10297, texto consolidado)"
+    },
+    "MITECO, Guía técnica. Diseño de centrales de calor eficientes, apartado 4.2.3 (calderas de condensación)": {
+      "name": "MITECO/IDAE, Guía técnica. Diseño de centrales de calor eficientes (documento reconocido del RITE, 2010)",
+      "apartado": "apartado 4.2.3, calderas de condensación",
+      "url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/RITE/documentosreconocidosrite/Gu%C3%ADas%20t%C3%A9cnicas/Guia_Centrales_Calor.pdf"
+    },
+    "RITE, IT 1.2.4.1.2.3": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.2.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.4": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.5": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.2.6": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.1.3.2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.3.4.2.7": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)"
+    },
+    "RITE, IT 1.2.4.1.2.4": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)",
+      "apartado": "IT 1.2.4.1.2.4, apartado 1 (dimensionamiento del ACS: HE4, HS4 y UNE-EN 12831-3)"
+    },
+    "RITE, IT 1.3.4.1.2.2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE, última actualización publicada 02/08/2022)",
+      "apartado": "IT 1.3.4.1.2.2, apartado d (cerradura con fácil apertura desde el interior)"
+    }
+  },
+  "questions": [
+    {
+      "id": "e16-q03",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "¿Qué ventaja aporta una caldera de condensación?",
+      "o": [
+        "Funciona con cualquier combustible sólido sin adaptación",
+        "Aprovecha el calor latente de los humos y eleva su rendimiento",
+        "No necesita chimenea ni evacuación de productos de combustión al exterior",
+        "Evita por completo la producción de óxidos de nitrógeno"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La guía del MITECO sobre centrales de calor (apdo. 4.2.3) dice que en las calderas de condensación se busca provocar las condensaciones para aprovechar el calor latente de vaporización del agua y aumentar el rendimiento; conviene elegirlas con muchas horas a baja temperatura (apdo. 8.1.3.1).",
+      "src": "MITECO, Guía técnica. Diseño de centrales de calor eficientes, apartado 4.2.3 (calderas de condensación)"
+    },
+    {
+      "id": "e16-q04",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Para que una caldera de condensación condense, el agua de retorno debe:",
+      "o": [
+        "Circular sin parar aunque no haya demanda de calefacción",
+        "Volver lo bastante fría para que los humos condensen",
+        "Volver muy caliente, por encima de la temperatura de impulsión",
+        "Mantenerse constante en torno a 80 ºC en todo el circuito"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La guía del MITECO (apdo. 4.2) separa las calderas estándar, que exigen retorno por encima del riesgo de condensación, de las de condensación, que buscan condensar y trabajan con retorno bajo (4.2.3). La temperatura mínima de retorno la indica el fabricante (6.10).",
+      "src": "MITECO, Guía técnica. Diseño de centrales de calor eficientes, apartado 4.2.3 (calderas de condensación)"
+    },
+    {
+      "id": "e16-q06",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, una instalación de generación de calor de más de 70 kW exige:",
+      "o": [
+        "No hace falta documentación si la instala una empresa autorizada",
+        "Un certificado de eficiencia energética del edificio",
+        "Proyecto técnico firmado por técnico titulado competente",
+        "Solo una memoria técnica redactada por el instalador"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RITE art. 15.1: proyecto si la potencia térmica nominal es mayor que 70 kW; memoria técnica entre 5 y 70 kW. El proyecto lo redacta y firma técnico titulado competente.",
+      "src": "RITE, art. 15"
+    },
+    {
+      "id": "e16-q07",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "En edificios de nueva construcción con instalación térmica, el RITE exige evacuar los productos de combustión:",
+      "o": [
+        "Por el patio interior, sin necesidad de conducto",
+        "Por cubierta, mediante un conducto adecuado",
+        "Por el conducto de ventilación del garaje",
+        "Por la fachada, a la altura de la sala de máquinas del edificio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE IT 1.3.4.1.3.1.b): en obra nueva con instalación térmica, la evacuación se hace por un conducto a la cubierta del edificio. Excepción: aparatos estancos o de tiro forzado de hasta 70 kW (ITC-ICG 07, apdo. 2).",
+      "src": "RITE, IT 1.3.4.1.3.1"
+    },
+    {
+      "id": "e16-q08",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "La sala de máquinas de una instalación de calefacción debe disponer de:",
+      "o": [
+        "Aislamiento acústico y ausencia total de ventilación",
+        "Medios de ventilación suficientes, natural o forzada",
+        "Un depósito de combustible dentro de la propia sala, sin separación",
+        "Acceso únicamente desde el exterior, sin puerta al edificio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE IT 1.3.4.1.2.7.1: toda sala de máquinas cerrada debe disponer de medios suficientes de ventilación, natural (directa o por conducto) o forzada.",
+      "src": "RITE, IT 1.3.4.1.2.7"
+    },
+    {
+      "id": "e16-q09",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "El vaso de expansión de un circuito cerrado de calefacción sirve para:",
+      "o": [
+        "Expulsar el aire que se acumula en los radiadores",
+        "Filtrar los lodos y la cal que arrastra el agua del circuito",
+        "Medir la presión y cerrar la caldera si baja demasiado",
+        "Absorber el aumento de volumen del agua al calentarse"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RITE IT 1.3.4.2.4.1: los circuitos cerrados llevan un dispositivo de expansión cerrado que absorbe, sin esfuerzos mecánicos, el volumen de dilatación del fluido.",
+      "src": "RITE, IT 1.3.4.2.4"
+    },
+    {
+      "id": "e16-q10",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "La válvula de seguridad de un circuito cerrado con fluidos calientes:",
+      "o": [
+        "Regula el caudal que llega a cada radiador del circuito",
+        "Impide que el agua retorne hacia la caldera de forma inversa",
+        "Evita que la presión supere el límite de tarado y descarga el exceso",
+        "Corta el paso de gas cuando la caldera se apaga por una avería eléctrica"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RITE IT 1.3.4.2.5.1: la presión de tarado es mayor que la de ejercicio y menor que la de prueba; la descarga va a un lugar seguro y visible.",
+      "src": "RITE, IT 1.3.4.2.5"
+    },
+    {
+      "id": "e16-q11",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "¿Dónde deben colocarse los dispositivos de purga de aire de un circuito de calefacción?",
+      "o": [
+        "En los puntos altos de los circuitos, para expulsar el aire",
+        "En los puntos bajos, para vaciar los lodos acumulados",
+        "En el depósito de combustible, para ventilar los gases",
+        "Junto al contador, para medir el caudal de cada vivienda"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE IT 1.3.4.2, apdo. 6 (vaciado y purga): los puntos altos de los circuitos tendrán un dispositivo de purga de aire, manual o automático, de diámetro no menor de 15 mm.",
+      "src": "RITE, IT 1.3.4.2"
+    },
+    {
+      "id": "e16-q15",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, los emisores térmicos se dimensionan para temperaturas de entrada en calefacción:",
+      "o": [
+        "Iguales a 80 ºC en calefacción y a 7 ºC en refrigeración",
+        "Inferiores a 60 ºC, y en refrigeración superiores a 7 ºC",
+        "Superiores a 70 ºC, y en refrigeración inferiores a 12 ºC",
+        "Inferiores a 90 ºC, y en refrigeración superiores a 4 ºC"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE IT 1.2.4.2.9 (añadida por el RD 178/2021): emisores dimensionados para entrada en calefacción inferior a 60 ºC y en refrigeración superior a 7 ºC.",
+      "src": "RITE, IT 1.2.4.2.9"
+    },
+    {
+      "id": "e16-q16",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "La regulación por curva de calefacción ajusta:",
+      "o": [
+        "La temperatura de impulsión según la temperatura exterior",
+        "La presión del circuito según la altura del edificio y la planta",
+        "La potencia del quemador según el precio del combustible",
+        "El caudal de ACS según el número de grifos abiertos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE IT 1.2.4.3.1.6: la temperatura del agua se varía según las condiciones exteriores, y IT 1.2.4.1.2.1.4 usa sonda exterior de compensación.",
+      "src": "RITE, IT 1.2.4.3.1"
+    },
+    {
+      "id": "e16-q17",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Las válvulas termostáticas de los radiadores permiten:",
+      "o": [
+        "Medir la energía consumida por cada radiador del edificio",
+        "Purgar el aire de forma automática al arrancar el sistema",
+        "Regular el caudal de cada emisor según la temperatura deseada",
+        "Aislar la caldera del circuito para poder vaciarlo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RITE IT 1.2.4.3.2.3: en viviendas, una válvula termostática en cada unidad terminal de los locales principales. IT 1.2.4.3.1.11: deben cumplir la norma UNE EN 215.",
+      "src": "RITE, IT 1.2.4.3.2"
+    },
+    {
+      "id": "e16-q18",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "El equilibrado hidráulico de una instalación de calefacción busca:",
+      "o": [
+        "Repartir los caudales previstos entre todos los emisores del circuito",
+        "Aumentar la presión del circuito para que llegue a la última planta",
+        "Sustituir el vaso de expansión por una válvula de seguridad",
+        "Reducir el diámetro de las tuberías para ahorrar material"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE IT 1.2.4.2.7.2: equilibrado hidráulico en diseño con válvulas de equilibrado si fuera necesario; IT 2.3.3.4: las unidades terminales se equilibran al caudal de diseño.",
+      "src": "RITE, IT 1.2.4.2.7"
+    },
+    {
+      "id": "e16-q19",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "La diferencia entre ACS instantánea y ACS por acumulación es que la instantánea:",
+      "o": [
+        "Necesita una temperatura de acumulación de 60 ºC",
+        "Guarda el agua caliente en un depósito de gran volumen",
+        "Calienta el agua al paso, sin depósito de almacenamiento",
+        "Recircula el agua por una red de retorno permanente en el edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Sin acumulación, el agua se calienta al paso. RD 487/2022, anexo III g): los sistemas de calentamiento sin acumulación deben dar al menos 60 ºC a la salida.",
+      "src": "RD 487/2022 (legionelosis), anexo III"
+    },
+    {
+      "id": "e16-q20",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "El agua caliente sanitaria acumulada debe mantenerse frente a legionela:",
+      "o": [
+        "Como mínimo a 70 ºC en el acumulador y 60 ºC en el retorno",
+        "Como mínimo a 45 ºC en el acumulador y 40 ºC en el retorno",
+        "Como mínimo a 55 ºC en el acumulador y 45 ºC en el retorno",
+        "Como mínimo a 60 ºC en el acumulador y más de 50 ºC en el retorno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RD 487/2022, anexo III, letras c) y f): acumulador a 60 ºC como mínimo (70 ºC en doble tanque) y más de 50 ºC en el retorno.",
+      "src": "RD 487/2022 (legionelosis), anexo III"
+    },
+    {
+      "id": "e16-n21",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, un local técnico se considera sala de máquinas cuando los equipos tienen una potencia térmica superior a:",
+      "o": [
+        "70 kW",
+        "400 kW",
+        "35 kW",
+        "100 kW"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE IT 1.3.4.1.2.1.1: sala de máquinas es el local técnico con equipos de potencia superior a 70 kW. Los generadores de hasta 70 kW no tienen esa consideración (IT 1.3.4.1.2.1.2).",
+      "src": "RITE, IT 1.3.4.1.2.1"
+    },
+    {
+      "id": "e16-n22",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, las calderas de gas de tipo B de hasta 70 kW:",
+      "o": [
+        "Pueden instalarse en cualquier local sin restricciones",
+        "No pueden instalarse, salvo en locales que cumplan los requisitos de sala de máquinas",
+        "Deben instalarse siempre en cubierta del edificio",
+        "Solo pueden instalarse en viviendas unifamiliares"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE IT 1.2.4.1.2.1.3: queda prohibida la instalación de calderas y calentadores a gas de hasta 70 kW de tipo B, salvo en locales que cumplan los requisitos de sala de máquinas. Excepciones: calentadores en zona exterior (UNE 60670-6) y aparatos B3x.",
+      "src": "RITE, IT 1.2.4.1.2.1"
+    },
+    {
+      "id": "e16-n23",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "En una sala de máquinas con generadores a gas, la superficie de baja resistencia mecánica que comunica con el exterior debe ser, como mínimo, la centésima parte del volumen del local en m³, y no menos de:",
+      "o": [
+        "2 m²",
+        "0,5 m²",
+        "4 m²",
+        "1 m²"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RITE IT 1.3.4.1.2.3.2: la superficie es la centésima parte del volumen en m³, con un mínimo de 1 m².",
+      "src": "RITE, IT 1.3.4.1.2.3"
+    },
+    {
+      "id": "e16-n24",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Si la potencia útil nominal a instalar en generadores de combustible líquido o gaseoso es mayor que 400 kW, se instalarán:",
+      "o": [
+        "Dos o más generadores",
+        "Tres generadores iguales obligatoriamente",
+        "Un generador por cada planta del edificio",
+        "Un único generador de gran potencia"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE IT 1.2.4.1.2.2.2.a: con más de 400 kW se instalarán dos o más generadores.",
+      "src": "RITE, IT 1.2.4.1.2.2"
+    },
+    {
+      "id": "e16-n25",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "El control de un sistema de calefacción por generación de calor se basará en:",
+      "o": [
+        "Un interruptor horario manual",
+        "Un termostato de ambiente todo-nada sin modulación",
+        "Una sonda exterior de compensación o un termostato modulante",
+        "El caudal de ACS consumido en la vivienda"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RITE IT 1.2.4.1.2.1.4: el control se basará en sonda exterior de compensación de temperatura o termostato modulante.",
+      "src": "RITE, IT 1.2.4.1.2.1"
+    },
+    {
+      "id": "e16-n26",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "La instalación de ACS debe permitir llevar el agua a una temperatura de desinfección térmica de:",
+      "o": [
+        "50 ºC",
+        "70 ºC",
+        "80 ºC",
+        "60 ºC"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RD 487/2022, anexo III f): la instalación permitirá que el agua alcance 70 ºC si se necesita un tratamiento térmico de desinfección.",
+      "src": "RD 487/2022 (legionelosis), anexo III"
+    },
+    {
+      "id": "e16-n27",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, la regulación de los quemadores alimentados por gas será:",
+      "o": [
+        "De dos marchas, en cualquier potencia.",
+        "De una o dos marchas, según la potencia del equipo.",
+        "De una marcha, en cualquier potencia.",
+        "Siempre modulante."
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 1.2.4.1.2.3: el gas se regula siempre modulando. Con combustible líquido y hasta 70 kW se admiten una o dos marchas si se justifica; por encima, modulante.",
+      "src": "RITE, IT 1.2.4.1.2.3"
+    },
+    {
+      "id": "e16-n28",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, en una instalación térmica por la que circula agua sin cambio de estado, las pérdidas térmicas globales del conjunto de conducciones no superarán:",
+      "o": [
+        "El 10 % de la potencia máxima que transporta.",
+        "El 4 % de la potencia máxima que transporta.",
+        "El 2 % de la potencia máxima que transporta.",
+        "El 8 % de la potencia máxima que transporta."
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 1.2.4.2.1.1: en las instalaciones con agua como fluido, el conjunto de conducciones no pierde más del 4 % de la potencia máxima transportada.",
+      "src": "RITE, IT 1.2.4.2.1"
+    },
+    {
+      "id": "e16-n29",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Para calcular el espesor mínimo de aislamiento en instalaciones de más de 70 kW:",
+      "o": [
+        "Debe usarse el método alternativo, respetando los mínimos de las tablas.",
+        "Puede elegirse libremente el simplificado sin otra condición.",
+        "Debe usarse el procedimiento simplificado con un aumento de 5 mm.",
+        "Debe emplearse el simplificado solo si hay proyecto."
+      ],
+      "a": [
+        0
+      ],
+      "e": "IT 1.2.4.2.1.1: el método simplificado vale para instalaciones pequeñas; por encima de 70 kW hay que usar el alternativo, sin bajar nunca de las tablas.",
+      "src": "RITE, IT 1.2.4.2.1"
+    },
+    {
+      "id": "e16-n30",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "En una instalación térmica que sirve a varios usuarios, el reparto de gastos de ACS exige:",
+      "o": [
+        "Un contador individual en cada unidad de consumo.",
+        "Un contador por cada planta y reparto por ocupación.",
+        "Un contador por cada grupo de viviendas y reparto igualitario.",
+        "Un contador general y reparto por superficie."
+      ],
+      "a": [
+        0
+      ],
+      "e": "IT 1.2.4.4: en ACS el reparto se hace con contador individual en la acometida de cada unidad, que además permite regular, medir y cortar el servicio desde fuera.",
+      "src": "RITE, IT 1.2.4.4"
+    },
+    {
+      "id": "e16-n31",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según la IT 1.2.4.5.1 del RITE, con carácter general, ¿qué necesitan los subsistemas de climatización todo aire de potencia útil nominal mayor que 70 kW en refrigeración?",
+      "o": [
+        "Un sistema de recuperación de calor del agua de retorno.",
+        "Un sistema de enfriamiento gratuito mediante agua de torres en todos los casos.",
+        "Un subsistema de enfriamiento gratuito solo con aire de extracción.",
+        "Un subsistema de enfriamiento gratuito por aire exterior."
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.2.4.5.1 exige enfriamiento gratuito por aire exterior; su apartado 5 permite justificar el incumplimiento de algún aspecto por dificultad, conforme al artículo 14.2.",
+      "src": "RITE, IT 1.2.4.5"
+    },
+    {
+      "id": "e16-n32",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según la IT 1.3.4.1.2.2 del RITE, la puerta de acceso a la sala de máquinas debe:",
+      "o": [
+        "Llevar mirilla, cierre automático y alarma acústica de puerta abierta.",
+        "Ser siempre estanca, con permeabilidad máxima de 1 l/(s·m²), aunque dé directamente al exterior.",
+        "Tener cerradura con fácil apertura desde el interior, aunque esté cerrada con llave desde fuera.",
+        "Abrir siempre hacia el interior del local y carecer de cerradura exterior."
+      ],
+      "a": [
+        2
+      ],
+      "e": "IT 1.3.4.1.2.2, apartado d: las puertas de la sala de máquinas llevan cerradura con fácil apertura desde el interior, aunque se hayan cerrado con llave desde el exterior. La permeabilidad de 1 l/(s·m²) solo se exige cuando no dan directamente al exterior (apartado b).",
+      "src": "RITE, IT 1.3.4.1.2.2"
+    },
+    {
+      "id": "e16-n33",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según la IT 1.2.4.1.2.4 del RITE, el dimensionamiento de las instalaciones de agua caliente sanitaria se ajusta a:",
+      "o": [
+        "La sección HS5 del CTE, sobre evacuación de aguas, y la norma UNE-EN 15232-1.",
+        "La sección SI6 del CTE y la norma UNE-EN 60670-6.",
+        "La sección HE1 del CTE y la norma UNE-EN 12831-1.",
+        "Las secciones HE4 y HS4 del CTE y la norma UNE-EN 12831-3."
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 1.2.4.1.2.4, apartado 1: para dimensionar el ACS se tiene en cuenta la sección HE4 del CTE y cualquier otra sección del DB HE que regule la demanda de agua caliente sanitaria, la sección HS4 de suministro de agua y la norma UNE-EN 12831-3.",
+      "src": "RITE, IT 1.2.4.1.2.4"
+    },
+    {
+      "id": "e16-n34",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "¿Qué altura mínima debe tener una sala de máquinas con calderas?",
+      "o": [
+        "2,20 metros, con 0,5 m libres sobre la caldera.",
+        "2,50 metros, con 0,3 m libres sobre la caldera.",
+        "2,70 metros, con 0,4 m libres sobre la caldera.",
+        "2,50 metros, con 0,5 m libres sobre la caldera."
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 1.3.4.1.2.6: la altura mínima es 2,50 m y debe quedar medio metro libre de tuberías y obstáculos sobre la caldera.",
+      "src": "RITE, IT 1.3.4.1.2.6"
+    },
+    {
+      "id": "e16-n35",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Según el RITE, cada generador de calor de potencia térmica nominal mayor que 400 kW debe tener:",
+      "o": [
+        "Su propio conducto de evacuación de los productos de la combustión.",
+        "Un conducto común con generadores de hasta 400 kW.",
+        "Un conducto común si la potencia conjunta no supera 800 kW.",
+        "Un conducto común cuando los generadores usen el mismo combustible."
+      ],
+      "a": [
+        0
+      ],
+      "e": "IT 1.3.4.1.3.2, apartados 2 y 3: cada generador de más de 400 kW tiene su propio conducto de evacuación. Hasta 400 kW puede compartirse conducto si los generadores tienen la misma configuración para la evacuación de los productos de la combustión y la suma de potencias no supera 400 kW.",
+      "src": "RITE, IT 1.3.4.1.3.2"
+    },
+    {
+      "id": "e16-n36",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "q": "Para evitar golpes de ariete, en diámetros mayores que DN 32 se prohíbe:",
+      "o": [
+        "Usar retenciones de disco partido con muelle de retorno, en DN 100.",
+        "Usar retenciones de disco con muelle de retorno, en DN 40.",
+        "Usar válvulas de retención de simple clapeta.",
+        "Usar válvulas motorizadas de tiempo ajustable, en DN 200."
+      ],
+      "a": [
+        2
+      ],
+      "e": "IT 1.3.4.2.7: por encima de DN 32 no se admiten retenciones de simple clapeta; hasta DN 150 se usan de disco o disco partido con muelle.",
+      "src": "RITE, IT 1.3.4.2.7"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e16-guia",
+      "title": "Especifico 16",
+      "d": "ESP",
+      "t": "Especifico 16",
+      "md": "Una instalación de calefacción por agua caliente consta de generador, circuito de distribución, emisores y regulación.\nEl RITE exige proyecto por encima de 70 kW y memoria técnica entre 5 y 70 kW; el proyecto lo firma técnico titulado competente.\nSala de máquinas: local técnico con equipos de más de 70 kW; debe tener medios suficientes de ventilación.\nEn sala de máquinas con gas, la superficie de ventilación es la centésima parte del volumen en m³ (mínimo 1 m²).\nLas calderas de gas de tipo B de hasta 70 kW no se instalan fuera de una sala de máquinas.\nCon carácter general, la evacuación de humos en obra nueva es por cubierta; hay excepciones para aparatos estancos de hasta 70 kW.\nLa caldera de condensación aprovecha la condensación de los humos; para ello el retorno debe llegar lo bastante frío.\nEl vaso de expansión absorbe la dilatación del agua; la válvula de seguridad descarga si se supera la presión de tarado.\nLos puntos altos del circuito llevan purgador de aire.\nLos emisores se dimensionan para entrada inferior a 60 ºC en calefacción y superior a 7 ºC en refrigeración (IT 1.2.4.2.9).\nLa curva de calefacción ajusta la temperatura de impulsión a la exterior; con más de 400 kW se instalan dos o más generadores.\nLas válvulas termostáticas regulan el caudal de cada emisor; el equilibrado reparte los caudales previstos.\nEn ACS, la instalación debe poder llegar a 70 ºC para desinfectar; acumulador a 60 ºC y retorno a más de 50 ºC frente a legionela.\nEn gas, la regulación de los quemadores será siempre modulante; en líquidos de hasta 70 kW puede ser de una o dos marchas si se justifica en el proyecto, y por encima de 70 kW, modulante (IT 1.2.4.1.2.3).\nLas conducciones no pueden perder más del 4 % de la potencia que transportan, y por encima de 70 kW el espesor de aislamiento se calcula por el método alternativo (IT 1.2.4.2.1).\nEl reparto de gastos de ACS exige contador individual por unidad de consumo; por encima de 70 kW hay además contadores y registro de horas (IT 1.2.4.4).\nLos subsistemas todo aire de más de 70 kW en refrigeración llevan enfriamiento gratuito por aire exterior, salvo justificación de dificultad conforme a la IT 1.2.4.5.1.5, se recupera el calor del aire expulsado por encima de 0,28 m³/s (IT 1.2.4.5.2).\nLa sala de máquinas tiene 2,50 m de altura mínima y 0,5 m libre sobre la caldera; cada generador de calor de potencia térmica nominal superior a 400 kW lleva su propio conducto de evacuación (IT 1.3.4.1.2.6 y 1.3.4.1.3.2).\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "60 ºC",
+      "ans": "Temperatura máxima de entrada a los emisores en calefacción (RITE IT 1.2.4.2.9).",
+      "trap": "No es la temperatura del ACS acumulado: esa es 60 ºC por legionela (RD 487/2022)."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "cubierta",
+      "ans": "Punto de evacuación de los productos de combustión en obra nueva (RITE IT 1.3.4.1.3.1).",
+      "trap": "No se evacua por fachada ni al patio interior, salvo excepciones de aparatos estancos de hasta 70 kW."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "retorno frío",
+      "ans": "Condición para que una caldera de condensación aproveche la condensación de los humos.",
+      "trap": "No conviene subir el retorno a 80 ºC: se pierde la condensación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "curva de calefacción",
+      "ans": "Relaciona temperatura exterior e impulsión.",
+      "trap": "No regula el caudal de ACS ni la presión del circuito."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "70 kW",
+      "ans": "Umbral del RITE: por encima, proyecto obligatorio; de 5 a 70 kW, memoria técnica.",
+      "trap": "Ojo: 70 kW también marca la sala de máquinas (más de 70 kW) y el límite de las calderas de gas de tipo B."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "4 %",
+      "ans": "Pérdidas térmicas máximas de las conducciones sobre la potencia transportada.",
+      "trap": "No es el 10 % ni el 2 %: el límite del RITE es el 4 %."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 16",
+      "cue": "¿Qué regulación exige el RITE a los quemadores de combustible gaseoso?",
+      "ans": "Siempre modulante.",
+      "trap": "En líquidos de hasta 70 kW se admiten una o dos marchas si se justifica en el proyecto; en gas, siempre modulante."
+    }
+  ]
+}

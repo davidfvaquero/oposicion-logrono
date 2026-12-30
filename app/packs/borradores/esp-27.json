@@ -1,0 +1,910 @@
+{
+  "sources": {
+    "BOE-A-2006-5515, RD 314/2006 (CTE), artículo único": {
+      "name": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación (BOE 28-03-2006, BOE-A-2006-5515), artículo único."
+    },
+    "CTE DB-SI (versión 4 marzo 2025), índice de secciones": {
+      "name": "CTE, Documento Básico SI Seguridad en caso de incendio, versión de 4 de marzo de 2025 (Ministerio de Vivienda y Agenda Urbana, codigotecnico.org), índice: secciones SI 1 a SI 6."
+    },
+    "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 2.1 y tabla 2.1: densidades de ocupación (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 3.1 y tabla 3.1: número de salidas de planta y longitud de los recorridos de evacuación, con sus notas (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 4.1, punto 3": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 4.1 (criterios para la asignación de ocupantes), punto 3: flujo de personas en el desembarco de una escalera (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 4.2 (cálculo), tabla 4.1: dimensionado de los elementos de la evacuación (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 4.2, tabla 4.2": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 4.2 (cálculo), tabla 4.2: capacidad de evacuación de las escaleras en función de su anchura (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 4, apartados 1 y 2": {
+      "name": "CTE, DB-SI, Sección SI 4 Instalaciones de protección contra incendios, apartado 1 (dotación de instalaciones) y apartado 2 (señalización de las instalaciones manuales) (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 5, tabla 5.1": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 5 y tabla 5.1: protección de las escaleras (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 6 (puertas)": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 6: puertas situadas en recorridos de evacuación (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 7 (señalización)": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 7: señalización de los medios de evacuación (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 8 (control del humo)": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 8: control del humo de incendio (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 9 (evacuación de personas con discapacidad)": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 9: evacuación de personas con discapacidad en caso de incendio (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)": {
+      "name": "CTE, DB-SI, Sección SI 4 Instalaciones de protección contra incendios, apartado 1, tabla 1.1: dotación de extintores portátiles y de columna seca (versión de 4 de marzo de 2025)."
+    },
+    "CTE DB-SI, SI 3, apartado 4.1 (asignación de ocupantes)": {
+      "name": "CTE, DB-SI, Sección SI 3 Evacuación de ocupantes, apartado 4.1: criterios para la asignación de los ocupantes entre varias salidas e hipótesis de bloqueo (versión de 4 de marzo de 2025, RD 164/2025)."
+    },
+    "CTE DB-SI, Anejo A (terminología)": {
+      "name": "CTE, DB-SI, Anejo A Terminología: definiciones de escalera protegida y de escalera especialmente protegida (versión de 4 de marzo de 2025, RD 164/2025)."
+    },
+    "CTE DB-SI, SI 4, apartado 1, tabla 1.1": {
+      "name": "CTE, DB-SI, Sección SI 4 Instalaciones de protección contra incendios, apartado 1, tabla 1.1 y sus notas: dotación de extintores, BIE, hidrantes exteriores, detección y alarma, instalación automática de extinción y columna seca (versión de 4 de marzo de 2025, RD 164/2025)."
+    }
+  },
+  "questions": [
+    {
+      "id": "e27-q01",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué norma aprobó el Real Decreto 314/2006, de 17 de marzo?",
+      "o": [
+        "El Código Técnico de la Edificación vigente",
+        "El Reglamento de instalaciones contra incendios",
+        "La Ley de Prevención de Riesgos Laborales",
+        "El Reglamento de aparatos elevadores"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Real Decreto 314/2006 aprueba el Código Técnico de la Edificación (artículo único, BOE 28 de marzo de 2006).",
+      "src": "BOE-A-2006-5515, RD 314/2006 (CTE), artículo único"
+    },
+    {
+      "id": "e27-q02",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuántas secciones tiene el DB SI del Código Técnico de la Edificación?",
+      "o": [
+        "Tres secciones (SI 1 a SI 3)",
+        "Seis secciones (SI 1 a SI 6)",
+        "Ocho secciones (SI 1 a SI 8)",
+        "Una sola sección (SI 1)"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Son seis: SI 1 propagación interior, SI 2 propagación exterior, SI 3 evacuación, SI 4 instalaciones de protección, SI 5 intervención de bomberos y SI 6 resistencia al fuego de la estructura.",
+      "src": "CTE DB-SI (versión 4 marzo 2025), índice de secciones"
+    },
+    {
+      "id": "e27-q03",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Según la tabla 2.1 de SI 3, ¿cuántos metros cuadrados por persona se estiman en plantas de vivienda?",
+      "o": [
+        "1 m² por persona",
+        "3 m² por persona",
+        "20 m² por persona",
+        "10 m² por persona"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 2.1 de SI 3 asigna 20 m² por persona a las plantas de vivienda (uso residencial vivienda).",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q04",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué densidad de ocupación usa SI 3 para las plantas o zonas de oficinas?",
+      "o": [
+        "1,5 metros cuadrados por persona",
+        "40 metros cuadrados por persona",
+        "5 metros cuadrados por persona",
+        "10 metros cuadrados por persona"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 2.1 de SI 3, uso administrativo, fija 10 m² por persona en plantas o zonas de oficinas.",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q05",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Según la tabla 2.1 de SI 3, ¿qué densidad corresponde a un aparcamiento no robotizado que no está vinculado a una actividad sujeta a horarios?",
+      "o": [
+        "40 metros cuadrados por persona",
+        "20 metros cuadrados por persona",
+        "15 metros cuadrados por persona",
+        "10 metros cuadrados por persona"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 2.1: aparcamiento en otros casos, 40 m² por persona. Si está vinculado a una actividad sujeta a horarios, 15 m² por persona.",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q06",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Con cuántas personas como máximo cuenta una planta con una sola salida de planta?",
+      "o": [
+        "Hasta 50 personas, como regla general en todo el edificio",
+        "Hasta 100 personas, salvo las excepciones de la tabla 3.1",
+        "Hasta 500 personas, sin excepciones en ningún caso",
+        "Hasta 25 personas por planta, con independencia del uso del edificio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 3.1 de SI 3 admite una única salida de planta cuando la ocupación no excede de 100 personas. Las 500 personas valen solo para la salida de un edificio de viviendas, en el conjunto del edificio.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q07",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Con una sola salida de planta y sin excepciones aplicables, ¿cuál es el límite general de la longitud del recorrido de evacuación hasta esa salida?",
+      "o": [
+        "15 metros",
+        "25 metros",
+        "50 metros",
+        "100 metros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Tabla 3.1 de SI 3: 25 m como regla general; 35 m en Aparcamiento y hasta 50 m en los supuestos previstos para salida directa a espacio exterior seguro con ocupación de hasta 25 personas o para espacios al aire libre de riesgo irrelevante. Véase también la nota 1.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q08",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Con una única salida y fuera de las excepciones de la tabla 3.1, ¿cuál es el máximo de altura de evacuación descendente?",
+      "o": [
+        "10 metros",
+        "18 metros",
+        "50 metros",
+        "28 metros"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 3.1: 28 m. En uso Residencial Público, como máximo la segunda planta sobre la de salida; la nota (2) admite 28 m si el establecimiento no excede de 20 plazas de alojamiento y tiene detección y alarma. Ascendente: 10 m.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q09",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Sin excepciones ni incrementos aplicables, ¿cuál es el límite general del recorrido hasta alguna salida en una planta con varias salidas?",
+      "o": [
+        "50 metros",
+        "25 metros",
+        "75 metros",
+        "100 metros"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 3.1: 50 m con más de una salida de planta. Entre las excepciones figuran 35 m en zonas con ocupantes que duermen y 75 m en espacios al aire libre de riesgo irrelevante.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q10",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuánto puede medir el recorrido desde el origen hasta el primer punto con al menos dos recorridos alternativos en plantas de hospitalización?",
+      "o": [
+        "10 metros",
+        "15 metros",
+        "25 metros",
+        "50 metros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 3.1 de SI 3 limita a 15 m ese recorrido en plantas de hospitalización o de tratamiento intensivo del uso hospitalario.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q11",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo pueden aumentarse un 25% los recorridos de evacuación de la tabla 3.1?",
+      "o": [
+        "Cuando el edificio sea de uso residencial vivienda y tenga menos de 10 plantas",
+        "Cuando el garaje esté ventilado de forma natural y sin rociadores",
+        "Cuando el sector esté protegido con una instalación automática de extinción",
+        "Cuando el edificio disponga de ascensor de emergencia y bomberos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Nota 1 de la tabla 3.1 de SI 3: la longitud puede aumentarse un 25% en sectores de incendio protegidos con una instalación automática de extinción.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q12",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuáles son el mínimo y máximo de anchura de cada hoja de puerta de evacuación?",
+      "o": [
+        "Entre 0,50 y 1,00 metros",
+        "Entre 0,80 y 1,50 metros",
+        "Entre 0,45 y 1,20 metros",
+        "Entre 0,60 y 1,23 metros"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 4.1 de SI 3: la anchura de toda hoja de puerta no debe ser menor que 0,60 m ni exceder de 1,23 m.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1"
+    },
+    {
+      "id": "e27-q13",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Según la regla general de la tabla 4.1 de SI 3, ¿cómo se dimensionan los pasillos y rampas de evacuación?",
+      "o": [
+        "Anchura de al menos P/200 y no inferior a 1,00 m",
+        "Anchura de al menos P/100 y no inferior a 0,80 m",
+        "Anchura de al menos P/200 y no inferior a 0,80 m",
+        "Anchura de al menos P/150 y no inferior a 1,20 m"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 4.1: A ≥ P/200 y A ≥ 1,00 m, siendo P el número de personas que pasan por el elemento.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1"
+    },
+    {
+      "id": "e27-q14",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Desde qué anchura de escalera empieza a tabularse en la tabla 4.2 de SI 3 la capacidad de evacuación?",
+      "o": [
+        "0,60 metros",
+        "1,00 metros",
+        "1,50 metros",
+        "2,00 metros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 4.2 empieza en 1,00 m de anchura y sube de 0,10 en 0,10 m hasta 2,40 m.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.2"
+    },
+    {
+      "id": "e27-q15",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Al dimensionar la salida de planta en el desembarco de una escalera, ¿qué flujo se añade si su número total de usuarios no es menor que el valor calculado por anchura?",
+      "o": [
+        "80A personas, con A igual a la anchura del desembarco en metros",
+        "100A personas, con A igual a la anchura del desembarco en metros",
+        "160A personas, con A igual a la anchura del desembarco en metros",
+        "El flujo se calcula solo con el número de ocupantes de la planta"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Apartado 4.1, punto 3: en el desembarco, el flujo se estima en 160 A personas (A, anchura en metros) o en el número de personas que usa la escalera en todas sus plantas, si es menor.",
+      "src": "CTE DB-SI, SI 3, apartado 4.1, punto 3"
+    },
+    {
+      "id": "e27-q16",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo deben al menos dos salidas de planta conducir a dos escaleras diferentes?",
+      "o": [
+        "Cuando el edificio tenga más de diez plantas sobre rasante y sótano practicable",
+        "Cuando el uso sea hospitalario y el edificio tenga más de 100 camas",
+        "Cuando el garaje tenga más de 500 m² y dos plantas bajo rasante",
+        "Cuando la altura de evacuación descendente obliga a más de una salida, o más de 50 personas deben salvar más de 2 m en sentido ascendente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 3.1 de SI 3: si la altura descendente obliga a más de una salida, o si más de 50 personas deben salvar en sentido ascendente más de 2 m, al menos dos salidas conducen a dos escaleras distintas.",
+      "src": "CTE DB-SI, SI 3, apartado 3.1, tabla 3.1"
+    },
+    {
+      "id": "e27-q17",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué densidad de ocupación asigna SI 3 a las aulas (excepto escuelas infantiles)?",
+      "o": [
+        "2,5 metros cuadrados por persona",
+        "5 metros cuadrados por persona",
+        "1,5 metros cuadrados por persona",
+        "10 metros cuadrados por persona"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Tabla 2.1 de SI 3, uso docente: 1,5 m² por persona en aulas, excepto las de escuelas infantiles (2 m²).",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q18",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cómo se calculan los pasos entre filas fijas de asientos en cines, teatros o auditorios?",
+      "o": [
+        "30 centímetros en cualquier caso, con independencia del número de asientos",
+        "Según el número de asientos y el número de extremos de salida de la fila",
+        "Un metro entre filas y 1,20 metros cada 25 filas, en todo caso",
+        "No se necesitan pasos entre filas si hay dos salidas de planta"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Tabla 4.1 de SI 3: el ancho del paso depende del número de asientos y de si la fila tiene salida por uno o por dos extremos. Cada 25 filas, como máximo, un paso de 1,20 m como mínimo.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1"
+    },
+    {
+      "id": "e27-q19",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué establece la sección SI 4 del DB SI?",
+      "o": [
+        "La evacuación de los ocupantes y el dimensionado de salidas y pasillos",
+        "La intervención de los bomberos y la dotación de hidrantes exteriores",
+        "Las instalaciones de protección contra incendios y su señalización",
+        "La resistencia al fuego de la estructura y de los materiales de acabado"
+      ],
+      "a": [
+        2
+      ],
+      "e": "SI 4 trata la dotación de instalaciones de protección contra incendios (apartado 1) y la señalización de las instalaciones manuales (apartado 2).",
+      "src": "CTE DB-SI, SI 4, apartados 1 y 2"
+    },
+    {
+      "id": "e27-q20",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué zonas tienen ocupación nula en la tabla 2.1 de SI 3?",
+      "o": [
+        "Pasillos con público, escaleras y rellanos de la planta de acceso",
+        "Escaleras protegidas y pasillos protegidos del edificio",
+        "Garajes y zonas de trasteros vinculados a las viviendas del edificio",
+        "Zonas de ocupación ocasional de mantenimiento, como salas de máquinas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 2.1 de SI 3: ocupación nula en zonas de ocupación ocasional accesibles solo para mantenimiento, como salas de máquinas y locales para material de limpieza.",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q21",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo debe abrir una puerta de salida en el sentido de la evacuación?",
+      "o": [
+        "Si está prevista para más de 10 ocupantes del recinto, o para más de 50 en vivienda y 25 en los demás casos",
+        "Si está prevista para más de 50 ocupantes del recinto, o para más de 200 en vivienda y 100 en los demás casos",
+        "Si está prevista para más de 25 ocupantes del recinto, o para más de 100 en vivienda y 50 en los demás casos",
+        "Si está prevista para más de 100 ocupantes del recinto, o para más de 500 en vivienda y 200 en los demás casos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 6.3 de SI 3 exige apertura en el sentido de la evacuación por encima de 50 ocupantes del recinto, o de 200 personas en uso Residencial Vivienda y 100 en los demás usos.",
+      "src": "CTE DB-SI, SI 3, apartado 6 (puertas)"
+    },
+    {
+      "id": "e27-q22",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En una puerta de evacuación de una zona con público no familiarizado con ella, ¿qué dispositivo de apertura se considera adecuado abriendo en el sentido de la evacuación?",
+      "o": [
+        "Manilla o pulsador conforme a la norma UNE-EN 1125, sin barra alguna",
+        "Manilla o pulsador conforme a la norma UNE-EN 179, sin barra alguna",
+        "Barra horizontal de empuje o de deslizamiento conforme a la norma UNE-EN 1125",
+        "Barra horizontal de empuje conforme a la norma UNE-EN 179, sin manilla"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 6.2 de SI 3 admite manilla o pulsador UNE-EN 179 cuando la mayoría del público conoce la puerta. Si no la conoce y la puerta abre en el sentido de la evacuación (apartado 6.3), la barra horizontal de empuje o de deslizamiento UNE-EN 1125 satisface el requisito funcional.",
+      "src": "CTE DB-SI, SI 3, apartado 6 (puertas)"
+    },
+    {
+      "id": "e27-q23",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En una puerta peatonal automática corredera, en caso de fallo eléctrico, ¿qué fuerza máxima puede exigirse para abrirla por simple empuje en el sentido de la evacuación?",
+      "o": [
+        "25 N",
+        "220 N",
+        "150 N",
+        "65 N"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Apartado 6.5.a: puerta peatonal automática corredera o plegable, 220 N; la apertura abatible no se admite en itinerario accesible DB SUA. Abatibles (6.5.b): 150 N, o 25 N en itinerario accesible (65 N si son resistentes al fuego).",
+      "src": "CTE DB-SI, SI 3, apartado 6 (puertas)"
+    },
+    {
+      "id": "e27-q24",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué señal se coloca junto a una puerta que no es salida y que puede inducir a error en la evacuación?",
+      "o": [
+        "El rótulo «Salida de emergencia», en lugar visible y sobre la hoja de la puerta",
+        "El rótulo «Salida», colocado sobre la hoja de la puerta y con flecha descendente",
+        "El rótulo «Sin salida», en lugar visible y en ningún caso sobre la hoja de la puerta",
+        "La señal de zona de refugio, colocada en el suelo frente a la puerta"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 7.1.e de SI 3 exige el rótulo «Sin salida» junto a esas puertas, en lugar fácilmente visible y nunca sobre las hojas.",
+      "src": "CTE DB-SI, SI 3, apartado 7 (señalización)"
+    },
+    {
+      "id": "e27-q25",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué normas deben cumplir las señales fotoluminiscentes de evacuación y su mantenimiento?",
+      "o": [
+        "Las normas UNE 23034, 23007-14 y 23500, con mantenimiento conforme a la UNE 23580",
+        "Las normas UNE-EN 54-2 y 54-4, con mantenimiento conforme a la UNE-EN 54-14",
+        "Las normas UNE 23035-1, 23035-2 y 23035-4, con mantenimiento conforme a la UNE 23035-3",
+        "Las normas UNE 23091 y 23400, con mantenimiento conforme a la UNE 23092"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado 7.2 de SI 3 remite para señales fotoluminiscentes a las normas UNE 23035-1, UNE 23035-2 y UNE 23035-4, y a la UNE 23035-3 para su mantenimiento.",
+      "src": "CTE DB-SI, SI 3, apartado 7 (señalización)"
+    },
+    {
+      "id": "e27-q26",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo se exige un sistema de control del humo de incendio en un establecimiento de uso comercial o de pública concurrencia, excluidos los atrios?",
+      "o": [
+        "Cuando su ocupación exceda de 1.000 personas",
+        "Cuando su superficie construida exceda de 1.000 m²",
+        "Cuando su ocupación exceda de 500 personas",
+        "Cuando su ocupación exceda de 2.000 personas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 8.1.b de SI 3 lo exige en uso comercial o pública concurrencia cuando la ocupación exceda de 1.000 personas. En atrios, el umbral es de 500 personas.",
+      "src": "CTE DB-SI, SI 3, apartado 8 (control del humo)"
+    },
+    {
+      "id": "e27-q27",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En las zonas de refugio para evacuación de personas con discapacidad, ¿cuántas plazas para usuario de silla de ruedas se prevén?",
+      "o": [
+        "Una plaza por cada 33 ocupantes o fracción",
+        "Una plaza por cada 200 ocupantes o fracción",
+        "Una plaza por cada 50 ocupantes o fracción",
+        "Una plaza por cada 100 ocupantes o fracción"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El apartado 9.1 de SI 3 prevé una plaza para silla de ruedas por cada 100 ocupantes o fracción, y una para otra movilidad reducida por cada 33 ocupantes o fracción, salvo en vivienda.",
+      "src": "CTE DB-SI, SI 3, apartado 9 (evacuación de personas con discapacidad)"
+    },
+    {
+      "id": "e27-q28",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En uso comercial o de pública concurrencia, en evacuación descendente, ¿hasta qué altura de evacuación se admiten escalera no protegida y escalera protegida?",
+      "o": [
+        "20 m la no protegida y 28 m la protegida",
+        "14 m la no protegida y 28 m la protegida",
+        "10 m la no protegida y 14 m la protegida",
+        "10 m la no protegida y 20 m la protegida"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 5.1 de SI 3, para escaleras de evacuación descendente, permite en uso comercial y de pública concurrencia escalera no protegida hasta 10 m y protegida hasta 20 m. Los 14 y 28 m son de uso administrativo, docente y vivienda.",
+      "src": "CTE DB-SI, SI 3, apartado 5, tabla 5.1"
+    },
+    {
+      "id": "e27-q29",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Como regla general, ¿qué eficacia y qué recorrido máximo se exigen a los extintores portátiles de un edificio?",
+      "o": [
+        "Eficacia 34A-144B y 15 m de recorrido desde todo origen de evacuación",
+        "Eficacia 21A-113B y 25 m de recorrido desde todo origen de evacuación",
+        "Eficacia 13A-89B y 10 m de recorrido desde todo origen de evacuación",
+        "Eficacia 21A-113B y 15 m de recorrido desde todo origen de evacuación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 1.1 de SI 4 exige, en general, extintores portátiles de eficacia 21A-113B a 15 m de recorrido como máximo desde todo origen de evacuación.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)"
+    },
+    {
+      "id": "e27-q30",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En uso residencial vivienda, ¿cuándo se exige columna seca según la tabla 1.1 de SI 4?",
+      "o": [
+        "Cuando la altura de evacuación exceda de 28 m",
+        "Cuando la altura de evacuación exceda de 15 m",
+        "Cuando la altura de evacuación exceda de 50 m",
+        "Cuando la altura de evacuación exceda de 24 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 1.1 de SI 4 exige columna seca en uso residencial vivienda si la altura de evacuación excede de 24 m. Los municipios pueden sustituirla por BIE en ciertos casos.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)"
+    },
+    {
+      "id": "e27-q31",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Según la tabla 2.1 de SI 3, ¿qué densidad de ocupación se aplica a las áreas de venta de un establecimiento comercial situadas en sótano, planta baja o entreplanta?",
+      "o": [
+        "5 metros cuadrados por persona",
+        "1,5 metros cuadrados por persona",
+        "2 metros cuadrados por persona",
+        "3 metros cuadrados por persona"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Tabla 2.1, uso Comercial: 2 m² por persona en sótano, baja y entreplanta, y 3 m² por persona en las plantas restantes.",
+      "src": "CTE DB-SI, SI 3, apartado 2.1, tabla 2.1"
+    },
+    {
+      "id": "e27-q32",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Al repartir los ocupantes entre varias salidas para calcular su anchura, ¿qué hipótesis impone el apartado 4.1 de SI 3?",
+      "o": [
+        "Se supone inutilizada la mitad de las salidas del recinto",
+        "Se reparten por igual entre ellas, sin bloquear salida alguna",
+        "Se supone inutilizada la salida más próxima al origen de evacuación",
+        "Se supone inutilizada una de las salidas, la más desfavorable"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Apartado 4.1: se calcula suponiendo inutilizada una salida, bajo la hipótesis más desfavorable. Las escaleras protegidas o compartimentadas no se bloquean.",
+      "src": "CTE DB-SI, SI 3, apartado 4.1 (asignación de ocupantes)"
+    },
+    {
+      "id": "e27-q33",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Según la tabla 4.1 de SI 3, ¿cómo se dimensiona la anchura de puertas y pasos de un recorrido de evacuación?",
+      "o": [
+        "A ≥ P/200, con un mínimo de 0,80 m",
+        "A ≥ P/160, con un mínimo de 0,80 m",
+        "A ≥ P/100, con un mínimo de 0,60 m",
+        "A ≥ P/200, con un mínimo de 1,00 m"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 4.1: puertas y pasos A ≥ P/200 y no menos de 0,80 m. En uso Hospitalario el mínimo es 1,05 m, incluso en puertas de habitación.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1"
+    },
+    {
+      "id": "e27-q34",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En el cálculo de una escalera protegida, ¿qué capacidad de refugio aporta cada metro cuadrado de su superficie útil?",
+      "o": [
+        "1 persona por metro cuadrado",
+        "3 personas por metro cuadrado",
+        "5 personas por metro cuadrado",
+        "2 personas por metro cuadrado"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Tabla 4.1: E ≤ 3S + 160 AS. La superficie útil refugia 3 personas por m² y el desembarco aporta el flujo de 160 personas por metro de anchura.",
+      "src": "CTE DB-SI, SI 3, apartado 4.2, tabla 4.1"
+    },
+    {
+      "id": "e27-q35",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué añade una escalera especialmente protegida a las condiciones de una escalera protegida?",
+      "o": [
+        "Un vestíbulo de independencia en cada acceso de cada planta",
+        "Una compartimentación EI 120 y puertas EI2 60-C5 en todos sus accesos",
+        "Un vestíbulo de independencia solo en la planta de salida del edificio",
+        "Un ascensor de emergencia situado dentro del recinto de la escalera"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Anejo A: es protegida y además tiene un vestíbulo de independencia en cada acceso desde cada planta; no lo necesita si está abierta al exterior ni en la planta de salida si la evacuación es ascendente.",
+      "src": "CTE DB-SI, Anejo A (terminología)"
+    },
+    {
+      "id": "e27-q36",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿En qué zonas de uso Aparcamiento exige SI 3 un sistema de control del humo de incendio?",
+      "o": [
+        "En las que superen las tres plantas bajo rasante",
+        "En todas, tengan o no la consideración de aparcamiento abierto",
+        "En las que no tengan la consideración de aparcamiento abierto",
+        "Solo en los aparcamientos robotizados de más de 500 m²"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Apartado 8.1.a: se exige en los aparcamientos que no sean abiertos; la ventilación mecánica debe extraer 150 l/plaza·s y activarse mediante detección.",
+      "src": "CTE DB-SI, SI 3, apartado 8 (control del humo)"
+    },
+    {
+      "id": "e27-q37",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Desde qué altura de evacuación se exige zona de refugio o paso a un sector de incendio alternativo en un edificio de uso Comercial o Pública concurrencia?",
+      "o": [
+        "Más de 14 m",
+        "Más de 28 m",
+        "Más de 20 m",
+        "Más de 10 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Apartado 9.1: comercial y pública concurrencia, más de 10 m; residencial público, administrativo y docente, más de 14 m; vivienda, más de 28 m; aparcamiento de más de 1.500 m².",
+      "src": "CTE DB-SI, SI 3, apartado 9 (evacuación de personas con discapacidad)"
+    },
+    {
+      "id": "e27-q38",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cómo se señalizan los itinerarios accesibles que conducen a una zona de refugio?",
+      "o": [
+        "Con las señales de salida y el SIA, más el rótulo «ZONA DE REFUGIO»",
+        "Con el rótulo «ZONA DE REFUGIO» únicamente, sin símbolo de accesibilidad",
+        "Con la señal «Salida de emergencia» y el rótulo «Itinerario accesible»",
+        "Con el SIA en el pavimento y la señal «Sin salida» en la pared contigua"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Apartado 7.1.g: las señales de los párrafos a) a d) se acompañan del SIA y, si llevan a zona de refugio o a sector alternativo, del rótulo «ZONA DE REFUGIO».",
+      "src": "CTE DB-SI, SI 3, apartado 7 (señalización)"
+    },
+    {
+      "id": "e27-q39",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En un local de riesgo especial alto, ¿qué recorrido máximo se admite hasta un extintor, contando el situado en el exterior?",
+      "o": [
+        "20 m",
+        "25 m",
+        "10 m",
+        "15 m"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Nota (1) de la tabla 1.1: 15 m en riesgo medio o bajo y 10 m en riesgo alto, incluido el extintor exterior próximo a la puerta.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)"
+    },
+    {
+      "id": "e27-q40",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Qué tipo de boca de incendio equipada corresponde a un edificio de uso Residencial Vivienda?",
+      "o": [
+        "De 25 mm, mientras que en los demás usos es de 45 mm",
+        "De 25 mm, igual que en todos los demás usos",
+        "De 45 mm, igual que en todos los demás usos",
+        "De 45 mm, mientras que en los demás usos es de 25 mm"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Nota (2) de la tabla 1.1: los equipos son de tipo 45 mm, salvo en uso Residencial Vivienda, donde son de 25 mm.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)"
+    },
+    {
+      "id": "e27-q41",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo se exige columna seca en un aparcamiento según la tabla 1.1 de SI 4?",
+      "o": [
+        "Con más de cuatro plantas bajo rasante o más de tres sobre rasante",
+        "Con más de cinco plantas bajo rasante o más de cinco sobre rasante",
+        "Con más de dos plantas bajo rasante, sea cual sea su altura",
+        "Con más de tres plantas bajo rasante o más de cuatro sobre rasante"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 1.1, uso Aparcamiento: columna seca si hay más de tres plantas bajo rasante o más de cuatro sobre rasante, con tomas en todas sus plantas.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1 (dotación: extintores y columna seca)"
+    },
+    {
+      "id": "e27-q42",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿Cuándo exige la tabla 1.1 de SI 4 hidrantes exteriores con carácter general?",
+      "o": [
+        "Si la altura de evacuación descendente pasa de 28 m o la ascendente de 6 m",
+        "Si la altura de evacuación descendente pasa de 15 m o la ascendente de 10 m",
+        "Si la altura de evacuación descendente pasa de 50 m o la ascendente de 6 m",
+        "Si la altura de evacuación descendente pasa de 24 m o la ascendente de 10 m"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Tabla 1.1, en general: descendente mayor que 28 m o ascendente mayor que 6 m; también con densidad mayor que 1 persona/5 m² y entre 2.000 y 10.000 m².",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1"
+    },
+    {
+      "id": "e27-q43",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "En uso Residencial Vivienda, ¿cuándo se exige sistema de detección y de alarma de incendio?",
+      "o": [
+        "Si la altura de evacuación excede de 80 m",
+        "Si la altura de evacuación excede de 50 m",
+        "Si la altura de evacuación excede de 28 m",
+        "Si la altura de evacuación excede de 24 m"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Tabla 1.1, Residencial Vivienda: detección y alarma por encima de 50 m de altura de evacuación; la columna seca se exige a partir de 24 m.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1"
+    },
+    {
+      "id": "e27-q44",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "Con carácter general, ¿a partir de qué altura de evacuación exige la tabla 1.1 de SI 4 una instalación automática de extinción en todo el edificio?",
+      "o": [
+        "Una altura de evacuación mayor que 60 m",
+        "Una altura de evacuación mayor que 50 m",
+        "Una altura de evacuación mayor que 100 m",
+        "Una altura de evacuación mayor que 80 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Tabla 1.1, en general: por encima de 80 m. También se exige en cocinas de más de 20 kW en hospitalario o residencial público, o de 50 kW en los demás usos.",
+      "src": "CTE DB-SI, SI 4, apartado 1, tabla 1.1"
+    },
+    {
+      "id": "e27-q45",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "q": "¿A qué reglamento remite SI 4 para la señalización de las instalaciones manuales de protección contra incendios?",
+      "o": [
+        "Al Reglamento de instalaciones térmicas en los edificios (RD 1027/2007)",
+        "Al Reglamento de instalaciones de protección contra incendios (RIPCI)",
+        "Al Reglamento electrotécnico para baja tensión (RD 842/2002)",
+        "Al Reglamento de seguridad contra incendios en establecimientos industriales"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Apartado 2: la señalización de las instalaciones manuales se rige por el Reglamento de instalaciones de protección contra incendios, aprobado por el RD 513/2017.",
+      "src": "CTE DB-SI, SI 4, apartados 1 y 2"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e27-guia",
+      "title": "Especifico 27",
+      "d": "ESP",
+      "t": "Especifico 27",
+      "md": "El CTE, aprobado por el Real Decreto 314/2006, de 17 de marzo, tiene un DB SI con seis secciones, de SI 1 a SI 6.\nLa sección SI 3 regula la evacuación de ocupantes: cuántas salidas hay, cuánto pueden medir los recorridos y cuán alta puede ser la planta.\nLa ocupación depende del uso: vivienda, 20 metros cuadrados por persona; oficinas, 10; aulas salvo escuelas infantiles, 1,5.\nCon una sola salida de planta: hasta 100 personas, 25 m de recorrido y 28 m de altura descendente (10 m ascendente), salvo las excepciones de la tabla 3.1.\nCon varias salidas: recorrido de hasta 50 m, que baja a 35 m en zonas con ocupantes que duermen, plantas de hospitalización y plantas de escuela infantil o primaria.\nLas hojas de puerta miden entre 0,60 y 1,23 m; no confundir con el ancho del paso. El mínimo general para pasillos es de 1,00 m.\nPara dimensionar la salida de planta en el desembarco se añade el menor de 160 A (A es la anchura del desembarco en metros) y el número total de usuarios de la escalera.\nLas puertas de salida abren en el sentido de la evacuación si son para más de 50 ocupantes del recinto, o más de 200 en vivienda y 100 en otros usos; con público no familiarizado se usa barra UNE-EN 1125 y las automáticas admiten 220 N en correderas y 150 N en abatibles.\nLa señalización usa UNE 23034: «SALIDA», «Salida de emergencia» y «Sin salida»; las señales fotoluminiscentes siguen la serie UNE 23035.\nEl control de humo se exige en aparcamientos no abiertos, comercial o pública concurrencia con más de 1.000 personas y atrios con más de 500.\nSI 4 fija la dotación en la tabla 1.1 (extintores 21A-113B a 15 m, columna seca por encima de 24 m) y remite al RIPCI para señalizar las instalaciones manuales.\nLa ocupación se calcula sobre la superficie útil; en áreas de venta de comercial en sótano, baja y entreplanta son 2 m² por persona, y 3 m² en las demás plantas.\nCon varias salidas se reparte la ocupación suponiendo bloqueada una de ellas, la más desfavorable; las escaleras protegidas y las compartimentadas no se bloquean.\nPuertas y pasos: A ≥ P/200 y no menos de 0,80 m (1,05 m en hospitalario); pasillos y rampas, 1,00 m como mínimo.\nLa escalera protegida refugia 3 personas por metro cuadrado de su superficie y su capacidad es E ≤ 3S + 160 AS.\nLa especialmente protegida añade un vestíbulo de independencia en cada acceso desde cada planta.\nPersonas con discapacidad: zona de refugio o sector alternativo por encima de 28 m en vivienda, 14 m en residencial público, administrativo y docente, y 10 m en comercial y pública concurrencia.\nInstalaciones: extintor a 10 m en riesgo alto; BIE de 45 mm (25 mm en vivienda); columna seca en aparcamientos con más de tres plantas bajo rasante; hidrantes por encima de 28 m descendentes o 6 m ascendentes.\nDetección y alarma en vivienda por encima de 50 m; rociadores en todo edificio por encima de 80 m.\nLos itinerarios accesibles se señalizan con el SIA y, si llevan a una zona de refugio, con el rótulo «ZONA DE REFUGIO»."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Una sola salida de planta",
+      "ans": "Como regla general, hasta 100 personas y recorrido de hasta 25 m.",
+      "trap": "Las 500 personas son solo para el conjunto de un edificio de viviendas"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Altura de evacuación con una sola salida de planta",
+      "ans": "Límite general: 28 m en sentido descendente y 10 m en ascendente.",
+      "trap": "28 m es altura, no recorrido horizontal"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Ancho de hoja de puerta",
+      "ans": "Mínimo 0,60 m y máximo 1,23 m",
+      "trap": "Una puerta de 0,50 m no vale"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Pasillos y rampas",
+      "ans": "Como regla general, anchura de al menos P/200 y no inferior a 1,00 m.",
+      "trap": "No vale cualquier ancho estrecho"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Secciones del DB SI",
+      "ans": "Seis: SI 1 a SI 6",
+      "trap": "No son cinco ni ocho"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Sentido de apertura de puertas",
+      "ans": "Abre hacia la evacuación si es para más de 50 ocupantes del recinto, o más de 200 en vivienda y 100 en otros usos.",
+      "trap": "No depende solo del número total de la planta"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Control de humo (SI 3)",
+      "ans": "Aparcamientos no abiertos, comercial o pública concurrencia con más de 1.000 personas y atrios con más de 500.",
+      "trap": "Los 500 son para atrios; en comercial son 1.000"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Hipótesis de bloqueo",
+      "ans": "Al calcular anchuras se supone inutilizada una salida, la más desfavorable; las escaleras protegidas no se bloquean.",
+      "trap": "No se bloquea la salida más próxima al fuego, sino la más desfavorable"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Escalera especialmente protegida",
+      "ans": "Protegida más un vestíbulo de independencia en cada acceso de cada planta.",
+      "trap": "El vestíbulo no basta solo en la planta de salida"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Extintor en local de riesgo especial",
+      "ans": "15 m de recorrido en riesgo medio o bajo y 10 m en riesgo alto, contando el extintor de fuera.",
+      "trap": "En riesgo alto el recorrido se acorta, no se alarga"
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 27",
+      "cue": "Detección y rociadores en vivienda",
+      "ans": "Detección y alarma por encima de 50 m de altura de evacuación; rociadores, por encima de 80 m en cualquier uso.",
+      "trap": "Los 24 m son de columna seca, no de detección"
+    }
+  ]
+}

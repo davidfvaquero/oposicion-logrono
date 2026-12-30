@@ -1,0 +1,644 @@
+{
+  "sources": {
+    "RD 487/2022, preámbulo": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), preámbulo"
+    },
+    "RD 487/2022, art. 1": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 1"
+    },
+    "RD 487/2022, art. 2": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 2 (definiciones)"
+    },
+    "RD 487/2022, art. 3": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 3"
+    },
+    "RD 487/2022, art. 5": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 5 (responsabilidades)"
+    },
+    "RD 487/2022, art. 5.2 (mod. RD 614/2024)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 5.2, modificado por el Real Decreto 614/2024"
+    },
+    "RD 487/2022, art. 7": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 7"
+    },
+    "RD 487/2022, art. 13 y 14": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículos 13 y 14"
+    },
+    "RD 487/2022, art. 15": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 15"
+    },
+    "RD 487/2022, anexo III, parte A.7 (ACS)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo III, parte A, apartado 7 (agua caliente sanitaria)"
+    },
+    "RD 487/2022, anexo III, parte A.6 y anexo IV, parte B.3": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo III, parte A, apartado 6, y anexo IV, parte B.3 (agua fría)"
+    },
+    "RD 487/2022, anexo IV, parte B.5": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo IV, parte B.5 (desinfección térmica del ACS)"
+    },
+    "RD 487/2022, anexo V, parte B.1 (sin purga)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo V, parte B.1, apartado 4.a (muestra sin purga)"
+    },
+    "RD 487/2022, anexo V, parte C (tabla 3)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo V, parte C, tabla 3 (frecuencia mínima de muestreo)"
+    },
+    "RD 487/2022, anexo VIII, parte A y B.1 (tabla 7)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo VIII, partes A y B.1, tabla 7 (medidas según resultados en agua sanitaria)"
+    },
+    "RD 487/2022, anexo VIII, parte B.2 (tabla 8)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo VIII, parte B.2, tabla 8 (medidas según resultados en torres)"
+    },
+    "RD 487/2022, anexo VI, parte A.2 (tabla 4)": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo VI, parte A.2, tabla 4 (conservación y transporte de muestras)"
+    },
+    "RD 487/2022, anexo VI, parte A.2.3": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo VI, parte A.2.3 (transporte de muestras a distintas temperaturas)"
+    },
+    "RD 487/2022, anexo III, parte A.7.c": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo III, parte A, apartado 7.c (temperatura en interacumuladores)"
+    },
+    "RD 487/2022, anexo IV, parte A.5": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo IV, parte A, apartado 5 (periodicidad de limpieza y desinfección)"
+    },
+    "RD 487/2022, anexo IV, parte B.1.2": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), anexo IV, parte B.1, apartado 2 (revisión de puntos terminales)"
+    },
+    "RD 487/2022, art. 8.2.a": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 8.2.a (diagnóstico inicial del PPCL)"
+    },
+    "RD 487/2022, art. 8.5": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 8.5 (conservación de registros)"
+    },
+    "RD 487/2022, art. 11.2": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 11.2 (procedimientos documentados de toma de muestras)"
+    },
+    "RD 487/2022, art. 18.5": {
+      "name": "Real Decreto 487/2022 (BOE A-2022-10297, texto consolidado), artículo 18.5 (cualificación del personal de tratamiento)"
+    }
+  },
+  "questions": [
+    {
+      "id": "e19-q01",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿Cuál es el objeto del Real Decreto 487/2022?",
+      "o": [
+        "Establecer las medidas de prevención y control de la legionelosis en las instalaciones de riesgo",
+        "Fijar los requisitos de las piscinas de uso público y de las aguas de baño continentales",
+        "Aprobar el Reglamento de instalaciones térmicas en los edificios y sus instrucciones técnicas",
+        "Regular las condiciones sanitarias del agua de consumo humano en toda la red de abastecimiento pública"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 1 fija como objeto la prevención y control de la legionelosis en instalaciones que utilizan agua y pueden difundir aerosoles. Deroga el RD 865/2003 (disposición derogatoria única).",
+      "src": "RD 487/2022, art. 1"
+    },
+    {
+      "id": "e19-q02",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿A qué instalaciones se aplica el RD 487/2022?",
+      "o": [
+        "A todas las instalaciones de agua de los edificios, incluidas las viviendas unifamiliares",
+        "Solo a las torres de refrigeración y a los condensadores evaporativos de uso industrial, comercial o terciario",
+        "Únicamente a los edificios de uso sanitario y a las instalaciones deportivas públicas",
+        "A las que puedan ser focos de exposición humana y propagación de la legionelosis, como las del anexo I"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 3.1 lo aplica a las instalaciones susceptibles de convertirse en focos de exposición humana durante su funcionamiento, pruebas o mantenimiento, como las del anexo I.",
+      "src": "RD 487/2022, art. 3"
+    },
+    {
+      "id": "e19-q03",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿Qué instalaciones quedan excluidas del ámbito del RD 487/2022?",
+      "o": [
+        "Las fuentes ornamentales con difusión de aerosoles y las transitables",
+        "Las de edificios de uso exclusivo de vivienda, sin excepción posible",
+        "Las instalaciones de riego por aspersión en campos de golf y zonas deportivas municipales",
+        "Las de edificios de uso exclusivo de vivienda, salvo que afecten al ambiente exterior"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El art. 3.2 excluye las instalaciones de edificios de uso exclusivo de vivienda que no afecten al exterior. No obstante, ante sospecha de riesgo para la salud, la autoridad sanitaria puede exigir medidas de control.",
+      "src": "RD 487/2022, art. 3"
+    },
+    {
+      "id": "e19-q04",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el RD 487/2022, la biocapa o biofilm es:",
+      "o": [
+        "El conjunto de biocidas autorizados para desinfectar una instalación y su dosificación",
+        "El sedimento inorgánico que se acumula en el fondo de los depósitos de agua",
+        "Una capa de microorganismos, proteínas y depósitos que se adhiere a las superficies",
+        "La espuma que se forma en la superficie de las torres de refrigeración"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 2.4 define la biocapa o biofilm como un conjunto de microorganismos, proteínas extracelulares, depósitos o precipitados minerales y otros compuestos que forman una capa adherida a una superficie.",
+      "src": "RD 487/2022, art. 2"
+    },
+    {
+      "id": "e19-q05",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿Qué es un punto terminal según el RD 487/2022?",
+      "o": [
+        "La toma de muestra situada en el retorno de la torre de refrigeración",
+        "Cualquier punto de salida de agua susceptible de producir aerosoles, como duchas o grifos",
+        "El último registro de la red de saneamiento antes de la acometida municipal y del pozo de registro",
+        "El punto del circuito donde se inyecta el biocida de forma automática"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 2.17 define el punto terminal como cualquier punto de salida de agua susceptible de producir aerosoles (duchas, grifos, etc.).",
+      "src": "RD 487/2022, art. 2"
+    },
+    {
+      "id": "e19-q06",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Se consideran instalaciones prioritarias las de locales o edificios que atienden a:",
+      "o": [
+        "Personas de especial vulnerabilidad, como centros sanitarios, sociosanitarios y penitenciarios",
+        "Personas de paso, como estaciones, aeropuertos y centros comerciales de gran aforo y rotación de público",
+        "Trabajadores de industrias con exposición al agua caliente y a aerosoles",
+        "Usuarios de instalaciones deportivas y de piscinas descubiertas de verano"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 2.11 define como instalaciones prioritarias las de personas de especial vulnerabilidad: centros sanitarios, sociosanitarios y penitenciarios, y cualquier otro que determine la autoridad sanitaria.",
+      "src": "RD 487/2022, art. 2"
+    },
+    {
+      "id": "e19-q07",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "En una instalación explotada por una empresa distinta de la propietaria, ¿quién responde del cumplimiento del RD 487/2022?",
+      "o": [
+        "La persona propietaria, siempre, aunque la explote otra empresa",
+        "La empresa externa que hace la limpieza y la desinfección de la instalación",
+        "El responsable técnico del PPCL o del PSL, que asume la responsabilidad legal",
+        "La persona explotadora, salvo que se acredite fehacientemente que la responsabilidad corresponde a la propietaria"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 5.2, modificado por el RD 614/2024, hace responsable a la persona explotadora, salvo que se acredite fehacientemente que la responsabilidad es de la propietaria.",
+      "src": "RD 487/2022, art. 5.2 (mod. RD 614/2024)"
+    },
+    {
+      "id": "e19-q08",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Las torres de refrigeración y condensadores evaporativos deben notificarse a la autoridad sanitaria:",
+      "o": [
+        "En el mes siguiente a su instalación, sin obligación de notificar la baja",
+        "En los tres meses siguientes a su puesta en funcionamiento y cada año después, sin notificar la baja",
+        "En el plazo de un mes desde la puesta en funcionamiento y desde el cese definitivo o la baja",
+        "Solo cuando la autoridad sanitaria lo requiera por una inspección o un brote"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 5.3 obliga a notificarlas en el plazo de un mes desde la puesta en funcionamiento, y en el plazo de un mes desde el cese definitivo o la baja.",
+      "src": "RD 487/2022, art. 5"
+    },
+    {
+      "id": "e19-q09",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Entre los principios de las medidas preventivas del artículo 7 está:",
+      "o": [
+        "Aumentar la presión del circuito para impedir la formación de biocapa",
+        "Controlar la temperatura del agua y desinfectarla para evitar la multiplicación",
+        "Mantener el agua estancada en los tramos de menor uso de la red",
+        "Sustituir los biocidas químicos por filtración mecánica en todos los casos y en toda la red"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 7.2 recoge cuatro principios: evitar suciedad y estancamientos, controlar la temperatura y desinfectar, minimizar aerosoles y aplicar medidas correctoras.",
+      "src": "RD 487/2022, art. 7"
+    },
+    {
+      "id": "e19-q10",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "El titular de una instalación de riesgo puede optar entre:",
+      "o": [
+        "Elaborar un Plan de Prevención y Control de Legionella o un Plan Sanitario frente a Legionella",
+        "Aplicar el RD 487/2022 o el antiguo RD 865/2003, según su fecha de instalación y su potencia térmica",
+        "Contratar un seguro o presentar una declaración responsable anual de riesgos",
+        "Elaborar un plan propio o acogerse a la exención de la autoridad sanitaria local"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 7.1 permite optar entre un PPCL (artículo 8) y un PSL (artículo 9).",
+      "src": "RD 487/2022, art. 7"
+    },
+    {
+      "id": "e19-q11",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿Qué funciones tiene el responsable técnico del PPCL o del PSL?",
+      "o": [
+        "Aprobar el plan y remitirlo a la autoridad sanitaria para su autorización previa",
+        "Ejecutar materialmente la limpieza y firmar el certificado de cada instalación tratada",
+        "Sustituir al titular en la responsabilidad legal ante una inspección sanitaria",
+        "Elaborar, desarrollar, implantar y evaluar el plan y proponer medidas correctoras"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 5.12 atribuye al responsable técnico la elaboración, desarrollo, implantación y evaluación del plan, y proponer a la persona titular las medidas correctoras.",
+      "src": "RD 487/2022, art. 5"
+    },
+    {
+      "id": "e19-q12",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el preámbulo del RD 487/2022, ¿qué intervalo de multiplicación de Legionella fundamenta las medidas preventivas de control de temperatura?",
+      "o": [
+        "Por encima de 70 ºC, por lo que la desinfección térmica es contraproducente",
+        "Entre 50 ºC y 60 ºC, por lo que el acumulador debe quedarse en ese margen",
+        "Entre 20 ºC y 50 ºC",
+        "Entre 5 ºC y 15 ºC, por lo que el agua fría debe mantenerse tibia"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El preámbulo del RD 487/2022 indica que la legionela se multiplica entre 20 ºC y 50 ºC; de ahí los límites de temperatura del agua fría y caliente.",
+      "src": "RD 487/2022, preámbulo"
+    },
+    {
+      "id": "e19-q13",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el anexo III, ¿qué temperaturas se exigen en un acumulador final de ACS que no sea interacumulador de doble tanque y en la tubería de retorno, si existe?",
+      "o": [
+        "Por encima de 40 ºC en el acumulador y de 30 ºC en el retorno",
+        "Por encima de 50 ºC en el acumulador y de 45 ºC en el retorno",
+        "Por encima de 60 ºC en el acumulador y de 40 ºC en el retorno",
+        "Al menos 60 ºC en el acumulador y por encima de 50 ºC en el retorno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El anexo III.A.7.c exige un mínimo homogéneo de 60 ºC en acumuladores finales ordinarios; el 7.f exige más de 50 ºC en terminales y retorno, si lo hay.",
+      "src": "RD 487/2022, anexo III, parte A.7 (ACS)"
+    },
+    {
+      "id": "e19-q14",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "El agua fría de consumo humano en una instalación de riesgo debe mantenerse:",
+      "o": [
+        "Entre 20 ºC y 25 ºC, para evitar tanto el frío como el calor",
+        "Por debajo de 25 ºC, y solo se actúa si se superan 30 ºC",
+        "Lo más baja posible, procurando bajar de 20 ºC si el clima lo permite; si supera 25 ºC, se evalúa el riesgo",
+        "Por debajo de 15 ºC en todos los puntos de la red interior"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anexo III.A.6.a condiciona el objetivo de menos de 20 ºC al clima. El anexo IV.B.3 obliga a evaluar el riesgo si la medición supera 25 ºC.",
+      "src": "RD 487/2022, anexo III, parte A.6 y anexo IV, parte B.3"
+    },
+    {
+      "id": "e19-q15",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "En el marco de un PPCL, ¿con qué frecuencia mínima se muestrea Legionella en el agua de una torre de refrigeración?",
+      "o": [
+        "Semestralmente, salvo que la autoridad sanitaria diga otra cosa",
+        "Anualmente, junto con la revisión general de la instalación",
+        "Mensualmente, según la tabla 3 del anexo V",
+        "Trimestralmente, igual que en los sistemas de agua sanitaria"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 3 del anexo V fija frecuencia mensual. El art. 13.1 permite modificar parámetros y frecuencias si se opta por un PSL.",
+      "src": "RD 487/2022, anexo V, parte C (tabla 3)"
+    },
+    {
+      "id": "e19-q16",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "En el marco de un PPCL, ¿con qué frecuencia mínima se muestrea Legionella en los sistemas de agua sanitaria?",
+      "o": [
+        "Cada mes, como en las torres de refrigeración",
+        "Cada seis meses, si no hay casos declarados",
+        "Cada trimestre, según la tabla 3 del anexo V",
+        "Cada año, coincidiendo con la temporada de uso"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 3 del anexo V fija frecuencia trimestral. El art. 13.1 permite modificar parámetros y frecuencias si se opta por un PSL.",
+      "src": "RD 487/2022, anexo V, parte C (tabla 3)"
+    },
+    {
+      "id": "e19-q17",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Al tomar una muestra para Legionella, además del análisis microbiológico se determinan in situ:",
+      "o": [
+        "Hierro total, manganeso y sulfatos disueltos en el agua",
+        "Temperatura y conductividad; pH si condiciona al desinfectante y, en su caso, desinfectante residual",
+        "Dureza total, alcalinidad y cloruros del agua de la instalación en cada punto de consumo",
+        "Turbidez, color, olor y sabor del agua en el punto de muestreo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 14.1 exige medir in situ pH (si la eficacia del desinfectante depende del pH), temperatura, conductividad y, en su caso, desinfectante residual.",
+      "src": "RD 487/2022, art. 13 y 14"
+    },
+    {
+      "id": "e19-q18",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Una muestra tomada sin purga en un punto terminal representa:",
+      "o": [
+        "El agua del depósito o acumulador en ese momento",
+        "La calidad del agua que circula por el circuito de retorno en ese momento",
+        "La eficacia del biocida inyectado en la instalación",
+        "La colonización del propio grifo o ducha y de su tramo de tubería"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Sin purga se recoge el primer litro, que refleja la colonización del punto terminal; con purga se muestrea el agua circulante.",
+      "src": "RD 487/2022, anexo V, parte B.1 (sin purga)"
+    },
+    {
+      "id": "e19-q19",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "La desinfección térmica de un sistema de ACS frente a legionela consiste en:",
+      "o": [
+        "Llevar el acumulador a 60 ºC durante dos horas y 50 ºC en los puntos terminales del circuito",
+        "Mantener el acumulador a 70 ºC al menos dos horas y alcanzar 60 ºC en todos los puntos terminales",
+        "Llevar el acumulador a 70 ºC durante una hora y 50 ºC en los puntos terminales",
+        "Llevar el acumulador a 80 ºC durante una hora y 70 ºC en los puntos terminales"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Anexo IV.B.5.3: al menos dos horas a 70 ºC en acumulación y 60 ºC en todos los terminales; es un tratamiento, no una consigna ordinaria de servicio.",
+      "src": "RD 487/2022, anexo IV, parte B.5"
+    },
+    {
+      "id": "e19-q20",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Ante sospecha de que una instalación esté asociada con casos o un brote, ¿qué actuación puede ordenar la autoridad sanitaria?",
+      "o": [
+        "La limpieza y desinfección ordinaria con remuestreo a los 3 meses",
+        "La limpieza y desinfección de choque con remuestreo a los 15-30 días",
+        "La sustitución obligatoria de todos los puntos terminales del edificio",
+        "El cierre definitivo de la instalación sin posibilidad de reapertura"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 15.3.a incluye la limpieza y desinfección de choque con remuestreo a los 15-30 días, junto con la paralización o las reformas estructurales.",
+      "src": "RD 487/2022, art. 15"
+    },
+    {
+      "id": "e19-q21",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el anexo VI del RD 487/2022, si se toman muestras de agua a temperaturas muy diferentes, ¿cómo deben transportarse?",
+      "o": [
+        "En neveras separadas, sin mezclar muestras a temperaturas muy diferentes",
+        "En la misma nevera si se colocan en recipientes estancos",
+        "En la misma nevera si el tiempo de transporte es inferior a 24 horas",
+        "En la misma nevera siempre que ambas tengan neutralizante"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo VI.A.2.3 indica que las muestras de agua a temperaturas muy diferentes no se deben transportar en la misma nevera.",
+      "src": "RD 487/2022, anexo VI, parte A.2.3"
+    },
+    {
+      "id": "e19-q22",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "El recuento de Legionella en una torre de refrigeración alcanza 12.000 UFC/L. Según el anexo VIII, la actuación incluye:",
+      "o": [
+        "Parar la instalación, limpiar y desinfectar antes de reiniciar y remuestrear a los 15-30 días",
+        "Revisar los programas y valorar la limpieza, manteniendo el servicio y el régimen de purgas",
+        "Remuestrear a los 15-30 días sin parar la instalación, tras revisar el programa de mantenimiento",
+        "Mantener los programas actuales y repetir el análisis microbiológico en el muestreo mensual siguiente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla 8 exige, desde 10.000 UFC/L, parar la instalación y vaciarla en su caso, limpiar y desinfectar antes de reanudar el servicio y remuestrear a los 15-30 días.",
+      "src": "RD 487/2022, anexo VIII, parte B.2 (tabla 8)"
+    },
+    {
+      "id": "e19-q23",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Para el análisis de Legionella, ¿qué volumen mínimo y qué condiciones de tiempo y temperatura indica la tabla 4 del anexo VI?",
+      "o": [
+        "500 ml, con menos de 48 horas hasta el ensayo a temperatura ambiente y sin refrigeración",
+        "100 ml, con menos de 24 horas hasta el ensayo a 6-18 ºC y protegida de la luz solar",
+        "1.000 ml: menos de 24 horas a 6-18 ºC, o más de 24 y menos de 48 horas a 5 ± 3 ºC",
+        "1.000 ml, con menos de 72 horas hasta el ensayo a 5 ± 3 ºC y sin límite de temperatura"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La tabla 4 indica 1.000 ml; menos de 24 horas a 6-18 ºC o más de 24 y menos de 48 horas a 5 ± 3 ºC. El texto dice que tiempo y temperatura deberían ajustarse a la tabla.",
+      "src": "RD 487/2022, anexo VI, parte A.2 (tabla 4)"
+    },
+    {
+      "id": "e19-q24",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "En un interacumulador de doble tanque, el anexo III del RD 487/2022 exige que el agua almacenada alcance:",
+      "o": [
+        "Una temperatura mínima de 60 ºC, igual que en cualquier acumulador final de ACS del edificio",
+        "Una temperatura mínima de 70 ºC, superior a los 60 ºC del acumulador final ordinario",
+        "Una temperatura mínima de 65 ºC, con válvula mezcladora a la salida del depósito",
+        "Una temperatura mínima de 50 ºC, la misma que se pide en la tubería de retorno"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo III.A.7.c pide 60 ºC en acumuladores finales y eleva el mínimo a 70 ºC en los interacumuladores de doble tanque.",
+      "src": "RD 487/2022, anexo III, parte A.7.c"
+    },
+    {
+      "id": "e19-q25",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Salvo indicaciones específicas, ¿con qué frecuencia mínima debe hacerse la limpieza y desinfección general según el anexo IV del RD 487/2022?",
+      "o": [
+        "Una vez al año",
+        "Una vez cada seis meses",
+        "Una vez cada dos años",
+        "Una vez cada tres años"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El anexo IV.A.5 exige limpieza y desinfección al menos anual, salvo indicaciones específicas. También se realiza tras parada superior a un mes, salvo otro periodo fijado por la autoridad sanitaria, y en los demás supuestos previstos.",
+      "src": "RD 487/2022, anexo IV, parte A.5"
+    },
+    {
+      "id": "e19-q26",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "La revisión de los puntos terminales, grifos y duchas, de un sistema de agua sanitaria se realiza:",
+      "o": [
+        "Trimestralmente mediante muestra rotatoria, sin llegar a revisar todos los puntos cada año",
+        "Mensualmente mediante muestra rotatoria y, al menos una vez al año, en todos los puntos",
+        "Semanalmente en todos los puntos terminales de la instalación, sin muestreo rotatorio",
+        "Anualmente en todos los puntos terminales, junto con la limpieza general de la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El anexo IV.B.1.2 pide revisión mensual por muestra rotatoria y una pasada anual por todos los terminales; los de poco uso se abren además cada semana.",
+      "src": "RD 487/2022, anexo IV, parte B.1.2"
+    },
+    {
+      "id": "e19-q27",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "El diagnóstico inicial del PPCL debe incluir, entre otros datos:",
+      "o": [
+        "Un plano del circuito hidráulico con los puntos de muestreo, sin necesidad de señalar los de emisión de aerosoles, que son optativos",
+        "Un plano o esquema señalizado del circuito hidráulico, con puntos de muestreo y de posible emisión de aerosoles",
+        "El plan de autoprotección del edificio y las actas de la última inspección sanitaria",
+        "Un esquema de los puntos de consumo de ACS del edificio, sin datos del suministro ni de la red de distribución"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El art. 8.2.a exige datos técnicos y de funcionamiento y un plano o esquema señalizado con el circuito hidráulico, los puntos de toma de muestra y los de emisión de aerosoles.",
+      "src": "RD 487/2022, art. 8.2.a"
+    },
+    {
+      "id": "e19-q28",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "¿Durante cuánto tiempo deben conservarse la documentación y los registros del PPCL?",
+      "o": [
+        "Al menos diez años desde su generación, en soporte preferentemente electrónico",
+        "Al menos dos años desde su generación, salvo que la instalación sea prioritaria",
+        "Mientras dure la vida útil de la instalación y, después, un año más como mínimo",
+        "Al menos cinco años desde su generación, a disposición de la autoridad sanitaria"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El art. 8.5 obliga a conservar la documentación y los registros al menos cinco años desde su generación, a disposición de las autoridades sanitarias.",
+      "src": "RD 487/2022, art. 8.5"
+    },
+    {
+      "id": "e19-q29",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el artículo 11 del RD 487/2022, ¿cómo deben realizarse las tomas de muestras del PPCL?",
+      "o": [
+        "Según procedimientos documentados que figuran en el programa de muestreo y análisis del agua",
+        "Según el procedimiento que fije el laboratorio de análisis en cada caso",
+        "Según el protocolo del fabricante del biocida empleado, sin documentar el procedimiento",
+        "Según la práctica habitual de cada operario, siempre que se anote la fecha y la hora"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El art. 11.2 exige que la toma de muestras se haga según procedimientos documentados que figuren en el programa de muestreo y análisis del agua. El art. 11.3 exige que cada muestra pueda correlacionarse con la planificación, el transporte y el resultado.",
+      "src": "RD 487/2022, art. 11.2"
+    },
+    {
+      "id": "e19-q30",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "q": "Según el artículo 18.5 del RD 487/2022, sin perjuicio del régimen transitorio aplicable, el personal que desempeña la actividad relativa al programa de tratamiento debe poseer:",
+      "o": [
+        "La cualificación SEA492_2 o un certificado de profesionalidad que acredite sus unidades de competencia",
+        "El carné profesional de instalador autorizado de instalaciones térmicas y de fluidos del edificio",
+        "Una acreditación del fabricante del biocida empleado en la desinfección de la instalación",
+        "El título de Técnico Superior en Prevención de Riesgos Laborales con especialidad en higiene"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El art. 18.5 exige la cualificación SEA492_2 o certificado que acredite sus unidades de competencia, sin perjuicio del RD 830/2010 y del régimen transitorio aplicable.",
+      "src": "RD 487/2022, art. 18.5"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e19-guia",
+      "title": "Especifico 19",
+      "d": "ESP",
+      "t": "Especifico 19",
+      "md": "El RD 487/2022 regula la prevención y el control de la legionelosis en instalaciones que pueden emitir aerosoles.\nSe aplica a las instalaciones del anexo I y excluye las de uso exclusivo de vivienda, si no afectan al exterior; ante sospecha de riesgo la autoridad sanitaria puede exigir medidas de control.\nLa legionela se multiplica entre 20 ºC y 50 ºC; la biocapa o biofilm favorece su proliferación.\nEl titular (propietario o explotador) es responsable; si la explota otra empresa, responde la explotadora salvo que se acredite lo contrario.\nLas torres de refrigeración y condensadores evaporativos se notifican en el plazo de un mes desde la puesta en funcionamiento o desde el cese definitivo o la baja, según corresponda.\nLos cuatro principios preventivos son: evitar suciedad y estancamientos, controlar temperatura y desinfección, minimizar aerosoles y aplicar medidas correctoras.\nEl anexo III exige en el acumulador final ordinario de ACS al menos 60 ºC y más de 50 ºC en el retorno; el agua fría, lo más baja posible, procurando menos de 20 ºC.\nCon PPCL, el muestreo de Legionella es trimestral en agua sanitaria y mensual en torres; un PSL puede modificar parámetros y frecuencias.\nJunto a la muestra se miden temperatura y conductividad, pH si de él depende el efecto del desinfectante y desinfectante residual cuando corresponda.\nLa muestra sin purga refleja la colonización del punto terminal; con purga, el agua del circuito.\nLa desinfección térmica lleva el acumulador a 70 ºC al menos dos horas y los terminales a 60 ºC.\nAnte casos o brotes, la autoridad puede ordenar limpieza y desinfección de choque y remuestreo a los 15–30 días, entre otras medidas.\nEn torres de refrigeración, 10.000 UFC/L o más obliga a parar, vaciar en su caso, limpiar y desinfectar antes de reanudar el servicio.\nLas muestras para Legionella son de 1.000 ml como mínimo y se conservan a 6-18 ºC cuando el ensayo empieza en menos de 24 horas.\nLa limpieza y desinfección general es al menos anual, y también tras paradas de más de un mes; los puntos terminales se revisan cada mes por muestra rotatoria.\nEl PPCL exige plano señalizado del circuito, registros conservados cinco años y toma de muestras por entidad acreditada según UNE-EN ISO/IEC 17025.\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "20-50 ºC",
+      "ans": "Intervalo en el que se multiplica la legionela.",
+      "trap": "No es 30-40 ºC ni 50-60 ºC."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "60 / 50 ºC",
+      "ans": "Acumulador final ordinario de ACS (al menos 60 ºC) y retorno, si existe (más de 50 ºC).",
+      "trap": "No son 70/60 ºC: eso es la desinfección térmica."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "70 ºC 2 h",
+      "ans": "Desinfección térmica del acumulador (anexo IV, parte B.5).",
+      "trap": "No basta con 60 ºC en el acumulador: eso es el mínimo de servicio."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "trimestral",
+      "ans": "Con PPCL, muestreo de Legionella en agua sanitaria; en torres es mensual.",
+      "trap": "No se confundan agua sanitaria y torres."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "15-30 días",
+      "ans": "Plazo de remuestreo tras limpieza y desinfección de choque.",
+      "trap": "No son 48 horas ni tres meses."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 19",
+      "cue": "5 años",
+      "ans": "Conservación mínima de la documentación y registros del PPCL (art. 8.5).",
+      "trap": "No son dos años ni toda la vida útil de la instalación."
+    }
+  ]
+}

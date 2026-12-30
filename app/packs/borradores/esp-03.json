@@ -1,0 +1,647 @@
+{
+  "sources": {
+    "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "1"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Suministros complementarios o de seguridad": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2.3"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.1 Alumbrado de evacuación": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.1.1"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.2 Fuentes propias de energía": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2.2 Fuentes propias de energía",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Suministro de reserva": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2.3 Suministro de reserva",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Locales singulares": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "2.3 Locales singulares",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.2 Alumbrado ambiente o anti-pánico": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.1.2 Alumbrado ambiente o anti-pánico",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.3 Alumbrado de zonas de alto riesgo": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.1.3 Alumbrado de zonas de alto riesgo",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.1 Duración del alumbrado de evacuación": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.1.1 Duración del alumbrado de evacuación",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.3.2 Alumbrado de reemplazamiento": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.3.2 Alumbrado de reemplazamiento",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 3.4.2 Luminaria alimentada por fuente central": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "3.4.2 Luminaria alimentada por fuente central",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 4 Prescripciones de carácter general": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "4 Prescripciones de carácter general",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    },
+    "REBT (RD 842/2002), ITC-BT-28, apartado 5 Prescripciones para espectáculos": {
+      "name": "ITC-BT-28 Instalaciones en locales de pública concurrencia (REBT)",
+      "apartado": "5 Prescripciones para espectáculos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#ib-28"
+    }
+  },
+  "questions": [
+    {
+      "id": "e03-q01",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué locales de espectáculos y actividades recreativas son de pública concurrencia cualquiera que sea su capacidad de ocupación?",
+      "o": [
+        "bibliotecas, gimnasios, centros culturales y clubes",
+        "consultorios médicos, comercios y oficinas con público",
+        "cines, teatros, auditorios, estadios y salas de fiesta",
+        "templos, museos, hoteles, bares y estacionamientos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-BT-28 incluye en este grupo los locales de espectáculos y actividades recreativas sin umbral de aforo: cines, teatros, auditorios, estadios, plazas de toros, discotecas y salas de fiesta.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q02",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué locales de reunión, trabajo y usos sanitarios son de pública concurrencia cualquiera que sea su ocupación?",
+      "o": [
+        "comercios, oficinas con público, clubes sociales y gimnasios",
+        "bibliotecas, centros de enseñanza, consultorios médicos y salas de exposiciones",
+        "residencias de estudiantes, centros culturales, clubes y gimnasios",
+        "templos, museos, salas de conferencias, hospitales y guarderías"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Sin umbral de ocupación se incluyen templos, museos, salas de conferencias y congresos, casinos, hoteles, hostales, bares, restaurantes, aeropuertos, estaciones, hospitales, ambulatorios, sanatorios, asilos y guarderías. Lo demás de ese grupo solo entra con más de 50 personas.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q03",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "Dentro de la lista de locales de reunión, trabajo y usos sanitarios, ¿qué ejemplos incluye la ITC-BT-28 con el umbral de más de 50 personas?",
+      "o": [
+        "bibliotecas, centros de enseñanza, comercios y gimnasios",
+        "templos, museos, salas de conferencias y aeropuertos",
+        "hospitales, ambulatorios, sanatorios y guarderías",
+        "cines, teatros, auditorios y discotecas de cualquier aforo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Con más de 50 personas de ocupación prevista figuran bibliotecas, centros de enseñanza, consultorios médicos, establecimientos comerciales, oficinas con público, gimnasios, salas de exposiciones y clubes.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q04",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cómo se calcula la ocupación prevista de los locales de pública concurrencia?",
+      "o": [
+        "1 persona por cada 2,0 m² de superficie construida, incluidos pasillos y vestíbulos",
+        "1 persona por cada 0,5 m² de superficie útil, incluidos vestíbulos y pasillos",
+        "1 persona por cada 1,5 m² de superficie útil, excluidos solo los servicios",
+        "1 persona por cada 0,8 m² de superficie útil, excluidos pasillos, repartidores, vestíbulos y servicios"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Se calcula a razón de 1 persona por cada 0,8 m² de superficie útil, a excepción de pasillos, repartidores, vestíbulos y servicios.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q05",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué instrucción técnica establece requisitos particulares para las instalaciones de quirófanos y salas de intervención?",
+      "o": [
+        "la ITC-BT-18, por la puesta a tierra de las salas",
+        "la ITC-BT-40, sobre instalaciones generadoras de baja tensión",
+        "la ITC-BT-09, por el alumbrado de las salas de intervención",
+        "la ITC-BT-38, con requisitos particulares para quirófanos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La ITC-BT-28 remite los quirófanos y salas de intervención a la ITC-BT-38, que fija para ellos requisitos particulares.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q06",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué umbral de capacidad aplica la ITC-BT-28 a los locales no contemplados en los apartados anteriores, con independencia de la inclusión por condiciones BD2, BD3 o BD4?",
+      "o": [
+        "Más de 150 personas",
+        "Más de 100 personas",
+        "Más de 300 personas",
+        "Más de 50 personas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Además de los locales clasificados en condiciones BD2, BD3 y BD4 de la UNE 20.460-3, se aplica a cualquier local no contemplado antes que pase de 100 personas de ocupación.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q07",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál es el objeto de la ITC-BT-28?",
+      "o": [
+        "garantizar el suministro de fuerza para las máquinas de los locales",
+        "garantizar los servicios de seguridad y el alumbrado de evacuación",
+        "regular la iluminación ornamental y decorativa de las fachadas y calles",
+        "fijar la potencia mínima que se puede contratar en estos locales"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Su objeto es garantizar la correcta instalación y funcionamiento de los servicios de seguridad, en especial el alumbrado que facilita la evacuación segura o ilumina puntos vitales.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 1 Campo de aplicación"
+    },
+    {
+      "id": "e03-q08",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cómo se clasifica una alimentación automática de servicios de seguridad según la duración de la conmutación?",
+      "o": [
+        "sin corte, con corte breve y con corte largo",
+        "con corte corto, medio, largo y muy largo",
+        "sin corte, corte muy breve, breve, mediano y largo",
+        "continua, intermitente, automática y no automática"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La ITC-BT-28 distingue cinco categorías: sin corte, corte muy breve (0,15 s), breve (0,5 s), mediano (15 s) y largo (más de 15 s).",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad"
+    },
+    {
+      "id": "e03-q09",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál es el tiempo máximo de conmutación de la categoría de corte muy breve?",
+      "o": [
+        "0,05 segundos",
+        "0,50 segundos",
+        "0,15 segundos",
+        "1,50 segundos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Se llama corte muy breve a la alimentación automática disponible en 0,15 segundos como máximo.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad"
+    },
+    {
+      "id": "e03-q10",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál es el tiempo máximo de conmutación de la categoría de corte breve?",
+      "o": [
+        "0,15 segundos",
+        "0,05 segundos",
+        "1,50 segundos",
+        "0,50 segundos"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El corte breve es la alimentación automática disponible en 0,5 segundos como máximo. El alumbrado de emergencia se alimenta con corte breve.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad"
+    },
+    {
+      "id": "e03-q11",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál es el tiempo máximo de conmutación de la categoría de corte mediano?",
+      "o": [
+        "15 segundos",
+        "0,50 segundos",
+        "5 segundos",
+        "60 segundos"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El corte mediano es la alimentación automática disponible en 15 segundos como máximo. Por encima de ese tiempo el corte se considera largo.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad"
+    },
+    {
+      "id": "e03-q12",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué umbral de tiempo define una alimentación automática con corte largo?",
+      "o": [
+        "Como máximo 15 segundos",
+        "Como máximo 0,5 segundos",
+        "Más de 15 segundos",
+        "Como máximo 0,15 segundos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Con corte largo la alimentación automática está disponible en más de 15 segundos. Una disponibilidad de 0,15 segundos como máximo corresponde al corte muy breve.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2 Alimentación de los servicios de seguridad"
+    },
+    {
+      "id": "e03-q13",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué debe preverse en un esquema IT ante el primer defecto de aislamiento?",
+      "o": [
+        "un interruptor diferencial de 30 mA que corte al primer defecto, sin aviso",
+        "un vigilante de aislamiento que corte la instalación sin avisar",
+        "un controlador permanente de aislamiento con aviso acústico o visual",
+        "una puesta a tierra de menos de 37 ohmios en todo el local"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En un esquema IT debe preverse un controlador permanente de aislamiento que emita señal acústica o visual al primer defecto. La preferencia por no cortar al primer defecto se refiere a la elección de las medidas de protección.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q14",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué resistencia al fuego deben presentar los equipos y materiales de los servicios de seguridad?",
+      "o": [
+        "una resistencia al fuego de clase EI 30 en todos los casos previstos",
+        "Una resistencia al fuego de duración apropiada, por construcción o instalación",
+        "la que fije el fabricante en la placa de características",
+        "una resistencia al fuego de clase EI 120 en todos los casos previstos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Para que los servicios de seguridad funcionen en caso de incendio, los equipos deben presentar, por construcción o por instalación, una resistencia al fuego de duración apropiada.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q15",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál de estas es una fuente admitida para los servicios de seguridad?",
+      "o": [
+        "generadores independientes",
+        "una derivación de la misma línea que la alimentación normal",
+        "una toma directa de la red normal del mismo cuadro",
+        "un transformador conectado a la misma acometida"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La ITC-BT-28 (apartado 2.1) admite baterías de acumuladores, generadores independientes y derivaciones separadas de la red de distribución, efectivamente independientes de la alimentación normal.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q16",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué tipo de baterías no satisface generalmente las prescripciones de alimentación de los servicios de seguridad?",
+      "o": [
+        "las baterías de acumuladores de gel",
+        "las baterías de arranque de vehículos",
+        "las baterías estacionarias de plomo abierto",
+        "las baterías de vasos de níquel-cadmio"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-28 advierte de que las baterías de arranque de los vehículos no suelen cumplir las prescripciones de alimentación para servicios de seguridad.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q17",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "Salvo las condiciones particulares de los equipos autónomos, ¿cómo se emplazan las fuentes de alimentación de los servicios de seguridad?",
+      "o": [
+        "en lugar fijo, accesible al personal cualificado y bien ventilado",
+        "en el exterior del edificio, junto al punto de acometida",
+        "en lugar fijo, accesible a todo el público y sin ventilación",
+        "en lugar móvil, accesible al personal de mantenimiento del edificio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La fuente se instala en lugar fijo y a salvo del fallo de la normal. Salvo equipos autónomos, el emplazamiento debe estar ventilado y ser accesible solo a personas cualificadas o expertas.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q18",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué medida de protección contra contactos indirectos se elige preferentemente en los servicios de seguridad?",
+      "o": [
+        "medidas de protección sin corte automático al primer defecto",
+        "medidas de protección solo por aislamiento de las partes activas",
+        "medidas de protección con corte automático al primer defecto",
+        "medidas de protección con corte automático al segundo defecto"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Se eligen preferentemente medidas de protección contra contactos indirectos sin corte automático al primer defecto, para no dejar sin servicio la seguridad.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.1 Generalidades y fuentes de alimentación"
+    },
+    {
+      "id": "e03-q19",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿A qué grupos exige suministro de socorro la ITC-BT-28, sin perjuicio de que prevalezca el suministro de reserva si coinciden ambos requisitos?",
+      "o": [
+        "espectáculos con más de 300 personas y reunión de cualquier aforo",
+        "espectáculos de cualquier aforo y reunión con más de 50 personas",
+        "solo los hospitales, clínicas, sanatorios y centros de salud",
+        "Espectáculos y actividades recreativas de cualquier aforo; reunión, trabajo y usos sanitarios con más de 300 personas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Esos son los dos grupos de socorro. Si concurre también la obligación de suministro de reserva, se instala el de reserva.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Suministros complementarios o de seguridad"
+    },
+    {
+      "id": "e03-q20",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué iluminancia mínima debe dar el alumbrado de evacuación en el eje de los pasos principales?",
+      "o": [
+        "0,5 lux a nivel del suelo en el eje de los pasos principales",
+        "20 lux a nivel del suelo en el eje de los pasos principales",
+        "5 lux a nivel del suelo en el eje de los pasos principales",
+        "1 lux a nivel del suelo en el eje de los pasos principales"
+      ],
+      "a": [
+        3
+      ],
+      "e": "En el suelo y en el eje de los pasos principales se exige al menos 1 lux horizontal. Los 5 lux corresponden a los cuadros de distribución del alumbrado y a los puntos con equipos de protección contra incendios de utilización manual.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.1 Alumbrado de evacuación"
+    },
+    {
+      "id": "e03-q21",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuándo debe entrar en funcionamiento una fuente propia de energía de los servicios de seguridad?",
+      "o": [
+        "Al faltar tensión en los circuitos o al bajar por debajo del 70 % del valor nominal",
+        "Cuando el suministro de la red falte durante más de quince segundos seguidos",
+        "Cuando el vigilante de aislamiento detecte un segundo defecto en la línea",
+        "Al faltar tensión en los circuitos o al bajar por debajo del 50 % del valor nominal"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 2.2 de la ITC-BT-28 fija el umbral en el 70 % de la tensión nominal, además del fallo total del suministro.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.2 Fuentes propias de energía"
+    },
+    {
+      "id": "e03-q22",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Cuál de estos locales debe disponer de suministro de reserva según la ITC-BT-28?",
+      "o": [
+        "Un estacionamiento subterráneo para 80 vehículos, por ese solo hecho",
+        "Un pabellón deportivo, cualquiera que sea su ocupación",
+        "Un establecimiento comercial de 1.500 m², por ese solo hecho",
+        "Un local de reunión con ocupación prevista de 250 personas, por ese solo hecho"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La ITC-BT-28 incluye los estadios y pabellones deportivos. Los umbrales de estacionamientos subterráneos y establecimientos comerciales son superiores a 100 vehículos y 2.000 m², respectivamente.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Suministro de reserva"
+    },
+    {
+      "id": "e03-q23",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "En los locales singulares, ¿qué debe poder alimentar la fuente propia de energía además de los alumbrados especiales?",
+      "o": [
+        "La potencia necesaria para atender servicios urgentes cuando lo requiera la autoridad competente",
+        "La potencia de todos los equipos de climatización, de producción y de ofimática que tenga el local",
+        "La totalidad del alumbrado ornamental y de las fachadas del edificio",
+        "Los equipos de las empresas que alquilan locales comerciales del centro"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Hoteles grandes, espectáculos de más de 1.000 espectadores, estaciones, aparcamientos, aeropuertos y centros comerciales deben cubrir servicios urgentes.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 2.3 Locales singulares"
+    },
+    {
+      "id": "e03-q24",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "Según la ITC-BT-28, ¿qué iluminancia horizontal mínima proporciona el alumbrado ambiente o antipánico en todo el espacio considerado, desde el suelo hasta 1 m de altura?",
+      "o": [
+        "1 lux",
+        "15 lux",
+        "0,5 lux",
+        "5 lux"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El anti-pánico pide 0,5 lux horizontales de suelo a 1 m y una relación entre iluminancia máxima y mínima menor de 40.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.2 Alumbrado ambiente o anti-pánico"
+    },
+    {
+      "id": "e03-q25",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "¿Qué nivel de iluminancia exige el alumbrado de las zonas de alto riesgo?",
+      "o": [
+        "5 lux o el 5 % de la iluminancia normal, tomando siempre el mayor valor",
+        "15 lux o el 10 % de la iluminancia normal, tomando siempre el mayor valor",
+        "10 lux o el 20 % de la iluminancia normal, tomando siempre el menor valor",
+        "1 lux o el 10 % de la iluminancia normal, medido a nivel del suelo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Se toma el mayor de ambos valores y la relación entre iluminancia máxima y mínima debe quedar por debajo de 10.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.1.3 Alumbrado de zonas de alto riesgo"
+    },
+    {
+      "id": "e03-q26",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "Según la ITC-BT-28, ¿a qué distancia mínima de otras canalizaciones eléctricas se disponen, sobre paredes o empotradas en ellas, las canalizaciones que alimentan alumbrados de emergencia por fuente central?",
+      "o": [
+        "10 cm",
+        "2 cm",
+        "5 cm",
+        "20 cm"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Cuando se instalan sobre paredes o empotradas en ellas, la separación mínima es de 5 cm.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.4.2 Luminaria alimentada por fuente central"
+    },
+    {
+      "id": "e03-q27",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "En las zonas de hospitalización, ¿qué niveles exige el alumbrado de emergencia?",
+      "o": [
+        "10 lux como mínimo durante 2 horas",
+        "5 lux como mínimo durante 2 horas",
+        "5 lux como mínimo durante 1 hora",
+        "1 lux como mínimo durante 2 horas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 3.3.2 pide 5 lux y 2 horas; en quirófanos, UCI, curas, paritorios y urgencias el reemplazamiento iguala la luz normal.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.3.2 Alumbrado de reemplazamiento"
+    },
+    {
+      "id": "e03-q28",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "Según la ITC-BT-28, ¿cuál es la intensidad nominal máxima del interruptor automático que protege las líneas que alimentan directamente los circuitos individuales de alumbrado de emergencia por fuente central?",
+      "o": [
+        "16 A",
+        "12 A",
+        "25 A",
+        "10 A"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Las líneas se protegen mediante interruptores automáticos de intensidad nominal no superior a 10 A. La regla de puntos y líneas figura aparte en el mismo apartado.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 3.4.2 Luminaria alimentada por fuente central"
+    },
+    {
+      "id": "e03-q29",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "En el alumbrado de un local donde se reúne público, ¿qué exige la ITC-BT-28 a las líneas secundarias?",
+      "o": [
+        "Que todas las lámparas del local dependan de una sola línea protegida",
+        "Que el corte de una línea no deje sin luz más de la tercera parte de las lámparas",
+        "Que cada línea alimente un máximo de doce lámparas de ese local de pública concurrencia",
+        "Que el corte de una línea no deje sin luz más de la mitad de las lámparas"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El apartado 4.d busca que un fallo no deje a oscuras una zona amplia: cada línea se protege en su origen contra sobrecargas y cortocircuitos.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 4 Prescripciones de carácter general"
+    },
+    {
+      "id": "e03-q30",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "q": "En locales de espectáculos, ¿dónde se exige iluminación de balizamiento y con qué dotación?",
+      "o": [
+        "En cada peldaño o rampa con inclinación superior al 8 %, con un piloto por metro de anchura o fracción",
+        "En las rampas con inclinación superior al 6 %, con dos pilotos por metro lineal",
+        "En cada peldaño o rampa con inclinación superior al 12 %, con un piloto por metro de anchura o fracción",
+        "En cada peldaño o rampa con inclinación superior al 8 %, con un piloto cada dos metros"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El apartado 5.g pide balizar los peldaños y rampas de más de 8 % de inclinación, con un piloto por metro lineal de anchura o fracción.",
+      "src": "REBT (RD 842/2002), ITC-BT-28, apartado 5 Prescripciones para espectáculos"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e03-guia",
+      "title": "Especifico 3",
+      "d": "ESP",
+      "t": "Especifico 3",
+      "md": "Este tema trata las instalaciones eléctricas en locales de pública concurrencia según la ITC-BT-28 del REBT.\nSon de pública concurrencia cualquiera que sea su capacidad los espectáculos y actividades recreativas (cines, teatros, auditorios, estadios, discotecas…) y, cualquiera que sea su ocupación, templos, museos, hospitales, hoteles, bares, restaurantes, aeropuertos, estaciones, aparcamientos cerrados de más de 5 vehículos y guarderías.\nBibliotecas, centros de enseñanza, comercios u oficinas con público lo son si la ocupación prevista supera las 50 personas.\nSe incluyen los locales de condiciones BD2, BD3 o BD4 y los no contemplados antes con capacidad de más de 100 personas.\nLa ocupación prevista se calcula como 1 persona por cada 0,8 m² de superficie útil, sin contar pasillos, repartidores, vestíbulos ni servicios.\nQuirófanos y salas de intervención tienen requisitos propios en la ITC-BT-38.\nEl objeto es garantizar servicios de seguridad, especialmente alumbrado de evacuación segura e iluminación de puntos vitales.\nLa alimentación de servicios de seguridad puede ser automática o no automática.\nLa automática se clasifica por duración de conmutación: sin corte, muy breve (≤0,15 s), breve (≤0,5 s), mediano (≤15 s) y largo (>15 s).\nEn esquema IT se prevé un controlador permanente de aislamiento con señal acústica o visual al primer defecto.\nLas fuentes pueden ser baterías de acumuladores, generadores independientes o derivaciones efectivamente independientes de la normal. Se instalan en lugar fijo, protegido del fallo de la fuente normal. Salvo equipos autónomos, el emplazamiento se ventila y es accesible solo a personas cualificadas o expertas.\nLas baterías de arranque de vehículo generalmente no satisfacen estos servicios.\nLos equipos deben tener resistencia al fuego de duración apropiada en caso de incendio.\nEl alumbrado de emergencia es obligatorio; el de evacuación exige 1 lux horizontal en el eje de los pasos principales.\nSi coinciden las obligaciones de suministro de socorro y de reserva, se instala el de reserva.\nLa alimentación del alumbrado de emergencia es automática con corte breve; dentro del alumbrado de emergencia están el de seguridad (evacuación, antipánico y zonas de alto riesgo) y el de reemplazamiento.\nNiveles: 1 lux en el eje de los pasos principales y 5 lux en cuadros y equipos de extinción manual; 0,5 lux anti-pánico hasta 1 m; 15 lux o el 10 % en alto riesgo, con relaciones máxima/mínima menores de 40 y de 10.\nEl alumbrado de evacuación y el antipánico funcionan una hora como mínimo; el de reemplazamiento en hospitalización da 5 lux durante 2 horas.\nLa fuente propia arranca al faltar tensión o al bajar del 70 % de la nominal; el suministro de reserva cubre hospitales, estaciones y aeropuertos, aparcamientos con más de 100 vehículos, comercios de más de 2.000 m² y estadios.\nEn las prescripciones generales, los cuadros quedan fuera del acceso del público y el corte de una línea de alumbrado no deja sin luz más de un tercio de las lámparas."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Ejemplos de locales de espectáculos o actividades recreativas de pública concurrencia con cualquier aforo",
+      "ans": "cines, teatros, auditorios, estadios, discotecas",
+      "trap": "El umbral de ocupación no se aplica a estos ejemplos; tampoco se aplica a ciertos locales de reunión, trabajo y usos sanitarios que la ITC enumera."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Cómo se calcula la ocupación prevista",
+      "ans": "1 persona por cada 0,8 m² de superficie útil, excluidos pasillos, repartidores, vestíbulos y servicios",
+      "trap": "No es 1 persona por m²; es 1 persona por cada 0,8 m²."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Tiempo máximo de conmutación para corte muy breve",
+      "ans": "0,15 segundos",
+      "trap": "0,5 s es corte breve; 15 s es mediano."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Qué se prevé en esquema IT ante el primer defecto",
+      "ans": "controlador permanente de aislamiento con señal acústica o visual",
+      "trap": "No es un fusible ni un diferencial."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Qué baterías generalmente no sirven para servicios de seguridad",
+      "ans": "baterías de arranque de vehículos",
+      "trap": "No son las acumuladoras estacionarias."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Iluminancia mínima del alumbrado ambiente o anti-pánico",
+      "ans": "0,5 lux desde el suelo hasta 1 m de altura",
+      "trap": "1 lux es el de evacuación en el eje de los pasos; 5 lux, los cuadros y los equipos de extinción manual."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 3",
+      "cue": "Tensión a la que debe arrancar la fuente propia de energía",
+      "ans": "70 % de la tensión nominal",
+      "trap": "No hay que esperar al corte total del suministro ni bajar al 50 %."
+    }
+  ]
+}

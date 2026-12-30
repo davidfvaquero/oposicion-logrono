@@ -1,0 +1,646 @@
+{
+  "sources": {
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.a": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.a",
+      "apartado": "Art. 121.1.a y 121.1.b",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), Título X, art. 121": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), Título X, art. 121",
+      "apartado": "Título X (encabezado: añadido por el art. 1.4 de la Ley 57/2003, de 16 de diciembre)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), artículo 132.1": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)",
+      "apartado": "artículo 132.1: defensa de los derechos de los vecinos y Comisión especial de Sugerencias y Reclamaciones",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)",
+      "apartado": "Texto consolidado (Título X, arts. 122-132, y art. 20)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.d": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.d",
+      "apartado": "art. 121.1.d) y párrafo final sobre decisión autonómica",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.3": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.3",
+      "apartado": "art. 121.3: permanencia del régimen",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 122.5": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 122.5",
+      "apartado": "art. 122.5: secretario general del Pleno",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 123.2": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 123.2",
+      "apartado": "art. 123.2: mayorías",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 124.5": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 124.5",
+      "apartado": "art. 124.5: límites a la delegación del Alcalde",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.4": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.4",
+      "apartado": "art. 126.4: secretaría de la Junta de Gobierno Local",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.5": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.5",
+      "apartado": "art. 126.5: deliberaciones secretas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 127.1.i": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 127.1.i",
+      "apartado": "art. 127.1.i: nombramiento de órganos directivos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 128.2": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 128.2",
+      "apartado": "art. 128.2: porcentaje de recursos de los distritos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    },
+    "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 130.3": {
+      "name": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 130.3",
+      "apartado": "art. 130.3: requisito de los órganos directivos",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+    }
+  },
+  "questions": [
+    {
+      "id": "g05-q01",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué norma introdujo en la LBRL el Título X, de régimen de organización de los municipios de gran población?",
+      "o": [
+        "La Ley 57/2003, de 16 de diciembre",
+        "La Ley 7/1985, de 2 de abril, en su redacción original",
+        "La Ley 11/1999, de 21 de abril",
+        "La Ley 27/2013, de 27 de diciembre"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título X se añadió a la LBRL por el art. 1.4 de la Ley 57/2003, de 16 de diciembre. La Ley 11/1999 modificó el art. 20 y la Ley 27/2013 modificó los arts. 127 y 130, pero ninguna introdujo el Título X.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), Título X, art. 121"
+    },
+    {
+      "id": "g05-q02",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién preside el Pleno en los municipios de gran población?",
+      "o": [
+        "El Presidente de la Diputación Provincial",
+        "El portavoz del grupo mayoritario",
+        "El Alcalde",
+        "El secretario general del Pleno"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Pleno lo convoca y preside el Alcalde (art. 122.2). Solo puede delegar esa función en un concejal.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q03",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En los municipios de gran población, ¿es obligatoria la Junta de Gobierno Local?",
+      "o": [
+        "No, solo en los de menos de 1.000 habitantes",
+        "No, depende de lo que decida cada Pleno",
+        "Sí, es un órgano necesario",
+        "Solo en las capitales de provincia"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Sí. En gran población la Junta de Gobierno Local es un órgano necesario (Título X de la LBRL).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q04",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En los municipios de gran población, ¿quiénes integran la Junta de Gobierno Local?",
+      "o": [
+        "De los concejales, sin el Alcalde",
+        "Del Alcalde y de todos los concejales del Pleno",
+        "Del Alcalde y de los miembros que él nombra",
+        "Del Pleno, reunido en sesión extraordinaria"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La integra el alcalde y los miembros que nombra. Sin contar al alcalde, su número no puede exceder de un tercio del número legal de miembros del Pleno (art. 126.2).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q05",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién nombra a los Tenientes de Alcalde?",
+      "o": [
+        "La Junta de Gobierno Local",
+        "La Diputación Provincial",
+        "El Pleno",
+        "El Alcalde"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Alcalde nombra y cesa a los Tenientes de Alcalde, que son concejales de la Junta de Gobierno Local (arts. 124.4.e y 125.1).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q07",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿En quién puede delegar el Alcalde determinadas atribuciones?",
+      "o": [
+        "En el Pleno y en la Diputación Provincial",
+        "En la Junta, en sus miembros y en los demás concejales",
+        "En los funcionarios de habilitación nacional",
+        "En el secretario y en el interventor municipales"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Alcalde puede delegar por decreto en la Junta de Gobierno Local, en sus miembros y en los demás concejales (art. 124.5).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q08",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué órgano colabora de forma colegiada con el Alcalde en la dirección política?",
+      "o": [
+        "La Junta de Gobierno Local",
+        "El Pleno, en sesión extraordinaria",
+        "El secretario general del Pleno",
+        "El Consejo Social de la Ciudad"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La Junta de Gobierno Local, presidida por el Alcalde, colabora de forma colegiada en la dirección política (art. 126.1).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q09",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Como regla general, ¿a quién atribuye la LBRL el voto de calidad en el Pleno y en la Junta de Gobierno Local de los municipios de gran población?",
+      "o": [
+        "El portavoz de la mayoría",
+        "El Teniente de Alcalde primero",
+        "El Alcalde",
+        "El secretario municipal"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La LBRL atribuye al alcalde el voto de calidad en el Pleno (art. 122.2) y en la Junta de Gobierno Local (art. 124.4.d).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q10",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién preside las sesiones de la Junta de Gobierno Local?",
+      "o": [
+        "El secretario",
+        "El Pleno",
+        "El Teniente de Alcalde primero",
+        "El Alcalde"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Alcalde convoca y preside la Junta de Gobierno Local (art. 124.4.d). No puede delegar esa presidencia (art. 124.5).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q11",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En los municipios de gran población, ¿a quién puede delegar el Pleno sus competencias?",
+      "o": [
+        "A sus comisiones, y solo para algunas competencias",
+        "Al secretario general y a la Intervención",
+        "Al Alcalde y a la Junta de Gobierno Local",
+        "A la Diputación Provincial y al Consejo Social"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Pleno solo puede delegar algunas competencias en sus comisiones (art. 123.3). No puede delegar en el Alcalde ni en la Junta de Gobierno Local.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q12",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién vota la moción de censura al Alcalde?",
+      "o": [
+        "El secretario municipal",
+        "El Pleno",
+        "El Alcalde",
+        "La Junta de Gobierno Local"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Pleno vota la moción de censura al Alcalde (art. 123.1.b).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q13",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En un municipio de gran población, ¿quiénes forman el Pleno?",
+      "o": [
+        "Los concejales de la oposición, sin el Alcalde",
+        "El Alcalde y los concejales",
+        "El Alcalde y los miembros de la Junta de Gobierno Local",
+        "Los concejales y los titulares de los órganos directivos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Artículo 122.1 de la LBRL: el Pleno lo forman el Alcalde y los concejales y es el órgano de máxima representación política de los ciudadanos. Los miembros de la Junta no concejales no forman parte del Pleno.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q15",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Cuál es la función principal del Pleno en materia de control?",
+      "o": [
+        "Dirección de la policía local y del personal",
+        "Control y fiscalización de los órganos de gobierno",
+        "Nombramiento del secretario general del Pleno",
+        "Redacción y aprobación del presupuesto municipal"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Pleno ejerce el control y la fiscalización de los órganos de gobierno (art. 123.1.a).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q16",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué órgano vota el presupuesto municipal?",
+      "o": [
+        "El secretario municipal",
+        "El Pleno",
+        "La Junta de Gobierno Local",
+        "El Alcalde en solitario"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Pleno aprueba el presupuesto (art. 123.1.h). La Junta de Gobierno Local solo aprueba el proyecto (art. 127.1.b).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q17",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién puede ser separado libremente por el Alcalde?",
+      "o": [
+        "El secretario general del Pleno",
+        "Los concejales de los grupos de la oposición",
+        "Los miembros de la Junta de Gobierno Local",
+        "El interventor y el tesorero municipales"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El Alcalde nombra y separa libremente a los miembros de la Junta de Gobierno Local (art. 126.2).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q21",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué umbral de población basta por sí solo para que a un municipio se le aplique el Título X de la LBRL?",
+      "o": [
+        "Más de 250.000",
+        "Más de 175.000",
+        "Más de 100.000",
+        "Más de 50.000"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La letra a) del artículo 121.1 exige superar los 250.000 habitantes sin añadir otra condición. La letra b) aplica un umbral de más de 175.000 a capitales de provincia. Las letras c) y d) prevén otros supuestos que requieren decisión de la asamblea autonómica a iniciativa municipal.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.a"
+    },
+    {
+      "id": "g05-q22",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Cuál es el máximo de miembros de la Junta de Gobierno Local, sin contar al Alcalde?",
+      "o": [
+        "Un cuarto del número legal de miembros del Pleno",
+        "La mitad del número legal de miembros del Pleno",
+        "Dos tercios del número legal de miembros del Pleno",
+        "Un tercio del número legal de miembros del Pleno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El número de miembros de la Junta no puede pasar de un tercio del número legal de miembros del Pleno, además del Alcalde (art. 126.2).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q23",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Un municipio llega a la población exigida para el régimen de gran población. ¿De cuánto tiempo dispone la nueva corporación para adaptar su organización?",
+      "o": [
+        "Tres meses desde su constitución",
+        "Seis meses desde su constitución",
+        "Un año desde su constitución",
+        "Dos años desde su constitución"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La nueva corporación tiene un plazo máximo de seis meses desde su constitución para adaptar su organización (art. 121.2).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q24",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En los municipios de gran población, ¿qué órgano crea el Pleno para defender los derechos de los vecinos ante el Ayuntamiento?",
+      "o": [
+        "La Comisión especial de Sugerencias y Reclamaciones",
+        "La Junta de Gobierno Local, en sesión plenaria",
+        "La asesoría jurídica y la Intervención municipal",
+        "El Consejo Social de la Ciudad y su presidente"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Pleno crea la Comisión especial de Sugerencias y Reclamaciones para defender los derechos de los vecinos (art. 132.1). El Consejo Social emite informes y estudios, no defiende vecinos.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), artículo 132.1"
+    },
+    {
+      "id": "g05-q25",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "En los municipios de gran población, ¿quién ocupa siempre la presidencia de un distrito?",
+      "o": [
+        "Un concejal",
+        "Un funcionario del subgrupo A1",
+        "El secretario general del Pleno",
+        "El Alcalde en persona"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La presidencia del distrito corresponde en todo caso a un concejal (art. 128.3).",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392)"
+    },
+    {
+      "id": "g05-q26",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Un municipio de 80.000 habitantes tiene circunstancias económicas y sociales especiales. ¿Qué requisito adicional exige la LBRL para aplicar el Título X?",
+      "o": [
+        "Que lo decida la diputación provincial a iniciativa municipal",
+        "Que lo decida la asamblea autonómica sin iniciativa municipal",
+        "Que lo apruebe el Pleno municipal sin decisión autonómica",
+        "Que lo decida la asamblea legislativa autonómica a iniciativa del ayuntamiento"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 121.1.d): municipios de más de 75.000 habitantes con circunstancias económicas, sociales, históricas o culturales especiales; en los supuestos c) y d) se exige que lo decidan las asambleas legislativas correspondientes a iniciativa de los ayuntamientos.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.1.d"
+    },
+    {
+      "id": "g05-q27",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Un municipio de gran población baja de los 250.000 habitantes tras revisar el padrón. ¿Qué ocurre con la aplicación del Título X?",
+      "o": [
+        "Vuelve al régimen común desde la siguiente sesión",
+        "Se suspende hasta constituirse la nueva corporación",
+        "Continúa rigiéndose por el Título X aunque baje del umbral",
+        "Se revoca al revisarse el padrón oficial del año siguiente"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 121.3: los municipios a los que resulta de aplicación el Título X continúan rigiéndose por el mismo aun cuando su cifra oficial de población se reduzca posteriormente por debajo del límite.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 121.3"
+    },
+    {
+      "id": "g05-q28",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿A quién corresponden la redacción y custodia de las actas del Pleno y el asesoramiento legal al Pleno?",
+      "o": [
+        "Al concejal-secretario de la Junta",
+        "Al interventor general municipal",
+        "Al titular de la asesoría jurídica",
+        "Al secretario general del Pleno"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 122.5: el secretario general del Pleno redacta y custodia las actas y presta asesoramiento legal al Pleno y a las comisiones. La función queda reservada a funcionarios de habilitación de carácter nacional.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 122.5"
+    },
+    {
+      "id": "g05-q29",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué mayoría exige la LBRL para aprobar los reglamentos de naturaleza orgánica?",
+      "o": [
+        "Mayoría de dos tercios del número legal de miembros",
+        "Mayoría absoluta del número legal de miembros del Pleno",
+        "Mayoría de tres quintos de los miembros en ejercicio",
+        "Mayoría simple de los concejales presentes en la sesión ordinaria"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 123.2: se requiere mayoría absoluta del número legal de miembros del Pleno para los acuerdos de las letras c), e), f), j) y o), entre ellas la aprobación de los reglamentos orgánicos.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 123.2"
+    },
+    {
+      "id": "g05-q30",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué atribución del Alcalde queda excluida de la delegación según el artículo 124.5 de la LBRL?",
+      "o": [
+        "Dictar bandos",
+        "Dictar decretos",
+        "Revisar de oficio sus propios actos administrativos",
+        "Ejercer acciones judiciales de su competencia"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 124.5: no son delegables las atribuciones b), e), h) y j), ni convocar y presidir la Junta, decidir empates o dictar bandos. Las atribuciones c) y k) solo pueden delegarse en la Junta de Gobierno Local.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 124.5"
+    },
+    {
+      "id": "g05-q31",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Quién ejerce la Secretaría de la Junta de Gobierno Local en los municipios de gran población?",
+      "o": [
+        "Un concejal miembro de la Junta designado por el Alcalde",
+        "El secretario general del Pleno por razón de su cargo",
+        "El Teniente de Alcalde primero en todo caso",
+        "Un funcionario de habilitación nacional elegido por la Junta"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Art. 126.4: la Secretaría de la Junta corresponde a uno de sus miembros con condición de concejal, designado por el Alcalde, que redacta las actas y certifica los acuerdos.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.4"
+    },
+    {
+      "id": "g05-q32",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Además de los miembros de la Junta, ¿cuándo pueden asistir a sus sesiones los concejales que no pertenecen a ella y los titulares de órganos directivos?",
+      "o": [
+        "Cuando lo soliciten al secretario de la Junta",
+        "Cuando lo acuerde el Pleno por mayoría simple",
+        "Cuando los convoque el secretario general del Pleno",
+        "Cuando los convoque expresamente el Alcalde"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 126.5: las deliberaciones de la Junta son secretas; pueden asistir los concejales no pertenecientes a la Junta y los titulares de órganos directivos cuando los convoque expresamente el Alcalde.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 126.5"
+    },
+    {
+      "id": "g05-q33",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "Con la salvedad prevista para los funcionarios con habilitación nacional, ¿a quién corresponde el nombramiento y cese de los titulares de los órganos directivos municipales?",
+      "o": [
+        "Al Pleno, por mayoría absoluta",
+        "A la Junta de Gobierno Local",
+        "Al secretario general del Pleno",
+        "Al Alcalde, mediante decreto"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Art. 127.1.i): corresponde a la Junta de Gobierno Local el nombramiento y cese de los titulares de los órganos directivos, sin perjuicio de la disposición adicional octava para los funcionarios de habilitación nacional.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 127.1.i"
+    },
+    {
+      "id": "g05-q34",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué órgano determina en norma orgánica el porcentaje mínimo de recursos presupuestarios que han de gestionar los distritos en su conjunto?",
+      "o": [
+        "La Junta de Gobierno Local",
+        "La Comisión de Sugerencias y Reclamaciones",
+        "El Alcalde mediante decreto",
+        "El Pleno de la Corporación"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Art. 128.2: el Pleno crea los distritos y los regula, y determina en una norma de carácter orgánico el porcentaje mínimo de los recursos presupuestarios que se gestionarán por los distritos.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 128.2"
+    },
+    {
+      "id": "g05-q35",
+      "d": "GEN",
+      "t": "General 5",
+      "q": "¿Qué requisito se exige con carácter general a los coordinadores y directores generales?",
+      "o": [
+        "Ser funcionario de carrera de cualquier subgrupo",
+        "Pertenecer al cuerpo de habilitación de carácter nacional",
+        "Ser funcionario de carrera del subgrupo A1",
+        "Acreditar diez años de servicio en la Administración local"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Art. 130.3: deben ser funcionarios de carrera del Estado, comunidades autónomas o entidades locales, o con habilitación nacional, clasificados en el subgrupo A1, salvo que el Reglamento Orgánico Municipal permita otra cosa por las características específicas del puesto.",
+      "src": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local (BOE-A-1985-5392), art. 130.3"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g05-guia",
+      "title": "General 5",
+      "d": "GEN",
+      "t": "General 5",
+      "md": "**Órganos de Gobierno Municipales en Municipios de Gran Población**\n- Título X de la LBRL: régimen especial de los municipios de gran población.\n- El Pleno: formado por el Alcalde y los Concejales. Lo convoca y preside el Alcalde.\n- El Alcalde: Presidente de la Corporación, dirige el gobierno municipal y decide los empates con voto de calidad.\n- La Junta de Gobierno Local: órgano necesario en gran población. La preside el Alcalde.\n- La Junta la integran el Alcalde y los miembros que él nombra (sin contar al alcalde, no más de un tercio del número legal de miembros del Pleno). Colabora con el Alcalde en la dirección política.\n- Los Tenientes de Alcalde: concejales de la Junta, nombrados y cesados por el Alcalde.\n- Los Tenientes sustituyen al Alcalde por orden de nombramiento.\n| Órgano | Característica clave |\n| --- | --- |\n| Pleno | Alcalde y concejales; lo preside el Alcalde |\n| Alcalde | Presidente de la corporación; decide los empates |\n| Junta de Gobierno Local | Alcalde + miembros que él nombra; órgano necesario |\n| Tenientes de Alcalde | Concejales de la Junta; nombrados y cesados por el Alcalde |\n\n- Mayoría absoluta del Pleno para reglamentos orgánicos, delimitación del término y participación supramunicipal (art. 123.2).\n- El Alcalde no puede delegar, entre otras, la Jefatura de la Policía Municipal ni dictar bandos (art. 124.5).\n- Secretario general del Pleno: actas y asesoramiento legal preceptivo, reservado a habilitación de carácter nacional (art. 122.5).\n- Junta de Gobierno Local: nombra los órganos directivos (art. 127.1.i); su Secretaría la ejerce un concejal designado por el Alcalde (art. 126.4).\n- Distritos: el Pleno fija en norma orgánica el porcentaje mínimo de recursos que gestionan y su presidencia corresponde a un concejal (art. 128)."
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si pregunta quién preside el pleno",
+      "ans": "El Alcalde",
+      "trap": "No es el secretario ni el portavoz"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si habla de Junta de Gobierno Local",
+      "ans": "Órgano necesario en gran población",
+      "trap": "En régimen común solo es obligatoria en municipios de más de 5.000 habitantes"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si cita quién nombra tenientes de alcalde",
+      "ans": "El Alcalde",
+      "trap": "No es el pleno ni la diputación"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si habla de moción de censura",
+      "ans": "El Pleno vota",
+      "trap": "No es la Junta de Gobierno Local"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si habla de quién decide empates",
+      "ans": "El Alcalde",
+      "trap": "No es el secretario municipal"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si habla de la asamblea autonómica y el Título X",
+      "ans": "Solo decide en los supuestos c) y d) del art. 121.1",
+      "trap": "Los umbrales de 250.000 y 175.000 aplican solos"
+    },
+    {
+      "d": "GEN",
+      "t": "General 5",
+      "cue": "Si cita el secretario general del Pleno",
+      "ans": "Habilitación nacional; redacta actas y asesora legalmente",
+      "trap": "No es el concejal-secretario de la Junta"
+    }
+  ]
+}

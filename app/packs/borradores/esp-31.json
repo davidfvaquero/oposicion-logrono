@@ -1,0 +1,807 @@
+{
+  "sources": {
+    "Real Decreto 178/2021, BOE-A-2021-4572, preambulo y disposicion final segunda": {
+      "name": "Real Decreto 178/2021, BOE-A-2021-4572, preambulo y disposicion final segunda",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4572"
+    },
+    "Real Decreto 178/2021, BOE-A-2021-4572, disposicion adicional tercera": {
+      "name": "Real Decreto 178/2021, BOE-A-2021-4572, disposicion adicional tercera",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4572"
+    },
+    "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1": {
+      "name": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3": {
+      "name": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, modificado por RD 178/2021), definicion de sistema de automatizacion y control de edificios": {
+      "name": "RITE (RD 1027/2007, modificado por RD 178/2021), definicion de sistema de automatizacion y control de edificios",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, modificado por RD 178/2021), tabla de normas UNE-EN ISO 16484-3 (BACS)": {
+      "name": "RITE (RD 1027/2007, modificado por RD 178/2021), tabla de normas UNE-EN ISO 16484-3 (BACS)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 2, apartados 1 y 2": {
+      "name": "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 2, apartados 1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado), articulo 6, documentos reconocidos, apartado 1": {
+      "name": "RITE (RD 1027/2007, texto consolidado), articulo 6, documentos reconocidos, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 12": {
+      "name": "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, modificado por RD 178/2021), IT 1.2.4.3.1, apartado 1": {
+      "name": "RITE (RD 1027/2007, modificado por RD 178/2021), IT 1.2.4.3.1, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado), IT 3.2, letras a) a e)": {
+      "name": "RITE (RD 1027/2007, texto consolidado), IT 3.2, letras a) a e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.2, ciclo de scan y tablas de imágenes (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.2, ciclo de scan y tablas de imágenes (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, ayudas al diagnóstico integradas: watchdog y estado de la batería (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, ayudas al diagnóstico integradas: watchdog y estado de la batería (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, interfaces de entrada y salida y aislamiento galvánico (Fuente tecnica (no normativa))": {
+      "name": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, interfaces de entrada y salida y aislamiento galvánico (Fuente tecnica (no normativa))",
+      "url": "https://isa.umh.es/isa/es/temas/plc/doc/Tema2.PDF"
+    },
+    "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, tipos de salida y niveles de tensión de las E/S (Fuente tecnica (no normativa))": {
+      "name": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, tipos de salida y niveles de tensión de las E/S (Fuente tecnica (no normativa))",
+      "url": "https://isa.umh.es/isa/es/temas/plc/doc/Tema2.PDF"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.8, detección de averías con entradas de 4-20 mA (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.8, detección de averías con entradas de 4-20 mA (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.3, cableado apantallado de las entradas analógicas (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.3, cableado apantallado de las entradas analógicas (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, memorias de programa: RAM con batería, EPROM y EEPROM (Fuente tecnica (no normativa))": {
+      "name": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, memorias de programa: RAM con batería, EPROM y EEPROM (Fuente tecnica (no normativa))",
+      "url": "https://isa.umh.es/isa/es/temas/plc/doc/Tema2.PDF"
+    },
+    "Universidad de Vigo, «Equipos para la automatización industrial: autómatas programables», lenguajes de la norma IEC 61131-3 (Fuente tecnica (no normativa))": {
+      "name": "Universidad de Vigo, «Equipos para la automatización industrial: autómatas programables», lenguajes de la norma IEC 61131-3 (Fuente tecnica (no normativa))",
+      "url": "https://tv.uvigo.es/uploads/material/Video/1382/ISAD_Tema3_2.pdf"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 6.2.5, GRAFCET como lenguaje de secuencias (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 6.2.5, GRAFCET como lenguaje de secuencias (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.5, forzado de entradas y salidas (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.5, forzado de entradas y salidas (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.1, modos del terminal de programación y modificación del programa (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.1, modos del terminal de programación y modificación del programa (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.1, tipos de mantenimiento (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.1, tipos de mantenimiento (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, diagnóstico de errores de programa (Fuente tecnica (no normativa))": {
+      "name": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, diagnóstico de errores de programa (Fuente tecnica (no normativa))",
+      "url": "https://upcommons.upc.edu/handle/2099.3/36355"
+    },
+    "INSST, NTP 1117 «Consignación de máquinas» (2018), apartado 3 (Fuente tecnica (no normativa))": {
+      "name": "INSST, NTP 1117 «Consignación de máquinas» (2018), apartado 3 (Fuente tecnica (no normativa))",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/32-serie-ntp-numeros-1101-a-1135-ano-2018/ntp-1.117-consignacion-de-maquinas"
+    },
+    "INSST, NTP 946 «Máquinas: diseño de las partes de los sistemas de mando relativas a la seguridad» (2012), apartados 1 y 3 (Fuente tecnica (no normativa))": {
+      "name": "INSST, NTP 946 «Máquinas: diseño de las partes de los sistemas de mando relativas a la seguridad» (2012), apartados 1 y 3 (Fuente tecnica (no normativa))",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/27-serie-ntp-numeros-926-a-960-ano-2012/nota-tecnica-de-prevencion-ntp-946"
+    },
+    "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.1, apartado 10": {
+      "name": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.1, apartado 10.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    }
+  },
+  "questions": [
+    {
+      "id": "e31-q07",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué significa la sigla BACS según el título de la norma UNE-EN ISO 16484-3 que cita el RITE?",
+      "o": [
+        "Una marca comercial de software para la gestión de edificios",
+        "Sistemas de automatización y control de edificios",
+        "Un tipo de caldera de condensación de alto rendimiento",
+        "Un certificado de limpieza y desinfección de conductos de ventilación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "BACS es la sigla de «Sistemas de automatización y control de edificios» en el título de la norma UNE-EN ISO 16484-3, que el RITE incluye en su tabla de normas.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), tabla de normas UNE-EN ISO 16484-3 (BACS)"
+    },
+    {
+      "id": "e31-q08",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué interoperabilidad exige el RITE a los sistemas de automatización de la IT 1.2.4.3.5?",
+      "o": [
+        "Sistemas sin software, con mando manual independiente en cada equipo, sin comunicación entre instalaciones",
+        "Sistemas cerrados, de un solo fabricante, sin posibilidad de interoperar con otras instalaciones del edificio",
+        "Garantizar la interoperabilidad con instalaciones de distintas tecnologías, dispositivos y fabricantes",
+        "Solo sistemas de seguridad y control de accesos, sin comunicación con la climatización ni con la iluminación"
+      ],
+      "a": [
+        2
+      ],
+      "e": "IT 1.2.4.3.5, apartado 1, letra c): el sistema debe permitir la comunicación y garantizar la interoperabilidad con instalaciones de distintas tecnologías, dispositivos y fabricantes.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1"
+    },
+    {
+      "id": "e31-q10",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué modifica el Real Decreto 178/2021?",
+      "o": [
+        "El Código Técnico de la Edificación y sus documentos básicos de ahorro",
+        "El Reglamento de equipos a presión y sus instrucciones técnicas",
+        "La Ley de Propiedad Horizontal y los estatutos de la comunidad",
+        "El Reglamento de Instalaciones Térmicas en los Edificios (RITE)"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El RD 178/2021 modifica el RITE (RD 1027/2007) y transpone la Directiva (UE) 2018/844 en lo relativo a los sistemas de automatización y control.",
+      "src": "Real Decreto 178/2021, BOE-A-2021-4572, preambulo y disposicion final segunda"
+    },
+    {
+      "id": "e31-q11",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Según la IT 1.2.4.3.1 del RITE, ¿a partir de qué caudal de aire deben llevar los ventiladores un dispositivo indirecto para medir y controlar el caudal?",
+      "o": [
+        "Más de 1 m³/s.",
+        "Más de 5 m³/s.",
+        "Más de 10 m³/s.",
+        "Más de 0,5 m³/s."
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 1.2.4.3.1, apartado 10: los ventiladores de más de 5 m³/s llevan incorporado un dispositivo indirecto para la medición y el control del caudal de aire.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.1, apartado 10"
+    },
+    {
+      "id": "e31-q12",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué debe poder hacer un sistema de automatización y control de un edificio obligado por el RITE?",
+      "o": [
+        "Encender y apagar las luces de las zonas comunes del edificio, de forma manual en cada planta",
+        "Monitorizar y analizar el consumo, evaluar la eficiencia e informar de mejoras",
+        "Sustituir las calderas del edificio por bombas de calor de gran potencia en todas las plantas",
+        "Nada: la instalación es siempre voluntaria para el titular, con independencia de su potencia"
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 1.2.4.3.5, apartado 1, letras a) y b): monitorizar, registrar, analizar y permitir adaptar el consumo de forma continua; comparar la eficiencia, detectar pérdidas e informar de posibles mejoras.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1"
+    },
+    {
+      "id": "e31-q21",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Desde qué fecha se aplica el Real Decreto 178/2021 que modifica el RITE?",
+      "o": [
+        "Desde el 1 de enero de 2022",
+        "Desde el 24 de marzo de 2021, día de su publicación en el BOE",
+        "Desde el 1 de julio de 2021",
+        "Desde el 1 de julio de 2025"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El RD 178/2021 se publicó en el BOE el 24/03/2021 y entró en vigor el 1 de julio de 2021 (disposición final segunda).",
+      "src": "Real Decreto 178/2021, BOE-A-2021-4572, preambulo y disposicion final segunda"
+    },
+    {
+      "id": "e31-q22",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué directiva europea transpone el Real Decreto 178/2021 en lo relativo a los sistemas de automatización?",
+      "o": [
+        "La Directiva (UE) 2024/1275, sobre eficiencia energética de los edificios",
+        "La Directiva (UE) 2018/844",
+        "La Directiva 2006/32/CE, sobre eficiencia del uso final de la energía",
+        "La Directiva 2009/28/CE, sobre energías renovables"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El preámbulo del RD 178/2021 indica que la norma transpone las modificaciones de la Directiva (UE) 2018/844.",
+      "src": "Real Decreto 178/2021, BOE-A-2021-4572, preambulo y disposicion final segunda"
+    },
+    {
+      "id": "e31-q23",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Según el apartado 2 de la IT 1.2.4.3.5 del RITE, ¿qué opción describe la monitorización en los edificios residenciales?",
+      "o": [
+        "Deben tener un sistema de control completo, con inspección anual realizada por un técnico habilitado",
+        "Están exentos de cualquier sistema de control automático, incluidos los de regulación de temperatura",
+        "Deben instalar un sistema de automatización en cada vivienda de más de 290 kW de potencia útil",
+        "Pueden incorporar monitorización continua que avise de caídas significativas de eficiencia y de la necesidad de reparar"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.2.4.3.5, apartado 2 prevé, con carácter facultativo, monitorización continua que informe a propietarios o administradores y funciones de control para optimizar la producción, distribución, almacenamiento y consumo de energía.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3"
+    },
+    {
+      "id": "e31-q24",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué año fija como plazo límite la disposición adicional tercera del RD 178/2021 para equipar los edificios no residenciales existentes comprendidos en ella, salvo inviabilidad técnica y económica?",
+      "o": [
+        "A más tardar en el año 2021",
+        "A más tardar en 2025",
+        "A más tardar en el año 2027",
+        "A más tardar en el año 2030"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Disposición adicional tercera del RD 178/2021: «a más tardar en 2025», salvo que sea técnica y económicamente inviable.",
+      "src": "Real Decreto 178/2021, BOE-A-2021-4572, disposicion adicional tercera"
+    },
+    {
+      "id": "e31-q25",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Dónde deben recogerse las indicaciones para la correcta operación del sistema de automatización y control?",
+      "o": [
+        "En el contrato de suministro eléctrico del titular",
+        "En el Manual de Uso y Mantenimiento",
+        "En el certificado de eficiencia energética del edificio",
+        "En el boletín de instalación entregado por el instalador"
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 1.2.4.3.5, apartado 3: las indicaciones e instrucciones de operación se recogen en el «Manual de Uso y Mantenimiento».",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3"
+    },
+    {
+      "id": "e31-q26",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Una vez instalado el sistema de automatización y control, ¿qué debe hacerse?",
+      "o": [
+        "Se revisa únicamente cuando se produce una avería grave, sin comprobación periódica del funcionamiento",
+        "Basta con la declaración de conformidad del fabricante, sin comprobación ni ajuste en la propia obra",
+        "Comprobar que funciona según sus especificaciones y, en su caso, ajustarlo en condiciones reales de uso",
+        "Se precinta el equipo y no puede volver a ajustarse en ningún caso, ni siquiera tras una avería"
+      ],
+      "a": [
+        2
+      ],
+      "e": "IT 1.2.4.3.5, apartado 3: debe comprobarse el funcionamiento según especificaciones y realizarse el ajuste en condiciones de uso real cuando proceda.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3"
+    },
+    {
+      "id": "e31-q27",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Según la IT 1.2.4.3.5, ¿qué debe tenerse en cuenta para configurar los regímenes de operación de los sistemas?",
+      "o": [
+        "La inactividad, el uso de los espacios, el máximo rendimiento y el aprovechamiento de energías renovables y residuales",
+        "El color de la fachada, la orientación del edificio y el tipo de carpintería exterior instalada",
+        "El precio de la energía en el mercado mayorista del día, con independencia del uso real del edificio",
+        "El número de ascensores y de puertas automáticas que tiene el edificio en cada una de sus plantas"
+      ],
+      "a": [
+        0
+      ],
+      "e": "IT 1.2.4.3.5, apartado 3: cuenta la inactividad, el uso de espacios, el régimen de máximo rendimiento y el aprovechamiento máximo de las energías renovables y residuales disponibles.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartados 2 y 3"
+    },
+    {
+      "id": "e31-q28",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Según el RITE, ¿qué es un sistema de automatización y control de edificios?",
+      "o": [
+        "Un único programa de facturación que calcula el importe de la energía consumida en cada zona del edificio, su coste mensual y el de cada equipo conectado",
+        "Un conjunto de productos, software y servicios de ingeniería que apoya el funcionamiento eficiente, económico y seguro de las instalaciones técnicas",
+        "Un cuadro eléctrico general que corta el suministro automáticamente cuando hay sobrecarga o cortocircuito en la instalación",
+        "Un termostato de sala que enciende y apaga la caldera de forma manual, según la percepción de la persona que lo usa"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Apéndice 1 del RITE: estos productos, programas y servicios apoyan el funcionamiento mediante controles automatizados y facilitan la gestión manual de las instalaciones técnicas.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), definicion de sistema de automatizacion y control de edificios"
+    },
+    {
+      "id": "e31-q29",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué incluye el RITE dentro de las instalaciones térmicas en su artículo 2.1?",
+      "o": [
+        "Iluminación interior, persianas, control de accesos y videovigilancia de las zonas comunes del edificio y sus anexos",
+        "Ascensores, escaleras mecánicas, puertas automáticas y barreras de acceso al garaje del edificio y sus anexos",
+        "Instalaciones eléctricas de baja tensión, alumbrado de emergencia y sistemas de protección contra incendios del edificio",
+        "Climatización, agua caliente sanitaria, interconexiones a redes urbanas y los sistemas de automatización y control"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RITE, artículo 2.1 (texto del RD 178/2021): instalaciones fijas de climatización, ACS, interconexiones a redes urbanas y sistemas de automatización y control.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 2, apartados 1 y 2"
+    },
+    {
+      "id": "e31-q30",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "En los edificios existentes, ¿a qué parte de las instalaciones térmicas se aplica el RITE (artículo 2.2)?",
+      "o": [
+        "Solo a la parte reformada, y además al mantenimiento, uso e inspección de todas las instalaciones",
+        "A todas las instalaciones del edificio, incluidas las eléctricas, las de telecomunicaciones y las de iluminación",
+        "Únicamente a los edificios de obra nueva, sin aplicarse a las reformas ni al mantenimiento de las instalaciones",
+        "A los procesos industriales de la empresa instalada en el edificio, con independencia de la climatización"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE, artículo 2.2: cuando se reforma una instalación, se aplica a la parte reformada. También se aplica al mantenimiento, uso e inspección de todas las instalaciones térmicas, con las limitaciones del propio reglamento.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 2, apartados 1 y 2"
+    },
+    {
+      "id": "e31-q31",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "En un edificio de obra nueva, ¿cómo debe regularse la temperatura según la IT 1.2.4.3.1 del RITE?",
+      "o": [
+        "Con regulación automática a escala de vivienda, sin separar los espacios interiores de cada zona",
+        "Con un único termostato para todo el edificio, instalado en el vestíbulo de entrada principal",
+        "Con válvulas manuales en cada radiador, sin dispositivos de autorregulación ni regulación automática",
+        "Cuando sea técnica y económicamente viable, mediante autorregulación por espacio interior o, si se justifica, por zona"
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 1.2.4.3.1, apartado 1: si es técnica y económicamente viable, la autorregulación debe actuar por espacio interior o, en casos justificados, por zona de calefacción o refrigeración. Regular solo por vivienda no cumple.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), IT 1.2.4.3.1, apartado 1"
+    },
+    {
+      "id": "e31-q32",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué carácter tienen los documentos reconocidos del RITE (artículo 6)?",
+      "o": [
+        "Son reglamentarios y de obligado cumplimiento para todos los instaladores y para los titulares de los edificios",
+        "Son documentos técnicos sin carácter reglamentario, reconocidos conjuntamente por los dos ministerios que indica el artículo 6.1",
+        "Son normas UNE de obligado cumplimiento, que el RITE cita en su articulado y en sus anexos técnicos y de referencia para todos los instaladores",
+        "Son documentos internos de cada empresa instaladora, sin reconocimiento oficial por parte de la Administración del Estado"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE, artículo 6.1: la redacción cita al Ministerio para la Transición Ecológica y el Reto Demográfico y al Ministerio de Transportes, Movilidad y Agenda Urbana.",
+      "src": "RITE (RD 1027/2007, texto consolidado), articulo 6, documentos reconocidos, apartado 1"
+    },
+    {
+      "id": "e31-q33",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Además del programa de mantenimiento preventivo, ¿qué programa debe tener una instalación térmica según la IT 3.2?",
+      "o": [
+        "Un plan de evacuación aprobado por los bomberos",
+        "Un programa de gestión energética (IT 3.4)",
+        "Un programa de limpieza de fachadas cada cinco años",
+        "Un seguro de responsabilidad civil de la instalación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "IT 3.2, letra b): la instalación dispondrá de un programa de gestión energética, que cumplirá con el apartado IT 3.4.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 3.2, letras a) a e)"
+    },
+    {
+      "id": "e31-q34",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué busca el RITE en su artículo 12 sobre la eficiencia energética?",
+      "o": [
+        "Que, en conjunto, mejore la eficiencia energética y se reduzcan las emisiones de efecto invernadero",
+        "Que se prohíba el uso de energías renovables en la calefacción y en la producción de agua caliente sanitaria de los edificios",
+        "Que se usen únicamente combustibles fósiles de alto poder calorífico en todas las instalaciones térmicas del edificio",
+        "Que se reduzca el número máximo de ocupantes del edificio para disminuir el consumo global de energía"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE, artículo 12: las instalaciones deben mejorar globalmente la eficiencia energética y, como consecuencia, reducir las emisiones de gases de efecto invernadero.",
+      "src": "RITE (RD 1027/2007, modificado por RD 178/2021), articulo 12"
+    },
+    {
+      "id": "e31-q35",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué norma UNE cita el RITE como referencia para la automatización con impacto en la eficiencia energética?",
+      "o": [
+        "UNE-EN 15232-1",
+        "UNE-EN 14001",
+        "UNE-EN ISO 9001",
+        "UNE-EN 60364"
+      ],
+      "a": [
+        0
+      ],
+      "e": "IT 1.2.4.3.5, apartado 1: se considera la automatización y control con impacto en la eficiencia energética, como los recogidos en la norma UNE-EN 15232-1.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1"
+    },
+    {
+      "id": "e31-q36",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Según la IT 1.2.4.3.5, cuando el sistema detecte pérdidas de eficiencia en las instalaciones, ¿qué debe hacer?",
+      "o": [
+        "Esperar a la próxima inspección anual de la instalación, que es el momento en que se revisan las pérdidas",
+        "Cambiar el contrato de suministro eléctrico del edificio para reducir las pérdidas de la instalación",
+        "Apagar automáticamente el equipo afectado sin avisar a nadie, para evitar consumos innecesarios en la instalación",
+        "Informar a la persona responsable de la instalación o de la gestión técnica sobre las mejoras posibles"
+      ],
+      "a": [
+        3
+      ],
+      "e": "IT 1.2.4.3.5, apartado 1, letra b): detectar las pérdidas de eficiencia e informar de las posibilidades de mejora a la persona responsable.",
+      "src": "RITE (RD 1027/2007, texto consolidado), IT 1.2.4.3.5, apartado 1"
+    },
+    {
+      "id": "e31-q37",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "En un autómata programable, ¿cuál es la primera operación de cada ciclo de ejecución?",
+      "o": [
+        "Volcar la tabla de imágenes de salida sobre los módulos de salida físicos",
+        "Ejecutar las instrucciones del programa de usuario en orden inverso al escrito",
+        "Leer el estado de las entradas y copiarlo en la tabla de imágenes de entrada",
+        "Comprobar la suma de control de la memoria y arrancar el vigilante de ciclo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El ciclo lee primero las entradas y las guarda en la imagen; después ejecuta el programa y, al final, vuelca la imagen de salidas a los módulos.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.2, ciclo de scan y tablas de imágenes (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q38",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué controla el vigilante de ciclo (watchdog) de un autómata programable?",
+      "o": [
+        "Que la duración del ciclo de programa no sobrepase un tiempo máximo fijado",
+        "Que el programa grabado en memoria coincida con el que entregó el fabricante",
+        "Que la tensión de alimentación de las tarjetas de entrada se mantenga estable",
+        "Que las salidas por relé no conmuten más de un número de maniobras al año"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Una parte del procesador, independiente del programa de usuario, comprueba de forma permanente que el ciclo no sobrepasa el tiempo fijado como límite.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, ayudas al diagnóstico integradas: watchdog y estado de la batería (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q39",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Para qué incorporan optoacopladores los módulos de entrada y salida del autómata?",
+      "o": [
+        "Para separar eléctricamente los circuitos internos de los de proceso",
+        "Para conservar el programa en memoria cuando se interrumpe la alimentación",
+        "Para acortar el tiempo de ciclo cuando el programa tiene muchas instrucciones",
+        "Para elevar la resolución de las entradas analógicas de 8 a 12 bits"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Los optoacopladores dan separación galvánica entre la electrónica del autómata y el cableado de campo.",
+      "src": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, interfaces de entrada y salida y aislamiento galvánico (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q40",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué tipo de salida se emplea en un autómata para conmutar cargas de corriente alterna con un semiconductor?",
+      "o": [
+        "Salida a colector abierto, prevista para cargas de 24 o 48 V en continua",
+        "Salida por relé de contactos libres de tensión, con cámara de extinción",
+        "Salida analógica de 4 a 20 mA, conectada en serie con la carga",
+        "Salida estática por triac, con una tensión alterna máxima de 220 V"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Las salidas estáticas por triac sirven para corriente alterna (220 Vca máximo). El colector abierto es para continua y el relé, aunque vale para alterna, no es un semiconductor.",
+      "src": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, tipos de salida y niveles de tensión de las E/S (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q41",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué ventaja tiene una entrada analógica de 4 a 20 mA frente a una de 0 a 20 mA?",
+      "o": [
+        "No necesita apantallamiento porque la señal no se altera con la longitud del cable",
+        "Aprovecha mejor el margen porque el valor cero se lee con 4 mA de corriente",
+        "Que delata la rotura del hilo o del captador al bajar la corriente de 4 mA",
+        "Convierte la señal en un valor booleano que la CPU trata sin convertidor A/D"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Con el cero vivo en 4 mA, una corriente inferior delata circuito abierto o captador averiado; con 0-20 mA ese fallo se confunde con el valor cero.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.8, detección de averías con entradas de 4-20 mA (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q42",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Cómo se cablea una señal analógica de un captador hasta el módulo de entradas del autómata?",
+      "o": [
+        "Con manguera sin apantallar y las entradas de tensión que sobran al aire",
+        "Con conductores desnudos y sin pantalla, separados del cableado de potencia",
+        "Con par trenzado y apantallado, pantalla a tierra en el lado del autómata",
+        "Con cable de un solo hilo apantallado y la pantalla unida al positivo de 24 V"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El par trenzado y apantallado reduce el ruido y la pantalla se lleva a tierra en el extremo del autómata; conviene cortocircuitar las entradas de tensión no usadas.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 5.2.3, cableado apantallado de las entradas analógicas (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q43",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Durante el desarrollo y depuración del programa, ¿en qué memoria se suele guardar?",
+      "o": [
+        "En memoria EPROM borrable con luz ultravioleta, que no admite cambios",
+        "En la memoria ROM del sistema operativo, junto al programa de fábrica",
+        "En memoria RAM respaldada por batería, para poder corregirlo con facilidad",
+        "En la memoria de imágenes de entradas y salidas, que conserva el programa"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En la fase de depuración se trabaja con RAM respaldada por batería; una vez comprobado el programa se graba en EPROM o EEPROM, que no son volátiles.",
+      "src": "Universidad Miguel Hernández de Elche, «Autómatas programables», tema 2, memorias de programa: RAM con batería, EPROM y EEPROM (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q44",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué lenguajes de programación normaliza la norma IEC 61131-3?",
+      "o": [
+        "LD, FBD, IL, ST y SFC, con representaciones gráficas y textuales",
+        "C, Pascal, BASIC y ensamblador, lenguajes generales de programación",
+        "Diagrama de contactos y lista de instrucciones, sin texto estructurado",
+        "KOP, FUP, AWL, SCL y GRAPH, nombres propios de cada fabricante"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La norma define dos lenguajes textuales (IL y ST), dos gráficos (LD y FBD) y el diagrama funcional secuencial SFC, que se usa junto a los anteriores.",
+      "src": "Universidad de Vigo, «Equipos para la automatización industrial: autómatas programables», lenguajes de la norma IEC 61131-3 (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q45",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Para qué tipo de automatismo resulta más adecuado el lenguaje GRAFCET (SFC)?",
+      "o": [
+        "Para procesos secuenciales con etapas, transiciones y condiciones de evolución",
+        "Para regular la temperatura con un lazo PID sintonizado por el propio operario",
+        "Para el cableado de potencia de los contactores y las protecciones del motor",
+        "Para cálculos aritméticos con muchas operaciones en coma flotante y bucles"
+      ],
+      "a": [
+        0
+      ],
+      "e": "GRAFCET describe la secuencia de etapas y transiciones; permite ver qué etapas están activas y cuánto tiempo lleva activa cada una.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 6.2.5, GRAFCET como lenguaje de secuencias (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q46",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué significa forzar una entrada o una salida desde el terminal de programación?",
+      "o": [
+        "Grabar el programa en la memoria EEPROM para que no se pueda modificar",
+        "Cambiar la dirección de la entrada o de la salida en el mapa de memoria",
+        "Obligar a la entrada o salida a un estado fijo, con independencia del proceso",
+        "Ajustar el tiempo de ciclo del autómata a un valor menor del habitual"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El forzado sirve para probar el programa y para diagnosticar averías: forzar una salida permite ver si actúa. Una entrada forzada a 1 no enciende su piloto.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.5, forzado de entradas y salidas (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q47",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué precaución se recomienda al modificar el programa de un autómata?",
+      "o": [
+        "Hacerlo con el procesador en modo de programación y no en marcha",
+        "Modificarlo en marcha si la máquina está parada, aunque no se haya probado antes",
+        "Descargar el programa nuevo con las salidas en tensión y las cargas conectadas",
+        "Modificarlo siempre en marcha, porque el cambio se aplica al siguiente ciclo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Algunos equipos permiten cambiar el programa en RUN, pero un error al pulsar puede tener consecuencias graves; se recomienda programar en modo PROG.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 9.1, modos del terminal de programación y modificación del programa (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q48",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Cambiar la pila del autómata cada año, según el calendario previsto, es un mantenimiento:",
+      "o": [
+        "Predictivo, porque se basa en medir la evolución de una degradación",
+        "Preventivo sistemático, porque se hace por tiempo o número de usos",
+        "Correctivo, porque se cambia la pila cuando ya ha dejado de funcionar",
+        "Mejorador, porque modifica el componente para reducir su tasa de fallos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El preventivo sistemático sustituye cada cierto tiempo; el condicional depende de una magnitud medida y el predictivo, de la evolución de la degradación.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.1, tipos de mantenimiento (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q49",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "Cuando el programa se detiene por un error, ¿qué información puede dar el autómata?",
+      "o": [
+        "El desgaste de los contactos de los relés y la vida útil de la batería",
+        "La tensión de cada entrada analógica y el valor del contador de maniobras",
+        "El listado de las salidas forzadas y el tiempo de respuesta del ciclo",
+        "El tipo de error, la línea del programa y la fecha y hora en que ocurrió"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El diagnóstico de errores de programa indica el tipo de fallo y el punto del programa donde se produjo, lo que ayuda a corregirlo.",
+      "src": "Universitat Politècnica de Catalunya, «Automatismos eléctricos programables» (Boix, Saigí, Zabaleta), cap. 8.3, diagnóstico de errores de programa (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q50",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "¿Qué acciones comprende la consignación de una máquina antes de intervenir en ella?",
+      "o": [
+        "Parar el autómata desde el terminal, avisar al turno y reanudar la marcha después de la reparación",
+        "Cambiar el programa en marcha y dejar las salidas forzadas activas durante toda la reparación",
+        "Pulsar la seta de emergencia, abrir el armario y comprobar con tensión las entradas del módulo",
+        "Separar de las fuentes de energía, bloquear si hace falta, disipar o retener la energía y verificar"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 1117 describe la consignación como separación, bloqueo, disipación o retención de la energía acumulada y verificación del efecto conseguido.",
+      "src": "INSST, NTP 1117 «Consignación de máquinas» (2018), apartado 3 (Fuente tecnica (no normativa))"
+    },
+    {
+      "id": "e31-q51",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "q": "En las partes del sistema de mando relativas a la seguridad (SRP/CS), ¿qué expresa el nivel de prestaciones PL?",
+      "o": [
+        "El número de entradas y salidas digitales que admite el módulo de seguridad",
+        "La potencia eléctrica que consume el autómata en régimen de funcionamiento",
+        "La velocidad de transmisión del bus de campo que une los dos autómatas redundantes",
+        "La probabilidad media de fallo peligroso por hora de la función de seguridad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La norma UNE-EN ISO 13849-1 ordena las SRP/CS en niveles PL de la a a la e según su probabilidad media de fallo peligroso por hora.",
+      "src": "INSST, NTP 946 «Máquinas: diseño de las partes de los sistemas de mando relativas a la seguridad» (2012), apartados 1 y 3 (Fuente tecnica (no normativa))"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e31-guia",
+      "title": "Especifico 31",
+      "d": "ESP",
+      "t": "Especifico 31",
+      "md": "El RITE (Reglamento de Instalaciones Térmicas en los Edificios, RD 1027/2007) regula la climatización y el agua caliente sanitaria. El Real Decreto 178/2021 lo modificó: se publicó el 24/03/2021 y entró en vigor el 1 de julio de 2021, transponiendo la Directiva (UE) 2018/844.\nEl RITE llama «sistemas de automatización y control de edificios» al conjunto de productos, programas informáticos y servicios de ingeniería que hacen eficiente, económico y seguro el funcionamiento de las instalaciones. La norma UNE-EN ISO 16484-3 los nombra BACS.\nObligación (IT 1.2.4.3.5, apartado 1): edificios no residenciales con potencia nominal útil de más de 290 kW para calefacción, refrigeración o cualquiera de ellas combinada con ventilación, cuando sea técnica y económicamente viable.\nFunciones exigidas: monitorizar, registrar, analizar y permitir adaptar el consumo de forma continua; evaluar comparativamente la eficiencia; detectar pérdidas e informar de mejoras; comunicarse con las instalaciones y garantizar la interoperabilidad entre tecnologías, dispositivos y fabricantes. Norma de referencia: UNE-EN 15232-1, para la automatización con impacto en la eficiencia energética.\nLa disposición adicional tercera del RD 178/2021 fijó «a más tardar en 2025» para los edificios no residenciales existentes comprendidos en ella, salvo inviabilidad técnica y económica.\nEdificios residenciales: pueden equiparse con monitorización continua para avisar de caídas significativas de eficiencia o de la necesidad de reparar, y con funciones de control energético; estas funciones son facultativas (IT 1.2.4.3.5, apartado 2).\nTras la instalación hay que comprobar que el sistema funciona según sus especificaciones y, cuando proceda, ajustarlo en condiciones reales de uso. Sus instrucciones de operación van en el Manual de Uso y Mantenimiento (apartado 3).\nObra nueva (IT 1.2.4.3.1): cuando sea técnica y económicamente viable, la temperatura se autorregula por espacio interior o, en casos justificados, por zona. La regulación a escala de vivienda no cumple.\nDocumentos reconocidos (artículo 6): técnicos, sin carácter reglamentario, reconocidos conjuntamente por los dos ministerios que cita el artículo 6.1.\nEficiencia (artículo 12): las instalaciones deben mejorar globalmente la eficiencia energética y reducir las emisiones de gases de efecto invernadero.\nÁmbito (artículo 2): obra nueva y, en edificios existentes, solo la parte reformada; además, mantenimiento, uso e inspección de todas las instalaciones térmicas.\nAutómata programable (PLC): equipo electrónico basado en un microprocesador, de configuración compacta o modular, que ejecuta cíclicamente un programa de usuario para gobernar un proceso en tiempo real.\nComponentes: fuente de alimentación, CPU con su memoria de programa, memoria de imágenes de E/S, módulos de entradas y salidas digitales o analógicas, bus interno y consola de programación.\nNiveles típicos: E/S digitales de 24 V en continua o de 110 y 220 V en alterna; analógicas de 0-10 V, 4-20 mA o 0-20 mA. Muchos módulos llevan optoacopladores, que separan galvánicamente la electrónica del cableado de campo.\nCiclo de ejecución (scan): leer las entradas y copiarlas en la imagen, ejecutar el programa y volcar la imagen de salidas; el watchdog comprueba que el ciclo no supere su tiempo máximo.\nProgramación: la norma IEC 61131-3 normaliza LD, FBD, IL, ST y SFC, y GRAFCET describe secuencias por etapas y transiciones.\nMantenimiento: preventivo sistemático (pila por calendario), condicional (según una magnitud medida) y predictivo; el correctivo repara o sustituye lo averiado.\nDiagnóstico: pilotos luminosos de las tarjetas de E/S, estado de la batería que sostiene memoria y reloj, duración del último ciclo y diagnóstico de errores de programa.\nAntes de intervenir hay que consignar la máquina: separar de las fuentes de energía, bloquear si hace falta, disipar o retener la energía acumulada y verificar; en seguridad funcional, las SRP/CS se diseñan con un nivel de prestaciones PL."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "290 kW",
+      "ans": "El umbral de la IT 1.2.4.3.5, apartado 1 es estrictamente superior a 290 kW de potencia nominal útil para los usos térmicos indicados.",
+      "trap": "Exactamente 290 kW no supera el umbral; no se trata de la potencia eléctrica total del edificio."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "RD 178/2021",
+      "ans": "Modifica el RITE, transpone la Directiva (UE) 2018/844 y entra en vigor el 1 de julio de 2021.",
+      "trap": "Se publicó el 24/03/2021, pero no entró en vigor ese día."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "BACS",
+      "ans": "Sistemas de automatización y control de edificios (norma UNE-EN ISO 16484-3).",
+      "trap": "No es una marca de software ni un tipo de caldera."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "2025",
+      "ans": "Plazo de la disposición adicional tercera del RD 178/2021 para los edificios no residenciales existentes comprendidos en ella, salvo inviabilidad técnica y económica.",
+      "trap": "No es 2021 ni 2030."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "Residencial",
+      "ans": "La IT 1.2.4.3.5, apartado 2 permite, sin exigirlas, monitorización continua que avise de descensos significativos de eficiencia o de la necesidad de reparar, y funciones de control energético.",
+      "trap": "La disposición no exime de otras obligaciones de regulación y control."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "Manual de Uso y Mantenimiento",
+      "ans": "Donde se recogen las indicaciones de operación del sistema de automatización.",
+      "trap": "No es el contrato de luz ni el certificado energético."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "Tiempo de ciclo",
+      "ans": "Duración de un scan completo: lectura de entradas, ejecución del programa y actualización de salidas.",
+      "trap": "No es el límite que vigila el watchdog, que solo actúa si se sobrepasa."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "Watchdog",
+      "ans": "Vigila que el ciclo no sobrepase un tiempo máximo fijado como límite.",
+      "trap": "No mide la calidad de una señal analógica ni el estado de la batería."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "4-20 mA",
+      "ans": "Rango con cero vivo: una corriente inferior a 4 mA delata rotura de hilo o captador averiado.",
+      "trap": "No es lo mismo que 0-20 mA, donde el fallo se confunde con el cero."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 31",
+      "cue": "Forzado de E/S",
+      "ans": "Obliga a una entrada o salida a un estado fijo, con independencia del proceso; sirve para probar el programa y diagnosticar averías.",
+      "trap": "Una entrada forzada a 1 no enciende el piloto del módulo."
+    }
+  ]
+}

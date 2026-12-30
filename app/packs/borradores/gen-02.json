@@ -1,0 +1,651 @@
+{
+  "sources": {
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 56": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 66 a 96": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 97": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 117 a 127": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 117": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 122": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 99": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 69": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 134": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 54": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 2": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 97 a 107": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 88": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 159": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709), artículo 1": {
+      "name": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 57": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 64": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 62": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 68": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 78": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 123": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 124": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 140": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículo 149": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    },
+    "Constitución Española de 1978 (BOE-A-1978-31229), artículos 148 y 149": {
+      "name": "Constitución Española de 1978 (BOE-A-1978-31229)"
+    }
+  },
+  "questions": [
+    {
+      "id": "g02-q01",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué institución ejerce la Jefatura del Estado con carácter arbitral y moderador?",
+      "o": [
+        "El Tribunal Constitucional",
+        "Las Cortes Generales",
+        "La Corona (el Rey)",
+        "El Gobierno"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 56.1 dice que el Rey es el Jefe del Estado, símbolo de su unidad y permanencia, y que arbitra y modera el funcionamiento regular de las instituciones.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 56"
+    },
+    {
+      "id": "g02-q02",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿De qué cámaras se componen las Cortes Generales?",
+      "o": [
+        "Del Congreso y el Defensor del Pueblo",
+        "Del Senado y el Gobierno",
+        "Del Congreso de los Diputados y del Senado",
+        "Del Congreso y del Tribunal Constitucional"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Las Cortes Generales están formadas por el Congreso de los Diputados y el Senado (art. 66.1).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 66 a 96"
+    },
+    {
+      "id": "g02-q03",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué Título de la Constitución regula las Cortes Generales y la elaboración de leyes?",
+      "o": [
+        "Título IV (artículos 97 a 107)",
+        "Título II (artículos 56 a 65)",
+        "Título VI (artículos 117 a 127)",
+        "Título III (artículos 66 a 96)"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Título III, artículos 66 a 96, regula las Cortes Generales, con su composición, funcionamiento y, en el capítulo segundo, la elaboración de las leyes.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 66 a 96"
+    },
+    {
+      "id": "g02-q04",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué función de dirección corresponde al Gobierno según el artículo 97?",
+      "o": [
+        "Ejerce la potestad legislativa y aprueba los presupuestos del Estado",
+        "Dirige la política interior y exterior y la Administración",
+        "Juzga los delitos y declara la inconstitucionalidad de las normas",
+        "Elabora en exclusiva las leyes y las sanciona en nombre del Rey"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Según el artículo 97, el Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 97"
+    },
+    {
+      "id": "g02-q05",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué Título regula al Poder Judicial?",
+      "o": [
+        "Título VI (artículos 117 a 127)",
+        "Título IX (artículos 159 a 165)",
+        "Título IV (artículos 97 a 107)",
+        "Título II (artículos 56 a 65)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título VI, artículos 117 a 127, regula al Poder Judicial, compuesto por jueces y magistrados independientes.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 117 a 127"
+    },
+    {
+      "id": "g02-q06",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué caracteriza a los jueces y magistrados en el ejercicio de su función?",
+      "o": [
+        "Son independientes y se someten únicamente a la ley",
+        "Son elegidos por el Rey directamente",
+        "Responden órdenes del Gobierno",
+        "Pueden ser cesados por el Gobierno cuando lo considere oportuno"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Según el artículo 117.1, los jueces y magistrados son independientes, inamovibles y están sometidos únicamente al imperio de la ley. El artículo 117.2 impide separarlos, suspenderlos o trasladarlos salvo por las causas y garantías de la ley.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 117"
+    },
+    {
+      "id": "g02-q07",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué órgano conoce del recurso de inconstitucionalidad contra las leyes?",
+      "o": [
+        "El Tribunal Constitucional",
+        "El Congreso de los Diputados",
+        "El Poder Judicial",
+        "El Defensor del Pueblo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Tribunal Constitucional es el intérprete supremo de la Constitución (Ley Orgánica 2/1979, art. 1.1) y conoce del recurso de inconstitucionalidad contra las leyes (Constitución, art. 161.1 a).",
+      "src": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional (BOE-A-1979-23709), artículo 1"
+    },
+    {
+      "id": "g02-q08",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué cámara vota si otorga su confianza a la candidatura a la Presidencia del Gobierno en la investidura?",
+      "o": [
+        "El Consejo de Ministros",
+        "El Congreso de los Diputados",
+        "El Senado, en sesión conjunta",
+        "El Tribunal Constitucional"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El Congreso vota la confianza: se exige mayoría absoluta en la primera votación o mayoría simple en una segunda votación, 48 horas después. Si se otorga, el Rey nombra al candidato presidente (art. 99.2 y 99.3).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 99"
+    },
+    {
+      "id": "g02-q09",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué es el Senado dentro de las Cortes Generales?",
+      "o": [
+        "Una cámara de representación territorial",
+        "El órgano que elabora el presupuesto solo",
+        "Un tribunal de justicia",
+        "Un órgano del Gobierno"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 69.1 define al Senado como la Cámara de representación territorial. La reforma de 2026 modificó el apartado 3, no el 1: separa las circunscripciones de Ibiza y Formentera con efecto desde la primera convocatoria de elecciones al Senado posterior a la reforma.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 69"
+    },
+    {
+      "id": "g02-q10",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué órgano de gobierno del Poder Judicial se ocupa de los nombramientos, la inspección y el régimen disciplinario?",
+      "o": [
+        "Las Cortes Generales, por mayoría absoluta",
+        "El Ministerio de Justicia y el Gobierno de la Nación",
+        "El Consejo General del Poder Judicial",
+        "La Sala de Gobierno del Tribunal Supremo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 122.2 identifica al Consejo General del Poder Judicial como su órgano de gobierno y remite a la ley orgánica para concretar sus funciones, en particular las relativas a nombramientos, ascensos, inspección y disciplina. Juzgar corresponde a los Juzgados y Tribunales (art. 117.3).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 122"
+    },
+    {
+      "id": "g02-q11",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "Según el artículo 117.3, ¿a quién corresponde en exclusiva la potestad jurisdiccional?",
+      "o": [
+        "A los Juzgados y Tribunales determinados por las leyes",
+        "Al Ministerio Fiscal, que dicta sentencias",
+        "Al Gobierno, a través del Ministerio de Justicia",
+        "Al Consejo General del Poder Judicial"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 117.3 atribuye en exclusiva la potestad jurisdiccional, juzgando y haciendo ejecutar lo juzgado, a los Juzgados y Tribunales determinados por las leyes. El Consejo General del Poder Judicial es el órgano de gobierno del Poder Judicial (art. 122.2), no juzga.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 117"
+    },
+    {
+      "id": "g02-q12",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿A qué órgano atribuye la Constitución la aprobación de los Presupuestos Generales del Estado?",
+      "o": [
+        "El Consejo de Ministros",
+        "Las Cortes Generales",
+        "El Tribunal de Cuentas",
+        "El Ministerio de Hacienda"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 134.1 dice que corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales su examen, enmienda y aprobación. El artículo 66.2 atribuye a las Cortes aprobar los Presupuestos.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 134"
+    },
+    {
+      "id": "g02-q13",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué órgano es el alto comisionado de las Cortes Generales para la defensa de los derechos?",
+      "o": [
+        "El Consejo de Estado",
+        "El Gobierno",
+        "El Tribunal Constitucional",
+        "El Defensor del Pueblo"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 54 regula el Defensor del Pueblo como alto comisionado de las Cortes Generales, designado por ellas para la defensa de los derechos del Título I.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 54"
+    },
+    {
+      "id": "g02-q14",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué función de dirección ejerce el Gobierno sobre la Administración?",
+      "o": [
+        "Legisla por decreto sin intervención de las Cortes",
+        "Fiscaliza la gestión económica de las Cortes",
+        "Nombra a los jueces y magistrados de carrera",
+        "Dirige la Administración civil y militar"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 97 atribuye al Gobierno la dirección de la Administración civil y militar. El Congreso debe pronunciarse sobre la convalidación o derogación de los decretos-leyes en los 30 días siguientes a su promulgación (art. 86.2).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 97"
+    },
+    {
+      "id": "g02-q15",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué dispone el artículo 2 de la Constitución sobre la unidad de la Nación?",
+      "o": [
+        "Solo las provincias tienen personalidad jurídica y soberanía originaria",
+        "La unidad de la Nación depende de la voluntad de cada nacionalidad y región",
+        "La Nación española es la suma de Estados independientes y soberanos",
+        "La unidad de la Nación es indisoluble y se reconoce el derecho a la autonomía de las nacionalidades y regiones"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 2 funda la Constitución en la indisoluble unidad de la Nación española y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 2"
+    },
+    {
+      "id": "g02-q16",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Quién propone el candidato a la Presidencia del Gobierno después de cada renovación del Congreso?",
+      "o": [
+        "El Congreso de los Diputados, por mayoría absoluta de sus miembros",
+        "El Consejo de Ministros saliente, por mayoría simple",
+        "El Presidente del Senado, tras consultar al Consejo de Estado",
+        "El Rey, tras consultar a los representantes de los grupos políticos con representación parlamentaria y a través del Presidente del Congreso"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El Rey formula la propuesta tras las consultas y por conducto del Presidente del Congreso (art. 99.1). El Congreso vota si otorga la confianza y, de otorgarla, el Rey nombra al candidato presidente (art. 99.3).",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 99"
+    },
+    {
+      "id": "g02-q17",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Quién presenta los proyectos de ley ante las Cortes Generales?",
+      "o": [
+        "El Defensor del Pueblo",
+        "El Rey",
+        "El Gobierno",
+        "El Congreso de los Diputados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 88 dice que el Consejo de Ministros aprueba los proyectos de ley y los somete al Congreso de los Diputados, con exposición de motivos y antecedentes.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 88"
+    },
+    {
+      "id": "g02-q18",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué regula el Título IV de la Constitución (artículos 97 a 107)?",
+      "o": [
+        "El Gobierno y la Administración",
+        "El Poder Judicial y el Ministerio Fiscal",
+        "Las Cortes Generales y la Corona",
+        "El Tribunal Constitucional y el Defensor del Pueblo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El Título IV se denomina «Del Gobierno y de la Administración» y abarca los artículos 97 a 107. Las relaciones entre el Gobierno y las Cortes, incluida la responsabilidad política ante el Congreso (art. 108), se regulan en el Título V.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 97 a 107"
+    },
+    {
+      "id": "g02-q19",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué función tiene el Defensor del Pueblo?",
+      "o": [
+        "Elaborar y aprobar el presupuesto anual de las Cortes Generales",
+        "Defender los derechos del Título I, para lo que puede supervisar la actividad de la Administración",
+        "Dirigir la política exterior y las relaciones con otros Estados",
+        "Juzgar los conflictos entre las administraciones públicas y los ciudadanos"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 54 permite al Defensor del Pueblo supervisar la actividad de la Administración para la defensa de los derechos del Título I, dando cuenta a las Cortes Generales.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 54"
+    },
+    {
+      "id": "g02-q20",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Cuántos magistrados componen el Tribunal Constitucional?",
+      "o": [
+        "Diez magistrados",
+        "Ocho magistrados",
+        "Doce magistrados",
+        "Quince magistrados"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 159.1 fija doce magistrados: cuatro a propuesta del Congreso, cuatro del Senado, dos del Gobierno y dos del Consejo General del Poder Judicial.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 159"
+    },
+    {
+      "id": "g02-q21",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "Según el artículo 57.1, ¿qué orden de preferencia rige la sucesión en la Corona?",
+      "o": [
+        "Línea anterior; en la misma línea, grado más próximo; en el mismo grado, varón; en el mismo sexo, persona de más edad",
+        "Grado más próximo; en el mismo grado, línea anterior; después, sexo y edad",
+        "Línea anterior; en la misma línea, grado más próximo; en el mismo grado, mayor edad antes que sexo",
+        "Línea anterior; en la misma línea, grado más remoto; después, sexo y edad"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 57.1 aplica por este orden la preferencia de línea, grado dentro de la misma línea, sexo dentro del mismo grado y edad dentro del mismo sexo.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 57"
+    },
+    {
+      "id": "g02-q22",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?",
+      "o": [
+        "El Presidente del Senado",
+        "El Presidente del Congreso de los Diputados",
+        "El Ministro de la Presidencia",
+        "El Presidente del Gobierno saliente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 64.1 atribuye el refrendo general al Presidente del Gobierno y a los ministros competentes, pero reserva al Presidente del Congreso el de la propuesta y nombramiento del Presidente del Gobierno.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 64"
+    },
+    {
+      "id": "g02-q23",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué atribuye el artículo 62 al Rey en relación con las leyes?",
+      "o": [
+        "Promulgarlas y vetarlas definitivamente",
+        "Aprobarlas y promulgarlas",
+        "Sancionarlas y promulgarlas",
+        "Sancionarlas y aprobarlas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 62 a) atribuye al Rey sancionar y promulgar las leyes; su elaboración y aprobación corresponden a las Cortes Generales.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 62"
+    },
+    {
+      "id": "g02-q24",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "Según el artículo 68.4, ¿cuándo termina el mandato de los diputados?",
+      "o": [
+        "Cinco años después de la elección, sin excepción por disolución",
+        "Cuatro años después de su elección o el día de la disolución",
+        "Cuatro años después de su elección, aunque se disuelva la Cámara",
+        "Cuatro años después de la constitución o el día de la disolución"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 68.4 fija en cuatro años la duración del mandato, que termina también el día de la disolución de la Cámara.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 68"
+    },
+    {
+      "id": "g02-q25",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Cuántos senadores se eligen por sufragio directo en cada provincia peninsular?",
+      "o": [
+        "Tres senadores",
+        "Cinco senadores",
+        "Cuatro senadores",
+        "Dos senadores"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El artículo 69.2 asigna cuatro senadores a cada provincia por sufragio universal, libre, igual, directo y secreto.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 69"
+    },
+    {
+      "id": "g02-q26",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Cuál es el número mínimo de miembros de cada Diputación Permanente?",
+      "o": [
+        "Veinticinco miembros",
+        "Veintiún miembros",
+        "Quince miembros",
+        "Treinta y cinco miembros"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 78.1 exige un mínimo de veintiún miembros por Cámara, en proporción a la importancia numérica de los grupos parlamentarios.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 78"
+    },
+    {
+      "id": "g02-q27",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué órgano es el superior en todos los órdenes, salvo en garantías constitucionales?",
+      "o": [
+        "El Tribunal Supremo",
+        "La Audiencia Nacional",
+        "El Consejo General del Poder Judicial",
+        "El Tribunal Constitucional"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El artículo 123.1 define al Tribunal Supremo, con jurisdicción en toda España, como órgano jurisdiccional superior en todos los órdenes, salvo la materia de garantías constitucionales.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 123"
+    },
+    {
+      "id": "g02-q28",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Qué misión asigna el artículo 124.1 al Ministerio Fiscal?",
+      "o": [
+        "Promover la acción de la justicia exclusivamente en defensa de los intereses del Gobierno",
+        "Promover la acción de la justicia exclusivamente en defensa de las víctimas de delitos",
+        "Promover la acción de la justicia únicamente a petición de los ciudadanos",
+        "Promover la acción de la justicia en defensa de la legalidad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 124.1 encomienda al Ministerio Fiscal promover la acción de la justicia en defensa de la legalidad, de los derechos de los ciudadanos y del interés público tutelado por la ley.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 124"
+    },
+    {
+      "id": "g02-q29",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Quién elige a los alcaldes según el artículo 140?",
+      "o": [
+        "Los concejales siempre, por mayoría absoluta y sin excepciones",
+        "Los concejales o los vecinos, según la ley",
+        "Los vecinos siempre, por sufragio directo",
+        "Los vecinos siempre, por sufragio indirecto"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 140 deja la elección del alcalde a los concejales o a los vecinos, y remite a la ley el régimen del concejo abierto.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículo 140"
+    },
+    {
+      "id": "g02-q30",
+      "d": "GEN",
+      "t": "General 2",
+      "q": "¿Cuál de estas materias es competencia exclusiva del Estado según el artículo 149.1?",
+      "o": [
+        "Ordenación del territorio, urbanismo y vivienda",
+        "Promoción y ordenación del turismo en el ámbito autonómico",
+        "Asistencia social",
+        "Relaciones internacionales y defensa"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El artículo 149.1 reserva al Estado las relaciones internacionales (3.ª) y la defensa y Fuerzas Armadas (4.ª). Las otras materias figuran entre las que pueden asumir las comunidades autónomas en el artículo 148.1.",
+      "src": "Constitución Española de 1978 (BOE-A-1978-31229), artículos 148 y 149"
+    }
+  ],
+  "guide": [
+    {
+      "id": "g02-guia",
+      "title": "General 2",
+      "d": "GEN",
+      "t": "General 2",
+      "md": "**Organización del Estado en la Constitución**\n- La Corona: el Rey es Jefe del Estado, función arbitral y moderadora (Título II, arts. 56-65).\n- Las Cortes Generales: poder legislativo, bicameral (Congreso y Senado), Título III (arts. 66-96).\n- El Gobierno: dirige la política y la Administración (Título IV, arts. 97-107).\n- El Poder Judicial: administra justicia, jueces independientes (Título VI, arts. 117-127).\n- El Tribunal Constitucional: control de constitucionalidad (Título IX, arts. 159-165).\n- Organización territorial (Título VIII): municipios, provincias y comunidades autónomas, con autonomía para gestionar sus intereses (art. 137).\n- El Defensor del Pueblo: alto comisionado de las Cortes para defender derechos.\nCorona: sucesión hereditaria por primogenitura y representación (art. 57); los actos del Rey van refrendados (art. 64).\nAtribuciones del Rey (art. 62): sancionar y promulgar las leyes, convocar elecciones y ejercer el mando supremo de las Fuerzas Armadas.\nCongreso y Senado se eligen por cuatro años; el Senado es Cámara territorial y elige cuatro senadores por provincia (art. 69.2).\nEl Tribunal Supremo es el órgano superior en todos los órdenes salvo garantías constitucionales (art. 123); el Ministerio Fiscal promueve la acción de la justicia (art. 124).\nEn los municipios, los concejales se eligen por sufragio universal y los alcaldes por los concejales o por los vecinos (art. 140).\n| Órgano | Función principal |\n| --- | --- |\n| Rey | Jefe del Estado, arbitra y modera |\n| Cortes Generales | Elaboran leyes y aprueban presupuestos |\n| Gobierno | Dirige la política y la Administración |\n| Poder Judicial | Administra justicia |\n| Tribunal Constitucional | Controla la constitucionalidad |"
+    }
+  ],
+  "cues": [
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si pregunta quién es Jefe del Estado",
+      "ans": "El Rey, la Corona",
+      "trap": "No es el presidente del Gobierno"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si cita las dos cámaras del Parlamento",
+      "ans": "Congreso de los Diputados y Senado",
+      "trap": "No confundir con Gobierno y Cortes como un solo órgano"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si habla de investidura del presidente",
+      "ans": "El Congreso de los Diputados",
+      "trap": "No es el Senado"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si cita control de constitucionalidad",
+      "ans": "Tribunal Constitucional",
+      "trap": "No es el Tribunal Supremo"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si habla de justicia independiente",
+      "ans": "Poder Judicial, jueces y magistrados",
+      "trap": "No depende del Gobierno"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si pregunta cuánto duran las Cámaras",
+      "ans": "Cuatro años (arts. 68.4 y 69.6)",
+      "trap": "El mandato acaba antes si la Cámara se disuelve"
+    },
+    {
+      "d": "GEN",
+      "t": "General 2",
+      "cue": "Si cita el refrendo de los actos del Rey",
+      "ans": "Presidente del Gobierno o ministros competentes (art. 64)",
+      "trap": "La propuesta y el nombramiento del presidente los refrenda el Presidente del Congreso"
+    }
+  ]
+}

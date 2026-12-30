@@ -1,0 +1,810 @@
+{
+  "sources": {
+    "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 1 (re-evaluacion de la categoria)": {
+      "name": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 1 (re-evaluacion de la categoria)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 2 (dimensiones de seguridad)": {
+      "name": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 2 (dimensiones de seguridad)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 4 (categorias de seguridad)": {
+      "name": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 4 (categorias de seguridad)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, articulo 5 (principios basicos)": {
+      "name": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, articulo 5 (principios basicos)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo IV (Glosario), entrada Trazabilidad": {
+      "name": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo IV (Glosario), entrada Trazabilidad",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+    },
+    "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 1": {
+      "name": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 1",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 2": {
+      "name": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 2",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 3": {
+      "name": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 3",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 5": {
+      "name": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 5",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 2": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 3": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 28, apartado 1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 28, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, tabla 3.1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, tabla 3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, apartado 1": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, apartado 1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.2, letras a) a e)": {
+      "name": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.2, letras a) a e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 3 (creación de los ESM) y 6 (componentes) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 3 (creación de los ESM) y 6 (componentes) — Fuente tecnica (no normativa)",
+      "url": "https://zaguan.unizar.es/record/5130/files/TAZ-PFC-2010-201.pdf"
+    },
+    "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 2 y 4 (árboles departamental y funcional) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 2 y 4 (árboles departamental y funcional) — Fuente tecnica (no normativa)",
+      "url": "https://zaguan.unizar.es/record/5130/files/TAZ-PFC-2010-201.pdf"
+    },
+    "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), paso a seguir 5 (contadores U.M.) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), paso a seguir 5 (contadores U.M.) — Fuente tecnica (no normativa)",
+      "url": "https://zaguan.unizar.es/record/5130/files/TAZ-PFC-2010-201.pdf"
+    },
+    "INSST, NTP 577 «Sistema de gestión preventiva: revisiones de seguridad y mantenimiento de equipos» (2001), introducción — Fuente tecnica (no normativa)": {
+      "name": "INSST, NTP 577 «Sistema de gestión preventiva: revisiones de seguridad y mantenimiento de equipos» (2001), introducción — Fuente tecnica (no normativa)",
+      "url": "https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/17-serie-ntp-numeros-576-a-610-ano-2001/ntp-577-sistema-de-gestion-preventiva-revisiones-de-seguridad-y-mantenimiento-de-equipos-2001"
+    },
+    "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), utilidades (evitar errores al introducir datos) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), utilidades (evitar errores al introducir datos) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unizar.es/ocw/course/view.php?id=68"
+    },
+    "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), cálculos avanzados (tablas dinámicas: actualización) y Guía de Calc 26.2 (LibreOffice), cap. 10 («Actualizar (recalcular) los valores cambiados») — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), cálculos avanzados (tablas dinámicas: actualización) y Guía de Calc 26.2 (LibreOffice), cap. 10 («Actualizar (recalcular) los valores cambiados») — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unizar.es/ocw/course/view.php?id=68"
+    },
+    "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.7 (inicio de un dibujo: DWG y DWT) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.7 (inicio de un dibujo: DWG y DWT) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/1949/course/section/1657/1.Generalidades.pdf"
+    },
+    "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (unidades y límites del dibujo) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (unidades y límites del dibujo) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/1949/course/section/1657/1.Generalidades.pdf"
+    },
+    "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (límites del dibujo y factor de escala) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (límites del dibujo y factor de escala) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/1949/course/section/1657/1.Generalidades.pdf"
+    },
+    "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.1 (presupuesto de ejecución material) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.1 (presupuesto de ejecución material) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/2348/course/section/2309/Capitulo10.pdf"
+    },
+    "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), introducción (carácter contractual de los cuadros de precios) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), introducción (carácter contractual de los cuadros de precios) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/2348/course/section/2309/Capitulo10.pdf"
+    },
+    "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.2 (presupuesto de ejecución por contrata) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.2 (presupuesto de ejecución por contrata) — Fuente tecnica (no normativa)",
+      "url": "https://ocw.unican.es/pluginfile.php/2348/course/section/2309/Capitulo10.pdf"
+    },
+    "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), prólogo e introducción (gestión del mantenimiento correctivo, preventivo y conductivo) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), prólogo e introducción (gestión del mantenimiento correctivo, preventivo y conductivo) — Fuente tecnica (no normativa)",
+      "url": "https://zaguan.unizar.es/record/5130/files/TAZ-PFC-2010-201.pdf"
+    },
+    "Universidad de Cantabria, material de Calc en página docente (tema 5, «Fórmulas»), apdo. 3 (referencias relativas, absolutas y mixtas) — Fuente tecnica (no normativa)": {
+      "name": "Universidad de Cantabria, material de Calc en página docente (tema 5, «Fórmulas»), apdo. 3 (referencias relativas, absolutas y mixtas) — Fuente tecnica (no normativa)",
+      "url": "https://personales.unican.es/alvareze/OCW_CALC/3_CONTENIDOS/tema_5/t5_04.htm"
+    },
+    "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (BOE-A-2017-12902), artículo 100.1": {
+      "name": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, artículo 100.1.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+    },
+    "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (BOE-A-2017-12902), artículo 101.2": {
+      "name": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, artículo 101.2.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+    }
+  },
+  "questions": [
+    {
+      "id": "e32-q21",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuántas dimensiones de seguridad emplea el anexo I del ENS al valorar el impacto que tendría un incidente para determinar la categoría del sistema?",
+      "o": [
+        "Cinco: confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad",
+        "Tres: confidencialidad, integridad y disponibilidad, que son las únicas dimensiones básicas del ENS",
+        "Seis: confidencialidad, integridad, trazabilidad, autenticidad, disponibilidad y usabilidad",
+        "Cuatro: confidencialidad, integridad, autenticidad y disponibilidad, sin trazabilidad ni otras"
+      ],
+      "a": [
+        0
+      ],
+      "e": "ENS, anexo I, apartado 2: las dimensiones se identifican por sus iniciales C, I, T, A y D.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 2 (dimensiones de seguridad)"
+    },
+    {
+      "id": "e32-q22",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuál de estas NO es una dimensión de seguridad del ENS?",
+      "o": [
+        "Trazabilidad",
+        "Autenticidad",
+        "Disponibilidad",
+        "Usabilidad"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Las dimensiones del ENS son confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad (anexo I, apartado 2).",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 2 (dimensiones de seguridad)"
+    },
+    {
+      "id": "e32-q23",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Si una dimensión de seguridad de un sistema alcanza el nivel ALTO, ¿qué categoría tiene el sistema?",
+      "o": [
+        "BÁSICA",
+        "MUY ALTA",
+        "MEDIA",
+        "ALTA"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ENS, anexo I, apartado 4: un sistema es de categoría ALTA si alguna de sus dimensiones alcanza el nivel ALTO.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 4 (categorias de seguridad)"
+    },
+    {
+      "id": "e32-q24",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuántas categorías de seguridad define el ENS?",
+      "o": [
+        "Dos: básica y alta",
+        "Cuatro: básica, media, alta y crítica",
+        "Cinco, una por cada dimensión de seguridad",
+        "Tres: básica, media y alta"
+      ],
+      "a": [
+        3
+      ],
+      "e": "ENS, anexo I, apartado 4: las categorías son BÁSICA, MEDIA y ALTA.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 4 (categorias de seguridad)"
+    },
+    {
+      "id": "e32-q25",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Con qué periodicidad debe re-evaluarse la categoría de seguridad de un sistema de información?",
+      "o": [
+        "Cada mes, mediante una auditoría externa realizada por una empresa ajena a la organización",
+        "Cada cinco años, sin excepciones, aunque el sistema no haya sufrido cambios relevantes",
+        "Anualmente y siempre que cambien significativamente los criterios de determinación",
+        "Una sola vez, al implantar el sistema, y no volver a revisarla en el futuro"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ENS, anexo I, apartado 1: anualmente, o siempre que se produzcan modificaciones significativas en los criterios de determinación.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo I, apartado 1 (re-evaluacion de la categoria)"
+    },
+    {
+      "id": "e32-q26",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuál es uno de los principios básicos del ENS (artículo 5)?",
+      "o": [
+        "Revisión de la seguridad una única vez al año",
+        "Seguridad solo en el momento de la compra de los equipos",
+        "Gestión de la seguridad basada en los riesgos",
+        "Eliminación de las líneas de defensa del sistema"
+      ],
+      "a": [
+        2
+      ],
+      "e": "ENS, artículo 5, letra b): la gestión de la seguridad se basa en los riesgos; la lista incluye también la reevaluación periódica y la vigilancia continua.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, articulo 5 (principios basicos)"
+    },
+    {
+      "id": "e32-q27",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "En el ENS, ¿qué significa la trazabilidad?",
+      "o": [
+        "Que los datos no puedan modificarse sin autorización, manteniéndose íntegros durante todo su ciclo",
+        "Que la información llegue a su destino en menos de un segundo, sin pérdidas ni retrasos en la red",
+        "Que las actuaciones de una entidad puedan trazarse de forma indiscutible hasta ella",
+        "Que la información solo la vean las personas autorizadas, sin que nadie más pueda acceder a ella"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Glosario del ENS (anexo IV), entrada «Trazabilidad»: las actuaciones de una entidad, ya sea persona o proceso, pueden trazarse de manera indiscutible hasta ella.",
+      "src": "Real Decreto 311/2022 (ENS), BOE-A-2022-7191, anexo IV (Glosario), entrada Trazabilidad"
+    },
+    {
+      "id": "e32-q28",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Cuando procede notificar una violación de datos personales a la autoridad de control, ¿qué plazo fija el RGPD si es posible cumplirlo?",
+      "o": [
+        "A más tardar 24 horas después de tener constancia de ella",
+        "A más tardar 48 horas después de tener constancia de ella",
+        "A más tardar 72 horas después de tener constancia de ella",
+        "A más tardar 30 días naturales después de tener constancia de ella"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RGPD, artículo 33.1: sin dilación indebida y, de ser posible, dentro de las 72 horas desde que el responsable tiene constancia. Si supera ese plazo, debe indicar los motivos de la demora.",
+      "src": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 1"
+    },
+    {
+      "id": "e32-q29",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuándo no es obligatorio notificar una violación de datos a la autoridad de control?",
+      "o": [
+        "Cuando afecte a menos de diez registros de datos personales, aunque el riesgo sea alto para las personas",
+        "Cuando sea improbable que la violación suponga un riesgo para los derechos y libertades",
+        "Cuando el encargado ya lo haya comunicado por teléfono al responsable, sin dejar constancia escrita",
+        "Cuando afecte solo a expedientes en papel de un fichero, cualquiera que sea el riesgo"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RGPD, artículo 33, apartado 1: la notificación no es necesaria si es improbable que la violación suponga un riesgo para derechos y libertades.",
+      "src": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 1"
+    },
+    {
+      "id": "e32-q30",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿A quién debe notificar el encargado del tratamiento una violación de datos personales?",
+      "o": [
+        "Al interesado, antes que al responsable",
+        "Directamente a la autoridad de control, en un plazo de 72 horas",
+        "Al responsable del tratamiento, sin dilación indebida",
+        "A la policía, en cualquier caso"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RGPD, artículo 33, apartado 2: el encargado notifica al responsable, sin dilación indebida, las violaciones de las que tenga conocimiento.",
+      "src": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 2"
+    },
+    {
+      "id": "e32-q31",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Qué debe hacer el responsable con toda violación de datos personales, aunque no se notifique?",
+      "o": [
+        "Ocultarla si no hubo daño económico apreciable para la organización",
+        "Documentarla: hechos, efectos y medidas correctivas adoptadas",
+        "Borrarla del registro transcurridas 72 horas desde su detección",
+        "Comunicarla únicamente a la aseguradora de la empresa, sin más trámites"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RGPD, artículo 33, apartado 5: el responsable documenta cualquier violación, sus efectos y las medidas correctivas adoptadas.",
+      "src": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 5"
+    },
+    {
+      "id": "e32-q32",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Qué debe incluir como mínimo la notificación a la autoridad de control?",
+      "o": [
+        "El importe de la multa que se prevé imponer a la empresa por la brecha y el plazo de pago",
+        "Naturaleza (y cifras y categorías si es posible), nombre y datos del contacto, posibles consecuencias y medidas adoptadas o propuestas",
+        "La lista completa de empleados que tenían acceso al sistema, con su cargo y su antigüedad",
+        "El nombre del ingeniero informático que detectó el fallo y su horario de trabajo habitual"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RGPD, artículo 33.3 a)–d): naturaleza y, si es posible, categorías y cifras aproximadas de afectados y registros; nombre y datos del DPD u otro punto de contacto; posibles consecuencias y medidas adoptadas o propuestas, incluidas las de mitigación si proceden.",
+      "src": "Reglamento (UE) 2016/679 (RGPD), articulo 33, apartado 3"
+    },
+    {
+      "id": "e32-q33",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según el artículo 27 del RITE, ¿qué debe tener toda instalación térmica?",
+      "o": [
+        "Un certificado de eficiencia energética renovado cada año, emitido por un técnico competente y registrado",
+        "Un registro de las operaciones de mantenimiento y reparaciones, que forma parte del Libro del Edificio",
+        "Un seguro de responsabilidad civil de la empresa instaladora que cubra los daños a terceros y a la propia instalación",
+        "Un plano de todos los equipos entregado al ayuntamiento, actualizado cada vez que se realiza una reforma"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE, artículo 27.1: registro de mantenimiento y reparaciones, que forma parte del Libro del Edificio.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 27, apartado 1"
+    },
+    {
+      "id": "e32-q34",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según la Ley 9/2017 de Contratos del Sector Público, ¿el presupuesto base de licitación incluye el IVA?",
+      "o": [
+        "No, el IVA se añade solo al adjudicar el contrato.",
+        "Sí, salvo disposición en contrario.",
+        "No, nunca: el IVA se paga aparte, sin excepción.",
+        "Solo en los contratos de obras de más de un millón de euros."
+      ],
+      "a": [
+        1
+      ],
+      "e": "Artículo 100.1: el presupuesto base de licitación es el límite máximo de gasto que el órgano de contratación puede comprometer, incluido el IVA, salvo disposición en contrario.",
+      "src": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (BOE-A-2017-12902), artículo 100.1"
+    },
+    {
+      "id": "e32-q35",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según la Ley 9/2017, ¿qué costes deben tenerse en cuenta, como mínimo, al calcular el valor estimado de un contrato?",
+      "o": [
+        "Solo el coste de los materiales empleados.",
+        "Los gastos generales de estructura y el beneficio industrial.",
+        "Únicamente el importe del IVA aplicable.",
+        "Solo la garantía definitiva exigida al contratista."
+      ],
+      "a": [
+        1
+      ],
+      "e": "Artículo 101.2: en el cálculo del valor estimado se tienen en cuenta, como mínimo, los costes derivados de la normativa laboral, otros costes de ejecución, los gastos generales de estructura y el beneficio industrial.",
+      "src": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (BOE-A-2017-12902), artículo 101.2"
+    },
+    {
+      "id": "e32-q36",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuál es la validez máxima del certificado de mantenimiento de una instalación térmica?",
+      "o": [
+        "Dos años",
+        "Diez años",
+        "Cinco años",
+        "Un año"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RITE, artículo 28.1: el certificado expedido vale como máximo un año. Se suscribe anualmente cuando el contrato de mantenimiento es obligatorio.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), articulo 28, apartado 1"
+    },
+    {
+      "id": "e32-q37",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Qué periodicidad indica la fila «Instalaciones de potencia superior a 70 kW» de la tabla 3.1 del RITE?",
+      "o": [
+        "Cada cuatro años",
+        "Anual",
+        "Semestral",
+        "Mensual"
+      ],
+      "a": [
+        3
+      ],
+      "e": "RITE, IT 3.3, tabla 3.1: esa fila dice «Mensual» en viviendas y restantes usos. No debe confundirse con filas específicas, como la de instalaciones solares térmicas de más de 14 kW.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, tabla 3.1"
+    },
+    {
+      "id": "e32-q38",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según la tabla 3.1 del RITE (IT 3.3), ¿cada cuánto se revisan las calderas murales de gas de hasta 70 kW en viviendas?",
+      "o": [
+        "Cada dos años",
+        "Anualmente",
+        "Mensualmente",
+        "Cada cuatro años"
+      ],
+      "a": [
+        0
+      ],
+      "e": "RITE, IT 3.3, tabla 3.1: calderas murales a gas de potencia no superior a 70 kW, cada 2 años en viviendas y anual en el resto de usos.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, tabla 3.1"
+    },
+    {
+      "id": "e32-q39",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Cuántos programas o instrucciones enumera la IT 3.2 del RITE para mantener y usar una instalación térmica?",
+      "o": [
+        "Siete: los cinco anteriores más una inspección anual y un libro de incidencias",
+        "Cinco: preventivo, gestión energética, seguridad, manejo y funcionamiento",
+        "Tres: preventivo, gestión energética y seguridad, sin contemplar manejo ni funcionamiento",
+        "Diez: una cifra que incluye los programas de cada equipo y cada una de sus revisiones"
+      ],
+      "a": [
+        1
+      ],
+      "e": "RITE, IT 3.2, letras a) a e): preventivo, gestión energética, instrucciones de seguridad, manejo y maniobra, y funcionamiento.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.2, letras a) a e)"
+    },
+    {
+      "id": "e32-q40",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Dónde se establece el programa de mantenimiento preventivo de una instalación térmica?",
+      "o": [
+        "En el contrato de suministro de gas, firmado por el titular con la empresa distribuidora",
+        "En el certificado de eficiencia energética, que recoge el consumo anual previsto del edificio",
+        "En el Manual de Uso y Mantenimiento, cuando este existe",
+        "En el libro de actas de la comunidad de propietarios, junto con los acuerdos de la junta"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RITE, IT 3.3, apartado 1: el programa de mantenimiento preventivo se establece en el «Manual de uso y mantenimiento», cuando este exista.",
+      "src": "RITE (RD 1027/2007, texto consolidado BOE-A-2007-15820), IT 3.3, apartado 1"
+    },
+    {
+      "id": "e32-q41",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "En un sistema de gestión de mantenimiento asistido por ordenador, ¿qué designa la sigla ESM?",
+      "o": [
+        "Estado de la orden de trabajo, que indica si está abierta o cerrada",
+        "Empresa proveedora de suministros que atiende al almacén",
+        "Equipo de protección individual asignado a cada operario",
+        "Elemento susceptible de mantenimiento, al que se programan las tareas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "En el manual de la Universidad de Zaragoza, el ESM es el elemento al que se programan mantenimientos preventivos y conductivos; dentro de él se crean componentes.",
+      "src": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 3 (creación de los ESM) y 6 (componentes) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q42",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "En un GMAO, ¿qué distingue al árbol funcional del árbol departamental?",
+      "o": [
+        "Que agrupa los equipos por la función o el trabajo que realizan",
+        "Que ordena al personal según el departamento al que pertenece",
+        "Que clasifica los repuestos por su precio y por su proveedor",
+        "Que guarda el histórico de las órdenes cerradas en el año"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El árbol departamental reproduce la organización de la empresa y el funcional agrupa los ESM según el trabajo que hacen, para localizarlos antes.",
+      "src": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 2 y 4 (árboles departamental y funcional) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q43",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Para qué se usan los contadores de unidad de mantenimiento de un GMAO?",
+      "o": [
+        "Para controlar las existencias mínimas de cada referencia del almacén",
+        "Para medir el coste de la mano de obra de cada orden de trabajo",
+        "Para controlar el uso de un ESM y su preventivo, por ejemplo kilómetros",
+        "Para fijar el número de operarios que forman cada grupo de trabajo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Los contadores U.M. acumulan el uso de un ESM o componente y sirven para programar su preventivo; el manual pone el ejemplo de los kilómetros para el cambio de aceite.",
+      "src": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), paso a seguir 5 (contadores U.M.) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q44",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según el manual de la Universidad de Zaragoza sobre GMAO, ¿cómo se llaman las partes más pequeñas en que puede dividirse un ESM?",
+      "o": [
+        "Árboles funcionales, que agrupan los ESM por su trabajo",
+        "Componentes, las piezas más relevantes del ESM",
+        "Contadores de unidad de mantenimiento, por uso",
+        "Estados de la orden de trabajo, abierta o cerrada"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El manual dice que los ESM pueden dividirse en partes más pequeñas llamadas componentes, que deben ser las más relevantes y las más propensas a averías.",
+      "src": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), pasos a seguir 3 (creación de los ESM) y 6 (componentes) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q45",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según el manual de la Universidad de Zaragoza, ¿qué tipos de mantenimiento gestiona un GMAO?",
+      "o": [
+        "Correctivo, preventivo y conductivo",
+        "Preventivo y de calidad, sin correctivo",
+        "Solo el correctivo, tras cada avería",
+        "Conductivo y de nóminas, sin preventivo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El manual dice que el GMAO gestiona el mantenimiento correctivo, preventivo y conductivo, desde la creación de la orden de trabajo hasta su cierre. «Conductivo» es el término que usa ese programa de GMAO; en la clasificación habitual ese mantenimiento se llama «predictivo».",
+      "src": "Universidad de Zaragoza, «Introducción a la gestión de mantenimiento asistida por ordenador» (material docente, 2010), prólogo e introducción (gestión del mantenimiento correctivo, preventivo y conductivo) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q46",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Según la NTP 577 del INSST, ¿en qué consiste el mantenimiento preventivo?",
+      "o": [
+        "En sustituir la instalación completa al final de su vida útil prevista, sin revisiones intermedias",
+        "En llevar el equipo hasta su límite de carga para comprobar cuánto aguanta antes de fallar",
+        "En reparar la avería una vez producida, con la máquina ya parada y sin programar nada",
+        "En programar intervenciones o cambios según intervalos predeterminados de tiempo o espacios regulares"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La NTP 577 lo define como programar intervenciones o cambios de componentes o piezas según intervalos predeterminados de tiempo o espacios regulares, para acercarse a la vida útil del elemento.",
+      "src": "INSST, NTP 577 «Sistema de gestión preventiva: revisiones de seguridad y mantenimiento de equipos» (2001), introducción — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q47",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "En una hoja de cálculo, al copiar hacia abajo una fórmula que contiene la referencia $B$2, ¿qué ocurre?",
+      "o": [
+        "Que la referencia se convierte en el texto B2 y deja de calcular",
+        "Que la referencia sigue apuntando a B2, porque es absoluta",
+        "Que la referencia pasa a B3, B4 y siguientes al arrastrar",
+        "Que la fórmula devuelve un error de referencia circular"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Los dos signos de dólar fijan columna y fila: la referencia absoluta no se desplaza al copiar, mientras que la relativa sí se mueve.",
+      "src": "Universidad de Cantabria, material de Calc en página docente (tema 5, «Fórmulas»), apdo. 3 (referencias relativas, absolutas y mixtas) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q48",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Para qué sirve la validación de datos en una hoja de cálculo?",
+      "o": [
+        "Para adjuntar el libro a un correo electrónico en formato PDF",
+        "Para imprimir el área elegida ajustándola al ancho de la página",
+        "Para restringir el tipo o el rango de valores admisible en una celda",
+        "Para proteger con contraseña la estructura de todas las hojas"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La validación permite admitir solo texto, entero, real, fecha u hora, fijar condiciones sobre el rango y definir mensajes de error y de ayuda.",
+      "src": "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), utilidades (evitar errores al introducir datos) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q49",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Si se modifican los datos de origen, ¿qué hay que hacer con una tabla dinámica ya creada?",
+      "o": [
+        "Actualizarla, porque sus resultados no se recalculan solos",
+        "Volver a crearla desde cero, porque se borra al cambiar el origen",
+        "Cambiar el formato de las celdas para forzar el recálculo",
+        "Copiar la tabla a una hoja nueva y sumar allí los totales"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla dinámica resume y cruza los datos de origen, pero no se refresca sola: hay que ordenar su actualización tras cambiar el origen.",
+      "src": "Universidad de Zaragoza, OCW «Ofimática con OpenOffice: Hoja de cálculo Calc» (2021), cálculos avanzados (tablas dinámicas: actualización) y Guía de Calc 26.2 (LibreOffice), cap. 10 («Actualizar (recalcular) los valores cambiados») — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q50",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "En AutoCAD, ¿qué extensión corresponde a un fichero de plantilla de dibujo?",
+      "o": [
+        "DWT",
+        "DXF",
+        "PDF",
+        "DWG"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El dibujo normal se guarda con la extensión DWG y la plantilla, que hereda unidades, límites y marcos, se guarda con DWT.",
+      "src": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.7 (inicio de un dibujo: DWG y DWT) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q51",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Con qué medidas se modela en un sistema CAD cuando se prepara un plano técnico?",
+      "o": [
+        "Con las medidas reales del objeto, sin aplicarles factor de escala",
+        "Con las medidas del monitor, para que todo el dibujo entre en pantalla",
+        "Con las medidas ya reducidas a la escala del formato de papel",
+        "Con medidas referidas al origen de coordenadas de la impresora"
+      ],
+      "a": [
+        0
+      ],
+      "e": "En CAD se modela en verdadera magnitud: la unidad de dibujo toma el sentido de la unidad del modelo y la escala se aplica al imprimir.",
+      "src": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (unidades y límites del dibujo) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q52",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Para imprimir en A3 (420 × 297 mm) a escala 1/50 con la unidad de dibujo en metros, ¿qué límites de dibujo se fijan?",
+      "o": [
+        "8,4 × 5,94 unidades de dibujo",
+        "420 × 297 unidades de dibujo",
+        "21 × 14,85 unidades de dibujo",
+        "42 × 29,7 unidades de dibujo"
+      ],
+      "a": [
+        2
+      ],
+      "e": "Se multiplica el formato en milímetros por el factor de escala: 420 × 50/1000 = 21 y 297 × 50/1000 = 14,85 unidades, que representan metros.",
+      "src": "Universidad de Cantabria, OCW «Diseño Asistido por Ordenador» (tema 1), apdo. 1.5 (límites del dibujo y factor de escala) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q53",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Qué es el presupuesto de ejecución material (PEM) de un proyecto?",
+      "o": [
+        "Suma de mediciones por precios unitarios, más partidas alzadas",
+        "La valoración de las certificaciones mensuales de obra ejecutada",
+        "El importe del contrato una vez aplicado el IVA que corresponda",
+        "La suma del PEM, los gastos generales y el beneficio industrial"
+      ],
+      "a": [
+        0
+      ],
+      "e": "El PEM resulta de multiplicar cada medición por su precio unitario y sumar los presupuestos parciales, incluido el capítulo de partidas alzadas.",
+      "src": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.1 (presupuesto de ejecución material) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q54",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "¿Qué apartado del documento presupuesto tiene carácter contractual?",
+      "o": [
+        "El anejo de justificación de precios del proyecto",
+        "Los cuadros de precios de las unidades de obra",
+        "El resumen del presupuesto de ejecución material",
+        "El estado de mediciones de las unidades de obra"
+      ],
+      "a": [
+        1
+      ],
+      "e": "De los tres apartados del documento (mediciones, cuadros de precios y presupuestos) solo los cuadros de precios son contractuales: fijan el precio unitario que multiplica lo ejecutado.",
+      "src": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), introducción (carácter contractual de los cuadros de precios) — Fuente tecnica (no normativa)"
+    },
+    {
+      "id": "e32-q55",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "q": "Además del PEM, ¿qué conceptos integran el presupuesto de ejecución por contrata?",
+      "o": [
+        "Mano de obra, materiales y maquinaria de cada unidad de obra",
+        "Seguridad y salud, control de calidad y revisión de precios",
+        "Costes indirectos y tasas municipales, sin IVA ni beneficio",
+        "Gastos generales y beneficio industrial, y sobre el total el IVA"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Se parte del PEM, se le suman los gastos generales (un porcentaje sobre el PEM) y el beneficio industrial, y al total se le aplica el IVA.",
+      "src": "Universidad de Cantabria, OCW «El presupuesto» (capítulo 10), apdo. 4.2 (presupuesto de ejecución por contrata) — Fuente tecnica (no normativa)"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e32-guia",
+      "title": "Especifico 32",
+      "d": "ESP",
+      "t": "Especifico 32",
+      "md": "El Esquema Nacional de Seguridad (RD 311/2022) fija principios básicos y requisitos mínimos para proteger la información y los servicios electrónicos de las administraciones públicas.\nDimensiones de seguridad (anexo I, apartado 2): confidencialidad [C], integridad [I], trazabilidad [T], autenticidad [A] y disponibilidad [D].\nCategorías (anexo I, apartado 4): BÁSICA, MEDIA y ALTA. Si una dimensión alcanza el nivel ALTO, el sistema es de categoría ALTA.\nLa categoría se re-evalúa anualmente y siempre que cambien de forma significativa los criterios de determinación (anexo I, apartado 1).\nPrincipios básicos (artículo 5): seguridad como proceso integral, gestión basada en riesgos, prevención, detección, respuesta y conservación, líneas de defensa, vigilancia continua, reevaluación periódica y diferenciación de responsabilidades.\nRGPD, artículo 33: cuando proceda, el responsable notifica la violación a la autoridad de control sin dilación indebida y, si es posible, dentro de las 72 horas desde que tiene constancia; si se retrasa, explica los motivos.\nNo es obligatorio notificar si es improbable que la violación suponga un riesgo para los derechos y libertades. Aun así, toda violación se documenta.\nEl encargado avisa al responsable sin dilación indebida. La notificación describe la naturaleza de la violación, incluye el nombre y datos de contacto del DPD u otro punto de contacto, las posibles consecuencias y las medidas adoptadas o propuestas; si es posible, indica categorías y cifras aproximadas de afectados y registros.\nRITE, artículo 27: toda instalación térmica tiene un registro de mantenimiento y reparaciones, que forma parte del Libro del Edificio; lo confecciona la empresa mantenedora y se conserva al menos cinco años desde cada operación, a disposición de la autoridad.\nCertificado de mantenimiento (RITE, artículo 28): se suscribe anualmente si el contrato de mantenimiento es obligatorio; una vez expedido, su validez máxima es de un año.\nIT 3.2: cinco programas o instrucciones (preventivo, gestión energética, seguridad, manejo y maniobra, funcionamiento); IT 3.3: el programa preventivo se establece en el Manual de Uso y Mantenimiento si existe.\nUn GMAO ordena el mantenimiento sobre una base de datos de equipos: el ESM se divide en componentes y se clasifica en un árbol departamental (estructura de la empresa) y otro funcional (por la función que realiza).\nLos contadores de unidad de mantenimiento acumulan el uso de un ESM o componente (por ejemplo, kilómetros) y sirven para programar su preventivo.\nLa orden de trabajo (OT) lleva la tarea al operario y tiene estados y razones de OT detenida, que se configuran como variables de mantenimiento.\nLas tareas pueden asignarse a un grupo de trabajo con su encargado, en vez de a un operario concreto.\nOfimática: la referencia relativa se desplaza al copiar la fórmula y la absoluta ($B$2) se queda fija; la validación de datos evita errores de tecleo y la tabla dinámica resume los datos, pero hay que actualizarla si cambia el origen.\nCAD: se modela en verdadera magnitud y la escala se aplica al imprimir. El dibujo se guarda en DWG y la plantilla en DWT; los límites salen de multiplicar el formato de papel por el factor de escala.\nPresupuestos: las mediciones valoradas con los precios unitarios dan el presupuesto de ejecución material (PEM), que incluye las partidas alzadas; los cuadros de precios son la parte contractual.\nAl PEM se le suman los gastos generales y el beneficio industrial para obtener el presupuesto de ejecución por contrata, y sobre ese total se aplica el IVA."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Dimensiones ENS",
+      "ans": "Confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad (cinco).",
+      "trap": "Son cinco, no tres, y no incluyen usabilidad."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Categorías ENS",
+      "ans": "Básica, media y alta.",
+      "trap": "Solo hay tres categorías."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "RGPD 72 horas",
+      "ans": "Si procede notificar, se hace sin dilación indebida y, de ser posible, dentro de las 72 horas desde que el responsable tiene constancia.",
+      "trap": "Si se superan las 72 horas, se indican los motivos de la demora."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Registro de mantenimiento",
+      "ans": "Lo confecciona la empresa mantenedora; se conserva cinco años (RITE, artículo 27).",
+      "trap": "No lo confecciona el titular, aunque debe tenerlo a disposición."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Más de 70 kW",
+      "ans": "La fila «Instalaciones de potencia superior a 70 kW» de la tabla 3.1 indica mantenimiento mensual.",
+      "trap": "Consulta las filas específicas, como las de instalaciones solares térmicas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Manual de Uso y Mantenimiento",
+      "ans": "Si existe, allí se establece el programa de mantenimiento preventivo (RITE, IT 3.3).",
+      "trap": "No es el contrato de suministro de gas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "ESM en el GMAO",
+      "ans": "Elemento susceptible de mantenimiento: el elemento al que se programan preventivos y conductivos; dentro se crean componentes.",
+      "trap": "No es un estado, un documento ni una entrega de almacén."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Contadores U.M.",
+      "ans": "Acumulan el uso de un ESM o componente (por ejemplo, kilómetros) para programar su preventivo.",
+      "trap": "No miden el coste de la mano de obra de la orden de trabajo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Referencia absoluta",
+      "ans": "Con dos signos de dólar, $B$2, la celda no cambia al copiar la fórmula; sin ellos la referencia es relativa y se desplaza.",
+      "trap": "Los $ fijan columna y fila a la vez; con uno solo la referencia es mixta."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 32",
+      "cue": "Cuadros de precios",
+      "ans": "Son la parte contractual del documento presupuesto: fijan el precio unitario que multiplica lo ejecutado.",
+      "trap": "Las mediciones sirven de base, pero no son contractuales."
+    }
+  ]
+}

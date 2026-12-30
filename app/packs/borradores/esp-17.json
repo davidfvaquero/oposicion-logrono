@@ -1,0 +1,671 @@
+{
+  "sources": {
+    "RITE, IT 3.1": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.1 Generalidades",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.2": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.2 Mantenimiento y uso de las instalaciones térmicas, letras a) a e)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.3 (tabla 3.1)": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.3, apartado 1, tabla 3.1 (periodicidades mínimas)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.4 (tablas 3.2 y 3.3)": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.4.1 tabla 3.2 (generadores de calor); IT 3.4.2 tabla 3.3 (generadores de frío)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.4.3": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.4.3 Instalaciones de energía renovable",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.4.4": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.4.4 Asesoramiento energético, apartado 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.5": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.5 Instrucciones de seguridad, apartado 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.6": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.6 Instrucciones de manejo y maniobra, apartado 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.8 (limitación de temperaturas)": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.8.2 (valores límite), IT 3.8.3 (dispositivo de información), IT 3.8.5 (inspección)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)": {
+      "name": "RITE, IT 3.3, tabla 3.3: operaciones de mantenimiento preventivo y su periodicidad",
+      "apartado": "IT 3.3, apartado 1, tabla 3.3 y notas de periodicidad (S, m, t, 2 t)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.3.2": {
+      "name": "RITE, IT 3.3, apartado 2: actualización y adecuación de las operaciones",
+      "apartado": "IT 3.3, apartado 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, art. 26.6 y 26.7": {
+      "name": "RD 1027/2007 (RITE), artículo 26, apartados 6 y 7 (texto consolidado)",
+      "apartado": "art. 26.6 y 26.7 (contrato y director de mantenimiento; potencia de la solar térmica)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, art. 27": {
+      "name": "RD 1027/2007 (RITE), artículo 27 (registro de las operaciones de mantenimiento)",
+      "apartado": "art. 27, apartados 1 a 3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, art. 28": {
+      "name": "RD 1027/2007 (RITE), artículo 28 (certificado de mantenimiento)",
+      "apartado": "art. 28, apartados 1 y 2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.3 (manual de uso y mantenimiento)": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.3, apartado 1 (manual de uso y mantenimiento en instalaciones de más de 70 kW)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.4.5": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.4.5 (información sobre el consumo)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 3.7": {
+      "name": "RITE, Instrucción Técnica IT 3 (mantenimiento y uso)",
+      "apartado": "IT 3.7 (programa de funcionamiento)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, IT 4.3.3": {
+      "name": "RITE, Instrucción Técnica IT 4 (inspección)",
+      "apartado": "IT 4.2.3 e IT 4.3.3 (inspección de la instalación térmica completa)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    },
+    "RITE, art. 15.3 (texto consolidado BOE)": {
+      "name": "RD 1027/2007 (RITE), artículo 15, apartado 3 (texto consolidado)",
+      "apartado": "art. 15.3, potencia de instalaciones solares térmicas",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+    }
+  },
+  "questions": [
+    {
+      "id": "e17-q01",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿Qué persigue la IT 3 del RITE al regular el mantenimiento y el uso de una instalación térmica?",
+      "o": [
+        "Que funcione con eficiencia, seguridad y durabilidad durante su vida útil",
+        "Que consuma gas natural en lugar de gasóleo o biomasa",
+        "Que la mantenga siempre el fabricante de los equipos",
+        "Que se sustituya por otra instalación nueva cada cinco años, aunque funcione bien"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 3.1 busca la máxima eficiencia energética, la seguridad, la durabilidad y la protección del medio ambiente.",
+      "src": "RITE, IT 3.1"
+    },
+    {
+      "id": "e17-q02",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la IT 3.2, ¿qué debe prever la instalación térmica, de acuerdo con su potencia nominal y características, además del mantenimiento preventivo?",
+      "o": [
+        "Gestión energética, instrucciones de seguridad y de manejo y maniobra, y un programa de funcionamiento",
+        "Un libro de averías firmado por el titular de la instalación",
+        "Un certificado de eficiencia energética del edificio",
+        "Un contrato de seguro que cubra las averías del generador y las piezas de repuesto durante diez años"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 3.2.b–e enumera estos requisitos y remite a la IT 3.4–3.7.",
+      "src": "RITE, IT 3.2"
+    },
+    {
+      "id": "e17-q03",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿A quién corresponde actualizar las operaciones de mantenimiento a las características de la instalación?",
+      "o": [
+        "Al titular de la instalación o a la comunidad de propietarios del edificio donde está montada",
+        "Al fabricante del generador de calor o de frío instalado",
+        "A la empresa mantenedora o al director de mantenimiento cuando sea preceptivo",
+        "Al órgano competente de la comunidad autónoma"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 3.3.2 atribuye la actualización y adecuación permanente a la empresa mantenedora o al director de mantenimiento, cuando su participación sea preceptiva.",
+      "src": "RITE, IT 3.3.2"
+    },
+    {
+      "id": "e17-q04",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En la tabla 3.3 de mantenimiento preventivo del RITE, ¿qué significa «t»?",
+      "o": [
+        "Dos veces por temporada, separadas dos meses",
+        "Una vez cada tres meses, al inicio de la temporada",
+        "Una vez por temporada, es decir, una vez al año",
+        "Una vez cada cuatro años, junto a la inspección"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La nota de la tabla 3.3 define t como una vez por temporada (año).",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q05",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿Cómo se aplica la periodicidad «2 t» de la tabla 3.3 de mantenimiento preventivo?",
+      "o": [
+        "Dos veces por temporada, con al menos dos meses entre ambas",
+        "Dos veces por semana durante la temporada de uso",
+        "Dos veces cada cuatro años, en la inspección reglamentaria del equipo",
+        "Dos veces al mes, al principio y al final de cada mes"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La nota de la tabla 3.3 indica una operación al inicio de la temporada y otra a mitad del período de uso, con un mínimo de dos meses de separación.",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q06",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "La periodicidad «m» de la tabla 3.3 de mantenimiento preventivo equivale a:",
+      "o": [
+        "Una vez al mes, la primera al inicio de la temporada",
+        "Una vez por temporada, al comenzar el período de uso",
+        "Una vez cada dos meses, sin fecha de referencia fija",
+        "Una vez cada tres meses, siempre en la misma fecha"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La nota de la tabla 3.3 define m como una vez al mes, con la primera al inicio de la temporada.",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q07",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.3 de mantenimiento preventivo (instalaciones de más de 70 kW), ¿cada cuánto se limpia el quemador de la caldera?",
+      "o": [
+        "Cada cuatro años, coincidiendo con la inspección",
+        "Una vez al mes, con la primera al inicio de la temporada",
+        "Una vez por temporada, junto a la revisión general",
+        "Dos veces por temporada, con dos meses de separación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La operación 7 de la tabla 3.3 tiene periodicidad m (mensual).",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q08",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.3 de mantenimiento preventivo (instalaciones de más de 70 kW), ¿cada cuánto se comprueba y limpia, si procede, el circuito de humos de una caldera de gas?",
+      "o": [
+        "Una vez por temporada, al inicio del período de uso",
+        "Cada cuatro años, coincidiendo con la prueba de presión",
+        "Dos veces por temporada, separadas al menos dos meses",
+        "Una vez al mes durante toda la temporada de calefacción"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La operación 5 de la tabla 3.3 tiene periodicidad 2 t. En calderas de biomasa, la operación específica 35 figura como mensual.",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q09",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.3 de mantenimiento preventivo para instalaciones de más de 70 kW, ¿cada cuánto se revisa el vaso de expansión?",
+      "o": [
+        "Una vez al mes, con la primera al inicio de la temporada",
+        "Dos veces por temporada, separadas dos meses como mínimo",
+        "Una vez por temporada, al comienzo del período de uso",
+        "Cada cuatro años, con la inspección periódica del equipo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La operación 8 de la tabla 3.3 tiene periodicidad m (mensual).",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q10",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿Con qué periodicidad figura la revisión general de una caldera de gas en la tabla 3.3 de mantenimiento preventivo para instalaciones de más de 70 kW?",
+      "o": [
+        "Cada cuatro años, igual que los aparatos de agua caliente",
+        "Una vez por temporada (año)",
+        "Dos veces por temporada si la potencia supera 70 kW",
+        "Una vez al mes cuando la caldera supera los 70 kW de potencia nominal"
+      ],
+      "a": [
+        1
+      ],
+      "e": "Las operaciones 12 y 13 de la tabla 3.3 fijan t para la revisión general de calderas de gas y de gasóleo.",
+      "src": "RITE, IT 3.3 (mantenimiento preventivo, tabla 3.3)"
+    },
+    {
+      "id": "e17-q11",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.1, ¿qué periodicidad mínima de mantenimiento tiene una instalación solar térmica de 14 kW de potencia útil nominal?",
+      "o": [
+        "Mensual",
+        "Anual",
+        "Cada cuatro años",
+        "Semestral"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 3.1 fija periodicidad anual para solar térmica de hasta 14 kW inclusive y semestral por encima de 14 kW, tanto en viviendas como en los demás usos.",
+      "src": "RITE, IT 3.3 (tabla 3.1)"
+    },
+    {
+      "id": "e17-q12",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.2 de la IT 3.4.1, ¿con qué periodicidad se mide y registra el rendimiento de un generador de calor en la primera columna de potencia?",
+      "o": [
+        "Cada dos años, midiendo y registrando los valores",
+        "Una vez al mes durante los meses de funcionamiento",
+        "Cada tres meses, siempre al inicio de la temporada",
+        "Cada cuatro años, junto con la inspección reglamentaria"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La primera columna de periodicidad de la tabla 3.2 contiene 2a (cada dos años); las siguientes contienen 3m y m.",
+      "src": "RITE, IT 3.4 (tablas 3.2 y 3.3)"
+    },
+    {
+      "id": "e17-q13",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿Cada cuánto se evalúa el rendimiento de un generador de frío de potencia superior a 1.000 kW?",
+      "o": [
+        "Dos veces por temporada de frío, separadas dos meses como mínimo",
+        "Cada tres meses durante todo el año natural",
+        "Cada dos años, como los generadores de calor pequeños",
+        "Una vez al mes, con la primera al inicio de la temporada"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 3.3 de la IT 3.4.2 indica 3 m para 70 kW < P ≤ 1.000 kW y m para P > 1.000 kW.",
+      "src": "RITE, IT 3.4 (tablas 3.2 y 3.3)"
+    },
+    {
+      "id": "e17-q14",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la IT 3.4.3, ¿qué se exige para una instalación renovable de ACS destinada a cumplir HE 4 y dotada del sistema reglamentario de medida?",
+      "o": [
+        "Seguir el consumo de ACS y la contribución renovable y verificar cada año HE 4",
+        "Contratar un seguro específico para la instalación solar",
+        "Medir la radiación solar cada mes y sustituir el captador cada año por pérdida de rendimiento",
+        "Limpiar los captadores cada semana y revisar el glicol cada mes"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 3.4.3 exige medir y registrar los consumos y la contribución renovable y verificar anualmente HE 4; si procede, también se siguen las necesidades de climatización de piscinas cubiertas.",
+      "src": "RITE, IT 3.4.3"
+    },
+    {
+      "id": "e17-q15",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En instalaciones de más de 70 kW, ¿cuánto tiempo se conserva la información del seguimiento de consumos?",
+      "o": [
+        "Al menos diez años, como el libro del edificio",
+        "Solo mientras dure el contrato de mantenimiento",
+        "Al menos un año, coincidiendo con la temporada de uso de la instalación",
+        "Al menos cinco años, para detectar desviaciones y corregirlas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 3.4.4 obliga a la empresa mantenedora a conservar esa información un mínimo de cinco años.",
+      "src": "RITE, IT 3.4.4"
+    },
+    {
+      "id": "e17-q16",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Las instrucciones de seguridad de una instalación de más de 70 kW deben estar:",
+      "o": [
+        "Entregadas únicamente al director de mantenimiento",
+        "Guardadas en el libro del edificio, a disposición de la inspección y del titular",
+        "Visibles antes del acceso y en el interior de salas de máquinas y locales técnicos",
+        "Publicadas en la web del titular y en el tablón del edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 3.5.2 exige que estén claramente visibles antes del acceso y dentro de salas de máquinas y locales técnicos, con prioridad sobre el resto.",
+      "src": "RITE, IT 3.5"
+    },
+    {
+      "id": "e17-q17",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Las instrucciones de manejo y maniobra de una instalación de más de 70 kW deben tratar, entre otros:",
+      "o": [
+        "El cálculo de la potencia térmica de la caldera",
+        "El desmontaje de los captadores solares y su traslado al taller del instalador",
+        "La secuencia de arranque de bombas y la limitación de puntas de potencia",
+        "La limpieza de los filtros de aire de los locales"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 3.6 cita la secuencia de arranque de bombas, la limitación de puntas eléctricas y el uso del enfriamiento gratuito.",
+      "src": "RITE, IT 3.6"
+    },
+    {
+      "id": "e17-q18",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En un recinto sujeto a la IT 3.8, cuando la calefacción consume energía convencional y no hay una excepción aplicable, ¿qué límite se impone a la temperatura del aire en uso?",
+      "o": [
+        "No será inferior a 21 ºC, con humedad relativa entre el 45 % y el 60 %",
+        "No será superior a 21 ºC, con humedad relativa entre el 30 % y el 70 %",
+        "No será superior a 23 ºC, con humedad relativa entre el 40 % y el 60 %",
+        "No será superior a 25 ºC, con humedad relativa entre el 30 % y el 50 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 3.8.2 limita a 21 ºC la calefacción y a 26 ºC la refrigeración, referidas a una humedad relativa del 30 % al 70 %.",
+      "src": "RITE, IT 3.8 (limitación de temperaturas)"
+    },
+    {
+      "id": "e17-q19",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "¿Qué dimensiones y exactitud mínimas exige la IT 3.8.3 al dispositivo obligatorio en recintos de los usos contemplados con más de 1.000 m²?",
+      "o": [
+        "Dimensiones mínimas de 210 x 297 mm (DIN A4) y exactitud de ± 1 ºC",
+        "Dimensiones mínimas de 297 x 420 mm y exactitud de ± 0,5 ºC",
+        "Registro horario obligatorio y exactitud de ± 0,1 ºC",
+        "Pantalla digital de cualquier tamaño y exactitud de ± 2 ºC"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 3.8.3 exige formato DIN A3 y exactitud de ± 0,5 ºC. Como regla general se coloca al menos uno por cada 1.000 m²; en locales de uso cultural se coloca uno solo en el vestíbulo.",
+      "src": "RITE, IT 3.8 (limitación de temperaturas)"
+    },
+    {
+      "id": "e17-q20",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En un local sujeto a la IT 3.8 y obligado a contratar mantenimiento según el artículo 26.b o c, ¿cómo se comprueba periódicamente el cumplimiento?",
+      "o": [
+        "Dos veces al mes, con mediciones en el centro de cada recinto climatizado",
+        "Una vez al año, con mediciones cada 500 m² a 1,5 m",
+        "Solo cuando lo solicite el titular de la instalación",
+        "Una vez en verano y otra en invierno, con mediciones cada 100 m² a 1,7 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 3.8.5 pide una verificación estival y otra invernal, con una medición cada 100 m² a 1,7 m de altura y exactitud de ± 0,5 ºC.",
+      "src": "RITE, IT 3.8 (limitación de temperaturas)"
+    },
+    {
+      "id": "e17-q21",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.1 del RITE, en una vivienda sin aplicar la excepción de supervisión remota, ¿cuál es la periodicidad mínima de mantenimiento de un calentador de ACS a gas de 20 kW?",
+      "o": [
+        "Una vez al año, al inicio de cada temporada de uso",
+        "Cada cuatro años, igual que el aire acondicionado",
+        "Cada cinco años, según la tabla 3.1 para viviendas",
+        "Cada dos años, como en los locales de restantes usos"
+      ],
+      "a": [
+        2
+      ],
+      "e": "En viviendas, los calentadores a gas de hasta 24,4 kW se revisan cada cinco años; en los restantes usos, cada dos.",
+      "src": "RITE, IT 3.3 (tabla 3.1)"
+    },
+    {
+      "id": "e17-q22",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la tabla 3.1 del RITE, para una instalación de 50 kW con supervisión remota en continuo, ¿en qué condiciones puede ampliarse la periodicidad?",
+      "o": [
+        "Hasta cuatro años, si se garantiza la seguridad",
+        "Hasta tres años, garantizando seguridad y eficiencia energética",
+        "Hasta cinco años, si se garantiza la eficiencia",
+        "Hasta dos años, garantizando seguridad y eficiencia energética"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 3.1 admite llegar hasta dos años en instalaciones de hasta 70 kW con supervisión remota en continuo, siempre que se garanticen seguridad y eficiencia.",
+      "src": "RITE, IT 3.3 (tabla 3.1)"
+    },
+    {
+      "id": "e17-q23",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según el artículo 26.6.c del RITE, ¿cuándo se exige director de mantenimiento?",
+      "o": [
+        "Cuando se superan a la vez 5.000 kW en calor, 1.000 kW en frío y 400 kW en cualquier solar térmica",
+        "Cuando se superan 5.000 kW en calor o 1.000 kW en frío, o 400 kW en calefacción o refrigeración solar",
+        "Cuando se superan 500 kW en calor o 100 kW en frío, o 40 kW solares",
+        "Cuando se superan 5.000 kW en calor y 1.000 kW en frío simultáneamente"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El artículo 26.6.c establece umbrales alternativos: más de 5.000 kW en calor y/o 1.000 en frío, y más de 400 kW en calefacción o refrigeración solar.",
+      "src": "RITE, art. 26.6 y 26.7"
+    },
+    {
+      "id": "e17-q24",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En una solar térmica sin equipo de apoyo, ¿cómo se calcula su potencia a efectos del art. 26?",
+      "o": [
+        "Tomando la potencia nominal del captador de mayor tamaño",
+        "Multiplicando la superficie bruta por 1,0 kW/m²",
+        "Aplicando 0,5 kW por metro cuadrado de captador",
+        "Multiplicando la superficie de apertura por 0,7 kW/m²"
+      ],
+      "a": [
+        3
+      ],
+      "e": "Sin equipo auxiliar, el art. 26.7 asigna 0,7 kW por cada metro cuadrado de apertura del campo de captadores.",
+      "src": "RITE, art. 26.6 y 26.7"
+    },
+    {
+      "id": "e17-q25",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según el artículo 27 del RITE, ¿quién confecciona el registro de mantenimiento y cuánto debe conservarse cada anotación?",
+      "o": [
+        "El titular lo confecciona; al menos cinco años desde cada operación",
+        "La mantenedora lo confecciona; al menos cinco años desde cada operación",
+        "La mantenedora lo confecciona; exactamente cinco años desde su apertura",
+        "El titular lo confecciona; al menos tres años desde cada operación"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La empresa mantenedora confecciona el registro y anota; el titular responde de su existencia y disponibilidad. Se conserva al menos cinco años desde cada operación.",
+      "src": "RITE, art. 27"
+    },
+    {
+      "id": "e17-q26",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Cuando es obligatorio contratar mantenimiento, ¿con qué frecuencia se suscribe el certificado y qué validez máxima tiene según el RITE?",
+      "o": [
+        "Cada cuatro años, coincidiendo con la inspección",
+        "Solo al cambiar de empresa mantenedora o de titular",
+        "Cada dos años, con una validez de dos años",
+        "Cada año, con una validez máxima de un año"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El art. 28 exige firmarlo anualmente cuando hay contrato obligatorio; su validez no supera el año.",
+      "src": "RITE, art. 28"
+    },
+    {
+      "id": "e17-q27",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Una instalación de más de 70 kW sin Manual de uso y mantenimiento: ¿qué hace la empresa mantenedora?",
+      "o": [
+        "Lo elabora y se lo entrega al titular de la instalación",
+        "Lo sustituye por las instrucciones del fabricante",
+        "Lo remite al órgano competente para que lo apruebe",
+        "Pide al titular que lo redacte antes de firmar el contrato"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 3.3 impone a la empresa mantenedora redactar ese manual cuando no existe y entregarlo al titular.",
+      "src": "RITE, IT 3.3 (manual de uso y mantenimiento)"
+    },
+    {
+      "id": "e17-q28",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según la IT 3.4.5 del RITE, ¿con qué frecuencia se pone a disposición de usuarios y titulares la evolución registrada del consumo y qué periodo incluye?",
+      "o": [
+        "Cada mes, con los datos del último año natural",
+        "Cada cinco años, con el histórico completo del edificio",
+        "Cada año, con los datos de los últimos cinco años",
+        "Solo cuando lo requiera una inspección autonómica"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 3.4.5 exige publicarla anualmente con el histórico de cinco años, en lugar visible y obligatoriamente por encima de 1.000 m².",
+      "src": "RITE, IT 3.4.5"
+    },
+    {
+      "id": "e17-q29",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "Según las IT 4.2.3 y 4.3.3 del RITE, para una instalación de calor o frío de más de 70 kW sin exención de inspección, ¿cuándo corresponde la primera inspección completa y su repetición?",
+      "o": [
+        "En la primera inspección del generador tras superar quince años; después cada diez años",
+        "Al cumplir veinte años; después cada quince años",
+        "Al cumplir diez años; después cada diez años",
+        "En la primera inspección del generador tras superar quince años; después cada quince años"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La primera coincide con la primera inspección del generador tras superar quince años desde el primer certificado; se repite cada quince años. Existen exenciones en la IT 4.3.4.",
+      "src": "RITE, IT 4.3.3"
+    },
+    {
+      "id": "e17-q30",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "q": "En una instalación de más de 70 kW, ¿qué debe recoger el programa de funcionamiento?",
+      "o": [
+        "Los planos de la sala de máquinas y el esquema eléctrico",
+        "Horarios, orden de arranque y régimen de fines de semana",
+        "Las tarifas del combustible y el contrato de suministro",
+        "Solo la potencia nominal y el consumo previsto anual"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 3.7 detalla horarios de puesta en marcha y parada, orden de equipos, paradas intermedias y régimen especial de fines de semana.",
+      "src": "RITE, IT 3.7"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e17-guia",
+      "title": "Especifico 17",
+      "d": "ESP",
+      "t": "Especifico 17",
+      "md": "La IT 3 del RITE regula el mantenimiento y el uso de las instalaciones térmicas durante su vida útil.\nToda instalación debe tener programa de mantenimiento preventivo, gestión energética e instrucciones de seguridad y de manejo y maniobra, y programa de funcionamiento, según su potencia y características.\nLa tabla 3.1 fija periodicidades por equipo, potencia y uso; sin manual, la 3.2 orienta para ≤70 kW y la 3.3 recoge operaciones para >70 kW.\nTabla 3.3 de mantenimiento: S semanal; m mensual, la primera al inicio; t una vez por temporada; 2 t al inicio y a mitad, separadas al menos dos meses.\nTabla 3.1: mantenimiento solar térmico anual hasta 14 kW y semestral por encima de 14 kW.\nLa gestión energética mide el rendimiento de generadores de calor (tabla 3.2) y de frío (tabla 3.3).\nPara renovables destinadas a HE 4 y con los sistemas de medida previstos, se siguen consumos y contribución renovable y se verifica HE 4 anualmente.\nPor encima de 70 kW se vigilan consumos de energía y agua y se conservan los datos cinco años.\nLas instrucciones de seguridad van visibles antes del acceso y dentro de salas de máquinas.\nEn los usos sujetos a la IT 3.8 y con energía convencional, los límites ordinarios son 21 ºC como máximo en calefacción y 26 ºC como mínimo en refrigeración, referidos a 30–70 % HR.\nSi es obligatorio el contrato de mantenimiento conforme al art. 26.b o c, se verifica en verano e invierno, con al menos una medición cada 100 m² a 1,7 m.\nEl Manual de uso y mantenimiento reúne seguridad, manejo, funcionamiento, mantenimiento preventivo y gestión energética; si falta en una instalación de más de 70 kW, lo redacta la empresa mantenedora.\nEl art. 26 escalona las obligaciones: empresa mantenedora hasta 70 kW, contrato por encima y director de mantenimiento con más de 5.000 kW de calor, 1.000 kW de frío o 400 kW en calefacción o refrigeración solar.\nEn solar térmica sin equipo de apoyo, la potencia se obtiene multiplicando la superficie de apertura por 0,7 kW/m².\nEl registro de operaciones forma parte del Libro del Edificio, lo confecciona la empresa mantenedora y se conserva al menos cinco años.\nEl certificado de mantenimiento se firma cada año, vale como máximo un año e incluye los consumos y las aportaciones renovables.\nLa información sobre consumo se publica cada año con los últimos cinco años, y es obligatoria por encima de 1.000 m² en los usos de la IT 3.8.\nLas inspecciones de eficiencia se repiten cada cuatro años; la de la instalación completa, cuando corresponde y sin exención, coincide con la primera inspección del generador tras superar quince años, y se repite cada quince.\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "t",
+      "ans": "Una vez por temporada (año), en la tabla 3.3 de mantenimiento.",
+      "trap": "No confundir con 3m: cada tres meses en las tablas de rendimiento."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "m",
+      "ans": "Una vez al mes, la primera al inicio de la temporada.",
+      "trap": "No confundir con 2t, que son dos veces por temporada."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "5 años",
+      "ans": "Plazo para conservar el seguimiento de consumos en instalaciones de más de 70 kW.",
+      "trap": "No son 10 años ni la duración del contrato."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "21 / 26 ºC",
+      "ans": "Máximo en calefacción y mínimo en refrigeración, en los usos sujetos a la IT 3.8 y con energía convencional.",
+      "trap": "No confundir con las temperaturas interiores de cálculo, 21/25 ºC en el supuesto de la IT 1.1.4.1.2.1.a."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "14 kW",
+      "ans": "Tabla 3.1: mantenimiento solar anual hasta 14 kW y semestral si se supera esa potencia.",
+      "trap": "No confundir la periodicidad de mantenimiento con el seguimiento energético de la IT 3.4.3."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "0,7 kW/m²",
+      "ans": "Potencia que se asigna a cada m² de apertura en una solar térmica sin equipo de apoyo.",
+      "trap": "No se usa la superficie bruta ni la potencia del captador mayor."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 17",
+      "cue": "certificado de mantenimiento",
+      "ans": "Se firma cada año y su validez máxima es de un año, según el art. 28.",
+      "trap": "No confundir con el registro de operaciones, que se guarda cinco años."
+    }
+  ]
+}

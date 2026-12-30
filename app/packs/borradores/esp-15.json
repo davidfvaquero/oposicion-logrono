@@ -1,0 +1,753 @@
+{
+  "sources": {
+    "CTE, DB HS, HS 4, apartado 2.1.2": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 2.1.3": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 2.3": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.1": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.2.1.2.2": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.2.1.2.3": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.2.1.2.5": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.2.1.2.7": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.3.2": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 3.4": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 4.2.1": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 4, apartado 4.3": {
+      "name": "CTE, DB HS, HS 4 Suministro de agua (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 1.1": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 2": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.2": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.1.1": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.1.2": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.1.4": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.1.5": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.2.2": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.3": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 3.3.3.1": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 4.1.2": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 5.6.3": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "CTE, DB HS, HS 5, apartado 7": {
+      "name": "CTE, DB HS, HS 5 Evacuación de aguas (texto consolidado CTE DB HS, 14/06/2022)"
+    },
+    "RD 487/2022 (legionelosis), anexo III": {
+      "name": "RD 487/2022, de 21 de junio, legionelosis, anexo III (BOE A-2022-10297, texto consolidado)"
+    }
+  },
+  "questions": [
+    {
+      "id": "e15-q01",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "¿Qué dos esquemas generales de suministro admite el CTE DB HS-4?",
+      "o": [
+        "Red con contador general único o red con contadores aislados",
+        "Red por gravedad o red con depósito de cubierta",
+        "Red unitaria o red separativa",
+        "Red con bomba de pozo o red con grupo de presión único"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-4 apdo. 3.1 admite la red con contador general único (figura 3.1) o la red con contadores aislados (figura 3.2).",
+      "src": "CTE, DB HS, HS 4, apartado 3.1"
+    },
+    {
+      "id": "e15-q02",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Según HS-4, la presión mínima en un grifo común de un punto de consumo es:",
+      "o": [
+        "150 kPa, y 200 kPa en fluxores y calentadores",
+        "50 kPa, y 100 kPa en fluxores y calentadores",
+        "100 kPa, y 150 kPa en fluxores y calentadores",
+        "200 kPa, y 300 kPa en fluxores y calentadores"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS-4 apdo. 2.1.3.2: 100 kPa para grifos comunes y 150 kPa para fluxores y calentadores.",
+      "src": "CTE, DB HS, HS 4, apartado 2.1.3"
+    },
+    {
+      "id": "e15-q03",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La presión en cualquier punto de consumo no debe superar:",
+      "o": [
+        "100 kPa, por encima de la cual hay que instalar válvulas limitadoras",
+        "300 kPa, por encima de la cual hay que instalar válvulas limitadoras",
+        "500 kPa, por encima de la cual hay que instalar válvulas limitadoras",
+        "1.000 kPa, por encima de la cual hay que instalar válvulas limitadoras"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS-4 apdo. 2.1.3.3: la presión en cualquier punto de consumo no debe superar 500 kPa.",
+      "src": "CTE, DB HS, HS 4, apartado 2.1.3"
+    },
+    {
+      "id": "e15-q04",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "En el armario o arqueta del contador general, el orden de los elementos es:",
+      "o": [
+        "Llave de corte general, filtro, contador, llave de prueba, válvula de retención y llave de salida",
+        "Contador, filtro, llave de corte general, válvula de retención y llave de salida",
+        "Llave de salida, válvula de retención, contador, filtro y llave de corte general",
+        "Filtro, llave de corte general, contador, llave de salida y válvula de retención"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-4 apdo. 3.2.1.2.3: llave de corte general, filtro, contador, llave de prueba, válvula de retención y llave de salida, en ese orden.",
+      "src": "CTE, DB HS, HS 4, apartado 3.2.1.2.3"
+    },
+    {
+      "id": "e15-q05",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El filtro de la instalación general debe ser de tipo Y, con un umbral de filtrado comprendido entre:",
+      "o": [
+        "25 y 50 μm",
+        "100 y 150 μm",
+        "1 y 2 mm",
+        "5 y 10 μm"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-4 apdo. 3.2.1.2.2: filtro tipo Y con umbral de filtrado entre 25 y 50 μm, malla de acero inoxidable y autolimpiable.",
+      "src": "CTE, DB HS, HS 4, apartado 3.2.1.2.2"
+    },
+    {
+      "id": "e15-q06",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Antes de cada contador divisionario se dispondrá:",
+      "o": [
+        "Una llave de corte",
+        "Una válvula de retención",
+        "Un grupo de presión",
+        "Un filtro de tipo Y de 25 μm"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-4 apdo. 3.2.1.2.7.3: antes de cada contador divisionario, una llave de corte; después de cada contador, una válvula de retención.",
+      "src": "CTE, DB HS, HS 4, apartado 3.2.1.2.7"
+    },
+    {
+      "id": "e15-q07",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La solución de distribuidor en anillo se debe adoptar en edificios:",
+      "o": [
+        "De uso sanitario, en los que el suministro debe quedar garantizado",
+        "De aparcamiento subterráneo",
+        "De viviendas en bloque, con dos escaleras",
+        "De oficinas de uso administrativo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-4 apdo. 3.2.1.2.5.2: distribuidor en anillo en edificios como los de uso sanitario, para que ante avería o reforma el suministro interior quede garantizado.",
+      "src": "CTE, DB HS, HS 4, apartado 3.2.1.2.5"
+    },
+    {
+      "id": "e15-q08",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Los contadores divisionarios deben situarse:",
+      "o": [
+        "En el interior del armario del grupo de presión",
+        "Dentro de cada vivienda, junto al grifo de la cocina",
+        "En cubierta, junto a los montantes",
+        "En zonas de uso común, de fácil y libre acceso"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS-4 apdo. 3.2.1.2.7.1: en zonas de uso común del edificio, de fácil y libre acceso.",
+      "src": "CTE, DB HS, HS 4, apartado 3.2.1.2.7"
+    },
+    {
+      "id": "e15-q09",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Frente a legionela, el agua caliente sanitaria acumulada debe mantenerse:",
+      "o": [
+        "Como mínimo a 45 ºC en el acumulador y 40 ºC en el retorno",
+        "Como mínimo a 50 ºC en el acumulador y 45 ºC en el retorno",
+        "Como mínimo a 60 ºC en el acumulador y más de 50 ºC en el retorno",
+        "Como mínimo a 70 ºC en el acumulador y 60 ºC en el retorno"
+      ],
+      "a": [
+        2
+      ],
+      "e": "RD 487/2022, anexo III, letras c) y f): acumulador a una temperatura homogénea y mínima de 60 ºC (70 ºC solo en interacumuladores de doble tanque) y más de 50 ºC en el retorno.",
+      "src": "RD 487/2022 (legionelosis), anexo III"
+    },
+    {
+      "id": "e15-q10",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La sección HS-5 del CTE regula:",
+      "o": [
+        "La instalación de riego de zonas verdes y de baldeo de calles",
+        "La evacuación de aguas residuales y pluviales de los edificios",
+        "El suministro de agua fría y caliente en los puntos de consumo",
+        "El tratamiento y la potabilización del agua de consumo humano"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS-5 apdo. 1.1: la sección se aplica a la instalación de evacuación de aguas residuales y pluviales de los edificios.",
+      "src": "CTE, DB HS, HS 5, apartado 1.1"
+    },
+    {
+      "id": "e15-q11",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El sistema de evacuación separativo se caracteriza por:",
+      "o": [
+        "Tener redes independientes para aguas residuales y para pluviales",
+        "Separar las aguas fecales de las aguas jabonosas dentro del edificio",
+        "Recoger residuales y pluviales en una sola red de bajantes",
+        "Evacuar las aguas por bombeo en lugar de por gravedad"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-5 apdo. 3.2: con dos redes públicas de alcantarillado, uno de pluviales y otro de residuales, se dispone un sistema separativo con cada red conectada de forma independiente.",
+      "src": "CTE, DB HS, HS 5, apartado 3.2"
+    },
+    {
+      "id": "e15-q12",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La función del cierre hidráulico de un sifón es:",
+      "o": [
+        "Filtrar los sólidos gruesos que arrastra el agua residual",
+        "Evitar que el agua de lluvia entre en la red de residuales",
+        "Impedir el paso de los gases y olores de la red al interior",
+        "Regular el caudal que baja por la bajante del edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS-5 apdo. 2: deben disponerse cierres hidráulicos que impidan el paso del aire de la instalación a los locales ocupados.",
+      "src": "CTE, DB HS, HS 5, apartado 2"
+    },
+    {
+      "id": "e15-q13",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Los colectores enterrados de un edificio deben tener una pendiente mínima del:",
+      "o": [
+        "4 %",
+        "2 %",
+        "1 %",
+        "0,5 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS-5 apdo. 3.3.1.4.2: los colectores enterrados tendrán una pendiente del 2 % como mínimo. Los colgados, del 1 % (apdo. 3.3.1.4.1).",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.4"
+    },
+    {
+      "id": "e15-q14",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La red de ventilación de una instalación de evacuación sirve para:",
+      "o": [
+        "Aportar oxígeno a las bacterias que depuran el agua en el colector municipal",
+        "Renovar el aire de los cuartos húmedos y eliminar la humedad",
+        "Enfriar las aguas residuales antes de verterlas al colector",
+        "Permitir el funcionamiento de los cierres hidráulicos y evacuar los gases"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS-5 apdo. 2: se dispondrán sistemas de ventilación que permitan el funcionamiento de los cierres hidráulicos y la evacuación de gases mefíticos.",
+      "src": "CTE, DB HS, HS 5, apartado 2"
+    },
+    {
+      "id": "e15-q15",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Si la cubierta del edificio no es transitable, la bajante de aguas residuales debe prolongarse por encima de ella al menos:",
+      "o": [
+        "3,00 m",
+        "0,50 m",
+        "2,00 m",
+        "1,30 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS-5 apdo. 3.3.3.1.2: 1,30 m por encima de la cubierta si no es transitable; 2,00 m sobre el pavimento si lo es.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.3"
+    },
+    {
+      "id": "e15-q16",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "¿Qué elemento se instala al pie de la bajante cuando la conducción queda enterrada?",
+      "o": [
+        "El separador de grasas de la cocina colectiva del edificio",
+        "La arqueta a pie de bajante, registrable y no sifónica",
+        "El bote sifónico del cuarto húmedo, con tapa ciega",
+        "El pozo de registro situado en la vía pública"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS-5 apdo. 3.3.1.5.2.a: la arqueta a pie de bajante sirve de registro al pie de la bajante cuando la conducción queda enterrada; no debe ser sifónica.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.5"
+    },
+    {
+      "id": "e15-q17",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "En un restaurante o cocina que vierte grasas, antes de la acometida el DB HS-5 exige:",
+      "o": [
+        "Una arqueta sifónica que retiene los sólidos gruesos",
+        "Un pozo de registro ciego que acumula todos los residuos",
+        "Un separador de grasas que retiene aceites y grasas",
+        "Un bote sifónico con tapa que filtra la grasa del fregadero"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS-5 apdo. 3.3.1.5.2.e: el separador de grasas se dispone cuando el agua puede transportar grasa en exceso (restaurantes, garajes, etc.), preferiblemente al final de la red horizontal.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.5"
+    },
+    {
+      "id": "e15-q18",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La altura mínima de un cierre hidráulico para un uso discontinuo es:",
+      "o": [
+        "50 mm",
+        "70 mm",
+        "100 mm",
+        "30 mm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS-5 apdo. 3.3.1.1.2.e: altura mínima de 50 mm para usos continuos y 70 mm para usos discontinuos; la máxima es 100 mm.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.1"
+    },
+    {
+      "id": "e15-q19",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El pozo de registro general de la instalación de evacuación se sitúa:",
+      "o": [
+        "Antes de la conexión con la red de saneamiento municipal",
+        "Dentro de cada vivienda, junto al bote sifónico del baño",
+        "Después del grupo de presión, en la red de suministro",
+        "Al inicio de cada bajante, en la planta más alta del edificio"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS-5 apdo. 3.3.1.5.3: al final de la instalación y antes de la acometida debe disponerse el pozo general del edificio.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.5"
+    },
+    {
+      "id": "e15-q20",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El desagüe de un fregadero, un lavadero o una lavadora debe hacerse con:",
+      "o": [
+        "Un cierre mecánico sin registro de limpieza",
+        "Un bote sifónico compartido con el baño",
+        "Sifón individual",
+        "Una arqueta sifónica en el suelo del cuarto"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS-5 apdo. 3.3.1.1.2.j: el desagüe de fregaderos, lavaderos y aparatos de bombeo (lavadoras y lavavajillas) debe hacerse con sifón individual.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.1"
+    },
+    {
+      "id": "e15-q21",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "¿En cuál de estos puntos debe disponerse un sistema antirretorno en la instalación de suministro?",
+      "o": [
+        "En los cambios de dirección del distribuidor principal",
+        "Solo en la acometida y en el punto de consumo más alejado",
+        "En la salida de cada grifo y en la boca de las cisternas",
+        "En la base de las ascendentes y antes del equipo de tratamiento"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS 4 apartado 2.1.2: antirretorno tras los contadores, en la base de las ascendentes, antes del tratamiento y antes de refrigeración o climatización.",
+      "src": "CTE, DB HS, HS 4, apartado 2.1.2"
+    },
+    {
+      "id": "e15-q22",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "¿Qué caudal instantáneo mínimo de agua fría exige HS 4 a un inodoro con fluxor?",
+      "o": [
+        "0,60 dm³/s",
+        "1,25 dm³/s",
+        "0,30 dm³/s",
+        "0,10 dm³/s"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS 4 apartado 2.1.3, tabla 2.1: 1,25 dm³/s frente a los 0,10 dm³/s del inodoro con cisterna.",
+      "src": "CTE, DB HS, HS 4, apartado 2.1.3"
+    },
+    {
+      "id": "e15-q23",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La red de ACS de un edificio debe llevar red de retorno cuando la tubería de ida al punto más alejado alcanza:",
+      "o": [
+        "15 m o más",
+        "10 m o más",
+        "20 m o más",
+        "25 m o más"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS 4 apartado 2.3: el retorno es obligatorio a partir de 15 m de ida, para no dejar agua estancada en la tubería.",
+      "src": "CTE, DB HS, HS 4, apartado 2.3"
+    },
+    {
+      "id": "e15-q24",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Las tuberías de agua fría deben discurrir separadas de las de agua caliente al menos:",
+      "o": [
+        "3 cm, y a la misma altura que la caliente en el plano vertical",
+        "10 cm, y por encima de la caliente si comparten plano vertical",
+        "4 cm, y por debajo de la caliente si van en el mismo plano vertical",
+        "30 cm, y por debajo de la caliente si comparten plano vertical"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS 4 apartado 3.4: 4 cm mínimos, con el agua fría por debajo; de las canalizaciones eléctricas, 30 cm, y de las de gas, 3 cm.",
+      "src": "CTE, DB HS, HS 4, apartado 3.4"
+    },
+    {
+      "id": "e15-q25",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El ramal de enlace de una ducha en tubo de cobre o plástico tiene un diámetro nominal mínimo de:",
+      "o": [
+        "20 mm",
+        "25 mm",
+        "16 mm",
+        "12 mm"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS 4 apartado 4.3, tabla 4.2: 12 mm para lavabo, ducha e inodoro con cisterna; 20 mm para bañera, fregadero doméstico y lavadora.",
+      "src": "CTE, DB HS, HS 4, apartado 4.3"
+    },
+    {
+      "id": "e15-q26",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Al dimensionar los tramos, la velocidad de cálculo admitida en tuberías termoplásticas y multicapa está entre:",
+      "o": [
+        "1,00 y 3,50 m/s",
+        "0,50 y 3,50 m/s",
+        "0,50 y 1,50 m/s",
+        "0,50 y 2,00 m/s"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS 4 apartado 4.2.1: de 0,50 a 2,00 m/s en tuberías metálicas y de 0,50 a 3,50 m/s en termoplásticas y multicapa.",
+      "src": "CTE, DB HS, HS 4, apartado 4.2.1"
+    },
+    {
+      "id": "e15-q27",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "En los aparatos que se alimentan directamente de la red, el nivel inferior de la llegada del agua debe verter:",
+      "o": [
+        "20 mm por encima del borde superior del recipiente",
+        "40 mm por encima del borde superior del recipiente",
+        "10 mm por encima del borde superior del recipiente",
+        "a ras del borde superior del recipiente, sin holgura"
+      ],
+      "a": [
+        0
+      ],
+      "e": "HS 4 apartado 3.3.2: al menos 20 mm sobre el borde del recipiente; en los depósitos cerrados, 40 mm sobre el nivel máximo de agua.",
+      "src": "CTE, DB HS, HS 4, apartado 3.3.2"
+    },
+    {
+      "id": "e15-q28",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La distancia máxima entre el bote sifónico y la bajante a la que acomete es de:",
+      "o": [
+        "4,00 m",
+        "2,00 m",
+        "2,50 m",
+        "1,00 m"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS 5 apartado 3.3.1.2: 2,00 m como máximo hasta la bajante; las derivaciones al bote no pasan de 2,50 m, con pendiente del 2 al 4 %.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.2"
+    },
+    {
+      "id": "e15-q29",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Los registros de los colectores de la red de evacuación se disponen:",
+      "o": [
+        "En cada planta, junto al bote sifónico del cuarto húmedo",
+        "Cada 25 m en los tramos rectos y en las arquetas de paso",
+        "En cada encuentro y cambio de dirección, con tramos de 15 m como máximo",
+        "Solo en los extremos de la red y en el pozo general del edificio"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS 5 apartado 3.3.1.4: registros en cada encuentro, acoplamiento y derivación, de forma que entre dos no haya más de 15 m.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.1.4"
+    },
+    {
+      "id": "e15-q30",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "El diámetro de una bajante de residuales se elige para que el agua ocupe como máximo:",
+      "o": [
+        "2/3 de la sección, con una variación de presión de 300 Pa",
+        "1/3 de la sección, con una variación de presión de 250 Pa",
+        "la mitad de la sección, con una variación de presión de 500 Pa",
+        "1/4 de la sección, con una variación de presión de 150 Pa"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS 5 apartado 4.1.2: el dimensionado no debe rebasar 250 Pa de variación de presión ni 1/3 de la sección ocupada por el agua.",
+      "src": "CTE, DB HS, HS 5, apartado 4.1.2"
+    },
+    {
+      "id": "e15-q31",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La ventilación primaria basta como único sistema de ventilación en edificios con:",
+      "o": [
+        "menos de 5 plantas y ramales de desagüe de menos de 10 m",
+        "menos de 10 plantas y ramales de desagüe de menos de 8 m",
+        "menos de 15 plantas y ramales de desagüe de menos de 5 m",
+        "menos de 7 plantas y ramales de desagüe de menos de 5 m"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS 5 apartado 3.3.3.1: suficiente con menos de 7 plantas, o menos de 11 si la bajante está sobredimensionada, y ramales de menos de 5 m.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.3.1"
+    },
+    {
+      "id": "e15-q32",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "La salida de la ventilación primaria debe quedar, respecto a las tomas de aire exterior para climatización:",
+      "o": [
+        "a 1,30 m como mínimo y por encima de ellas",
+        "a 10 m como mínimo y por debajo de ellas",
+        "a 6 m como mínimo y por encima de ellas",
+        "a 3 m como mínimo y a su misma altura"
+      ],
+      "a": [
+        2
+      ],
+      "e": "HS 5 apartado 3.3.3.1: 6 m de separación y sobrepasando la toma en altura; y 50 cm sobre los huecos de recintos habitables próximos.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.3.1"
+    },
+    {
+      "id": "e15-q33",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "En la prueba de estanqueidad total con agua de la red de evacuación, la presión en cualquier parte de la red debe quedar:",
+      "o": [
+        "entre 0,1 y 0,5 bar, sin superar el máximo de 0,5 bar",
+        "entre 0,3 y 1 bar, sin superar el máximo de 1 bar",
+        "entre 2 y 4 bar, sin superar el máximo de 4 bar",
+        "entre 1 y 3 bar, sin superar el máximo de 3 bar"
+      ],
+      "a": [
+        1
+      ],
+      "e": "HS 5 apartado 5.6.3: ni menos de 0,3 bar ni más de 1 bar; si se prueba por fases, entre 0,3 y 0,6 bar.",
+      "src": "CTE, DB HS, HS 5, apartado 5.6.3"
+    },
+    {
+      "id": "e15-q34",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Según HS 5, la limpieza de las arquetas de pie de bajante y de paso se realiza:",
+      "o": [
+        "cada 6 meses, junto con los sumideros de locales húmedos",
+        "cada 5 años, o antes si hay obstrucciones",
+        "cada año, junto con los colectores suspendidos",
+        "cada 10 años, o antes si se aprecian olores"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS 5 apartado 7: 6 meses para sumideros y botes sifónicos, 1 año para colectores y pozos, y 10 años para las arquetas.",
+      "src": "CTE, DB HS, HS 5, apartado 7"
+    },
+    {
+      "id": "e15-q35",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "q": "Las válvulas antirretorno de seguridad de la red de evacuación se instalan para:",
+      "o": [
+        "regular el caudal que baja por las bajantes en época de lluvias",
+        "impedir que las aguas pluviales entren en el separador de grasas",
+        "cortar el paso de gases desde el pozo general hacia las viviendas",
+        "evitar inundaciones cuando la red exterior de alcantarillado se sobrecarga"
+      ],
+      "a": [
+        3
+      ],
+      "e": "HS 5 apartado 3.3.2.2: doble clapeta con cierre manual y acceso fácil, frente a sobrecargas de la red exterior, sobre todo en sistemas mixtos.",
+      "src": "CTE, DB HS, HS 5, apartado 3.3.2.2"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e15-guia",
+      "title": "Especifico 15",
+      "d": "ESP",
+      "t": "Especifico 15",
+      "md": "HS-4 y HS-5 son las secciones del CTE dedicadas al suministro de agua y a la evacuación de aguas en los edificios.\nHS-4 admite dos esquemas: red con contador general único o red con contadores aislados.\nPresiones de HS-4: mínimo 100 kPa en grifos comunes y 150 kPa en fluxores y calentadores; máximo 500 kPa en cualquier punto de consumo.\nEn el armario del contador general van, en orden, la llave de corte, el filtro, el contador, la llave de prueba, la válvula de retención y la llave de salida; el filtro es de tipo Y, entre 25 y 50 μm.\nAntes de cada contador divisionario va una llave de corte y después una válvula de retención; los contadores se sitúan en zonas comunes de fácil acceso.\nEl distribuidor en anillo se adopta en edificios como los de uso sanitario para garantizar el suministro ante avería o reforma.\nLa red de ACS mantiene el acumulador a 60 ºC como mínimo y el retorno por encima de 50 ºC (RD 487/2022, anexo III).\nHS-5 regula la evacuación de aguas residuales y pluviales; con dos redes públicas, el sistema es separativo.\nLos cierres hidráulicos impiden el paso del aire de la red a los locales: 50 mm de altura mínima en usos continuos, 70 mm en discontinuos y 100 mm como máximo.\nLa ventilación de la red evita que se vacíen los cierres y permite evacuar gases; las bajantes se prolongan 1,30 m sobre la cubierta no transitable.\nLos colectores enterrados tienen pendiente mínima del 2 % y los colgados del 1 %; el pozo de resalto se usa si la cota baja más de 1 m y el pozo general va antes de la acometida.\nEn cocinas o restaurantes con grasa se dispone separador de grasas; el fregadero, la lavadora y el lavavajillas van con sifón individual.\nProtección contra retornos: antirretorno tras los contadores, en la base de las ascendentes, antes del equipo de tratamiento y antes de refrigeración o climatización.\nLa temperatura de ACS en los puntos de consumo va de 50 a 65 ºC, y el agua vertida a un recipiente debe caer 20 mm por encima de su borde.\nSeparación de instalaciones: 4 cm entre agua fría y caliente (la fría por debajo), 30 cm de las canalizaciones eléctricas y 3 cm de las de gas.\nRed de retorno de ACS cuando la ida al punto más alejado llega a 15 m; velocidades de cálculo de 0,50 a 2,00 m/s en metálicas y hasta 3,50 m/s en termoplásticas.\nRamales de enlace mínimos: 12 mm en cobre o plástico para lavabo, ducha e inodoro con cisterna; 20 mm para bañera, fregadero doméstico y lavadora.\nEn la pequeña evacuación el bote sifónico queda a 2,00 m como máximo de la bajante y sus derivaciones no pasan de 2,50 m con pendiente del 2 al 4 %.\nLas bajantes se dimensionan con el agua ocupando como mucho 1/3 de la sección; la ventilación primaria basta en edificios de menos de 7 plantas.\nLa prueba de estanqueidad total con agua va de 0,3 a 1 bar; sumideros y botes sifónicos se limpian cada 6 meses y las arquetas de pie de bajante cada 10 años."
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "100/150/500 kPa",
+      "ans": "Presiones de HS-4: mínima en grifo común, en fluxores y máxima en consumo.",
+      "trap": "No son 50/75/300 kPa."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "60 / 50 ºC",
+      "ans": "Acumulador y retorno de ACS frente a legionela (RD 487/2022, anexo III).",
+      "trap": "No son 50/45 ºC: eso no cumple el anexo III."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "separativo",
+      "ans": "Redes independientes de residuales y pluviales.",
+      "trap": "No es el sistema unitario, que mezcla ambas."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "cierre hidráulico",
+      "ans": "Cierre de agua del sifón que impide el paso del aire de la red a los locales.",
+      "trap": "No es un filtro de sólidos ni una válvula antirretorno."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "ventilación",
+      "ans": "Mantiene los cierres hidráulicos con agua y evacúa gases de la red de evacuación.",
+      "trap": "No es la ventilación del local: es la de la red de evacuación."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "antirretorno",
+      "ans": "Tras los contadores, en la base de las ascendentes, antes del tratamiento y de la climatización.",
+      "trap": "No basta con la acometida ni con cada grifo."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "4 / 30 / 3 cm",
+      "ans": "Separaciones de HS 4: agua caliente, canalizaciones eléctricas y gas.",
+      "trap": "No son 10 / 50 / 5 cm; el agua fría va siempre por debajo de la caliente."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "1/3 y 250 Pa",
+      "ans": "Límites de dimensionado de una bajante de residuales.",
+      "trap": "No es media sección ni 500 Pa."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 15",
+      "cue": "0,3 – 1 bar",
+      "ans": "Presión de la prueba de estanqueidad total con agua en HS 5.",
+      "trap": "No es 1 – 3 bar, que es la prueba con aire (0,5 – 1 bar)."
+    }
+  ]
+}

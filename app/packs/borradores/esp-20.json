@@ -1,0 +1,645 @@
+{
+  "sources": {
+    "INSST, NTP 779 (2007), apartado 1": {
+      "name": "INSST, NTP 0779 «Bienestar térmico: criterios de diseño para ambientes térmicos confortables» (2007), apartado 1"
+    },
+    "INSST, NTP 779 (2007), apartado 2": {
+      "name": "INSST, NTP 0779 «Bienestar térmico: criterios de diseño para ambientes térmicos confortables» (2007), apartado 2 (índices PMV y PPD)"
+    },
+    "RITE, IT 1.1.4.1.2 (tabla 1.4.1.1)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.1.2 y tabla 1.4.1.1"
+    },
+    "RITE, IT 1.1.4.1.2 (apartados 2 y 3)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.1.2, apartados 2 y 3"
+    },
+    "RITE, IT 1.1.4.2.2 (categorías IDA)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.2 (categorías IDA)"
+    },
+    "RITE, IT 1.1.4.2.3 (tabla 1.4.2.1)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, método A y tabla 1.4.2.1"
+    },
+    "RITE, IT 1.1.4.2.3 (método D, tabla 1.4.2.4)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, apartado 1, método D y tabla 1.4.2.4 (caudal por unidad de superficie)"
+    },
+    "RITE, IT 1.1.4.2.3 (tabla 1.4.2.3)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, método C y tabla 1.4.2.3"
+    },
+    "RITE, IT 1.1.4.2.4 (filtración)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.4 (filtración) y tabla 1.4.2.5"
+    },
+    "RITE, IT 1.1.4.2.5 (aire de extracción)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.5 (aire de extracción)"
+    },
+    "INSST, Enciclopedia OIT, cap. 42 (humedad del aire)": {
+      "name": "INSST, Enciclopedia OIT, capítulo 42 «Calor y frío», apartado «Presión parcial del vapor de agua», p. 42.16"
+    },
+    "IDAE, Ahorro y recuperación de energía en climatización, cap. 3 (diagramas psicrométricos)": {
+      "name": "IDAE, Guía técnica «Ahorro y recuperación de energía en instalaciones de climatización», capítulo 3, figuras 3.2–3.6"
+    },
+    "INSST, «Ambiente térmico», apartado «Información básica»": {
+      "name": "INSST, página «Ambiente térmico», apartado «Información básica»",
+      "apartado": "«Información básica»: variables dependientes del individuo (tipo de indumentaria, clo) y balance térmico",
+      "url": "https://www.insst.es/materias/riesgos/riesgos-fisicos/ambiente-termico"
+    },
+    "RITE, IT 1.1.4.1.3 (velocidad media del aire)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.1.3 (velocidad media del aire)"
+    },
+    "RITE, IT 1.1.4.1.4 (otras condiciones de bienestar)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.1.4 (otras condiciones de bienestar)"
+    },
+    "RITE, IT 1.1.4.2.3 (método A, locales con fumadores)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, método A, apartado b (locales con fumadores)"
+    },
+    "RITE, IT 1.1.4.2.3 (método C, aplicación)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, método C (aplicación del método del CO2)"
+    },
+    "RITE, IT 1.1.4.2.3 (apartado 2, piscinas)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, apartado 2 (piscinas climatizadas)"
+    },
+    "RITE, IT 1.1.4.2.4 (clasificación ODA)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.4, apartado 3 (clasificación del aire exterior ODA)"
+    },
+    "RITE, IT 1.1.4.2.4 (apartado 8, recuperadores)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.4, apartado 8 (protección de recuperadores de calor)"
+    },
+    "RITE, IT 1.1.4.2.3 (tabla 1.4.2.2, decipols)": {
+      "name": "RITE (RD 1027/2007, BOE-A-2007-15820, texto consolidado), IT 1.1.4.2.3, método B y tabla 1.4.2.2 (calidad percibida en decipols)"
+    },
+    "IDAE, Ahorro y recuperación de energía en climatización, cap. 3.1 (saturación adiabática)": {
+      "name": "IDAE, Guía técnica «Ahorro y recuperación de energía en instalaciones de climatización», capítulo 3.1 (fuente técnica (no normativa), saturación adiabática)",
+      "url": "https://www.idae.es/sites/default/files/documentos/publicaciones_idae/documentos_09_guia_tecnica_ahorro_y_recuperacion_de_energia_en_instalaciones_de_climatizacion_dd65072a.pdf"
+    }
+  },
+  "questions": [
+    {
+      "id": "e20-q03",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "La unidad «clo» sirve para medir:",
+      "o": [
+        "La potencia frigorífica de un equipo de aire acondicionado",
+        "La humedad absoluta del aire en gramos por kilogramo seco",
+        "El aislamiento térmico de la ropa, con 1 clo ≈ 0,155 m²·K/W",
+        "El calor latente que el cuerpo pierde por la respiración y por el sudor de la piel"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El clo mide el aislamiento térmico de la vestimenta; el INSST indica 1 clo = 0,155 ºC·m²/W.\nEl RITE usa 0,5 clo en verano y 1 clo en invierno para personas sedentarias.",
+      "src": "INSST, «Ambiente térmico», apartado «Información básica»"
+    },
+    {
+      "id": "e20-q04",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el INSST, ¿qué variables definen el ambiente térmico de una persona en un puesto de trabajo?",
+      "o": [
+        "Temperatura del aire, radiante media, humedad relativa, velocidad del aire, actividad y vestido",
+        "Presión atmosférica, altitud, orientación del edificio, latitud, radiación solar y tipo de cubierta",
+        "Volumen del local, altura del techo, número de ventanas, tipo de iluminación y nivel de ruido de fondo",
+        "Solo la temperatura seca del aire y la potencia del equipo instalado en el local y su ubicación exacta"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La NTP 779 del INSST cita seis variables: cuatro ambientales (temperatura del aire, radiante media, humedad relativa y velocidad del aire) y dos ligadas al individuo (actividad metabólica y vestido).",
+      "src": "INSST, NTP 779 (2007), apartado 1"
+    },
+    {
+      "id": "e20-q06",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿qué condiciones interiores de diseño corresponden a verano para actividad de 1,2 met, 0,5 clo, velocidad del aire <0,1 m/s y PPD <10 %?",
+      "o": [
+        "Temperatura operativa de 24 a 26 ºC y humedad relativa del 50 % al 70 %",
+        "Temperatura operativa de 21 a 23 ºC y humedad relativa del 40 % al 50 %",
+        "Temperatura operativa de 22 a 24 ºC y humedad relativa del 30 % al 50 %",
+        "Temperatura operativa de 23 a 25 ºC y humedad relativa del 45 % al 60 %"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 1.4.1.1 del RITE fija para verano 23-25 ºC de temperatura operativa y 45-60 % de humedad relativa.",
+      "src": "RITE, IT 1.1.4.1.2 (tabla 1.4.1.1)"
+    },
+    {
+      "id": "e20-q07",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿qué condiciones interiores de diseño corresponden a invierno para actividad de 1,2 met, 1 clo, velocidad del aire <0,1 m/s y PPD <10 %?",
+      "o": [
+        "Temperatura operativa de 22 a 24 ºC y humedad relativa del 45 % al 65 %",
+        "Temperatura operativa de 21 a 23 ºC y humedad relativa del 40 % al 50 %",
+        "Temperatura operativa de 19 a 21 ºC y humedad relativa del 50 % al 60 %",
+        "Temperatura operativa de 21 a 23 ºC y humedad relativa del 30 % al 70 %"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 1.4.1.1 del RITE fija en invierno 21-23 ºC de temperatura operativa y 40-50 % de humedad relativa.",
+      "src": "RITE, IT 1.1.4.1.2 (tabla 1.4.1.1)"
+    },
+    {
+      "id": "e20-q08",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Para el supuesto de diseño de la IT 1.1.4.1.2.1.a del RITE, ¿qué temperaturas interiores de cálculo se usan al dimensionar?",
+      "o": [
+        "21 ºC en calefacción y 25 ºC en refrigeración",
+        "20 ºC en calefacción y 24 ºC en refrigeración",
+        "23 ºC en calefacción y 23 ºC en refrigeración",
+        "21 ºC en calefacción y 26 ºC en refrigeración"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.1.4.1.2.1.a indica 21 ºC para calefacción y 25 ºC para refrigeración. Para otros supuestos, el apartado 1.b permite calcular el intervalo según UNE-EN ISO 7730.",
+      "src": "RITE, IT 1.1.4.1.2 (tabla 1.4.1.1)"
+    },
+    {
+      "id": "e20-q09",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "El PPD que maneja la norma UNE-EN ISO 7730 es:",
+      "o": [
+        "La pérdida de presión permitida en los filtros del climatizador",
+        "El porcentaje de aire exterior respecto al total impulsado",
+        "El porcentaje previsto de personas insatisfechas con el ambiente térmico",
+        "La potencia prevista de refrigeración por persona ocupante del local climatizado"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La NTP 779 del INSST define el PPD como el porcentaje previsto de personas insatisfechas. El RITE usa un PPD menor del 10 % en el supuesto de diseño de la IT 1.1.4.1.2.1.a.",
+      "src": "INSST, NTP 779 (2007), apartado 2"
+    },
+    {
+      "id": "e20-q20",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "La misión de un prefiltro en un climatizador es:",
+      "o": [
+        "Medir el caudal de aire que atraviesa la sección de filtros",
+        "Calentar el aire exterior antes de mezclarlo con el de retorno",
+        "Deshumidificar el aire exterior antes de que llegue a la batería de frío del climatizador de la unidad",
+        "Mantener limpios los componentes de la unidad y alargar la vida de los filtros finales"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.1.4.2.4, apartado 4, del RITE indica que los prefiltros mantienen limpios los componentes de la unidad y alargan la vida útil de los filtros finales.",
+      "src": "RITE, IT 1.1.4.2.4 (filtración)"
+    },
+    {
+      "id": "e20-q21",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el INSST, ¿qué es el balance térmico del cuerpo humano?",
+      "o": [
+        "Diferencia entre la temperatura de la piel y la del aire que rodea al cuerpo humano",
+        "Cantidad de agua que el cuerpo elimina por sudor en una hora de trabajo intenso",
+        "Índice que mide la sensación de calor de un grupo numeroso de personas",
+        "Equilibrio entre el calor que produce el organismo y el que cede al ambiente"
+      ],
+      "a": [
+        3
+      ],
+      "e": "El INSST define el balance térmico como el equilibrio entre el calor producido por el organismo y el calor que se cede al ambiente.\nLa temperatura interna se mantiene en torno a 37 ºC.",
+      "src": "INSST, «Ambiente térmico», apartado «Información básica»"
+    },
+    {
+      "id": "e20-q22",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "En un diagrama psicrométrico, ¿en qué unidades puede expresarse el contenido de vapor de agua por masa de aire seco?",
+      "o": [
+        "Gramos de vapor de agua por kilogramo de aire seco",
+        "Grados Celsius",
+        "Vatios por metro cuadrado",
+        "Metros por segundo"
+      ],
+      "a": [
+        0
+      ],
+      "e": "Los diagramas del capítulo 3 de la guía IDAE expresan esta razón de masas, rotulada W, en gramos de vapor por kilogramo de aire seco (g/kg a.s.).",
+      "src": "IDAE, Ahorro y recuperación de energía en climatización, cap. 3 (diagramas psicrométricos)"
+    },
+    {
+      "id": "e20-q23",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "¿Cómo se calcula la humedad relativa del aire en porcentaje?",
+      "o": [
+        "Masa de vapor dividida por la masa de aire seco",
+        "100 × presión parcial de vapor / presión de saturación a la temperatura del aire",
+        "100 × presión de saturación / presión parcial del vapor",
+        "Diferencia entre las temperaturas seca y húmeda"
+      ],
+      "a": [
+        1
+      ],
+      "e": "El capítulo 42 de la Enciclopedia OIT (INSST) multiplica por 100 el cociente entre la presión parcial del vapor y la presión de saturación a la temperatura del aire.",
+      "src": "INSST, Enciclopedia OIT, cap. 42 (humedad del aire)"
+    },
+    {
+      "id": "e20-q24",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "¿Qué instrumento mide la temperatura de bulbo húmedo según la descripción de la Enciclopedia OIT?",
+      "o": [
+        "Un termómetro de bulbo seco, sin mecha húmeda",
+        "Un anemómetro con sonda de hilo caliente",
+        "Un termómetro con el bulbo cubierto por una mecha húmeda y ventilada",
+        "Un radiómetro orientado a las superficies"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El bulbo está rodeado de una mecha húmeda, ventilado y protegido de la radiación; esto lo distingue del bulbo seco.",
+      "src": "INSST, Enciclopedia OIT, cap. 42 (humedad del aire)"
+    },
+    {
+      "id": "e20-q25",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "¿Qué representa el punto de rocío en psicrometría?",
+      "o": [
+        "La temperatura de bulbo seco medida antes de enfriar el aire",
+        "La temperatura radiante media del local",
+        "La temperatura máxima del agua de un humidificador",
+        "La temperatura a la que el aire se satura al enfriarlo sin cambiar su contenido de vapor"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La Enciclopedia OIT lo define como la temperatura a la que debe enfriarse el aire para alcanzar la saturación de humedad.",
+      "src": "INSST, Enciclopedia OIT, cap. 42 (humedad del aire)"
+    },
+    {
+      "id": "e20-q26",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el método A del RITE, para un local IDA 2 con ocupantes de alrededor de 1,2 met, baja contaminación no humana y sin permiso de fumar, ¿qué caudal mínimo de aire exterior corresponde por persona?",
+      "o": [
+        "12,5 dm³/s por persona",
+        "20 dm³/s por persona",
+        "8 dm³/s por persona",
+        "5 dm³/s por persona"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La tabla 1.4.2.1 del RITE fija 20, 12,5, 8 y 5 dm³/s por persona para IDA 1, IDA 2, IDA 3 e IDA 4. El de IDA 2 es 12,5.",
+      "src": "RITE, IT 1.1.4.2.3 (tabla 1.4.2.1)"
+    },
+    {
+      "id": "e20-q27",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Si se aplica el método C del RITE (CO₂), ¿qué concentración por encima del aire exterior indica la tabla 1.4.2.3 para IDA 3?",
+      "o": [
+        "500 ppm",
+        "800 ppm",
+        "350 ppm",
+        "1.200 ppm"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 1.4.2.3 del RITE fija 800 ppm para IDA 3 (aire de calidad media). Para IDA 1 son 350 ppm y para IDA 2, 500 ppm.",
+      "src": "RITE, IT 1.1.4.2.3 (tabla 1.4.2.3)"
+    },
+    {
+      "id": "e20-q28",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿qué categoría de calidad del aire interior (IDA) corresponde a hospitales y clínicas?",
+      "o": [
+        "IDA 2 (aire de buena calidad, para oficinas)",
+        "IDA 1 (aire de óptima calidad)",
+        "IDA 3 (aire de calidad media, para comercios)",
+        "IDA 4 (aire de calidad baja)"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 1.1.4.2.2 del RITE asigna IDA 1 (aire de óptima calidad) a hospitales, clínicas, laboratorios y guarderías.",
+      "src": "RITE, IT 1.1.4.2.2 (categorías IDA)"
+    },
+    {
+      "id": "e20-q29",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Para un edificio con aire exterior ODA 1 y un local IDA 1, la clase de filtración mínima que indica el RITE es:",
+      "o": [
+        "F7",
+        "F5",
+        "F8",
+        "F9"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La tabla 1.4.2.5 del RITE fija F9 para ODA 1 con IDA 1. El aire ODA 1 es aire puro que solo se ensucia temporalmente, por ejemplo con polen.",
+      "src": "RITE, IT 1.1.4.2.4 (filtración)"
+    },
+    {
+      "id": "e20-q30",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, una sección de filtros de clase G4 o menor en un local IDA 2:",
+      "o": [
+        "Es válida como única sección de filtración del sistema",
+        "Es obligatoria en todos los locales con aire exterior ODA 1",
+        "Solo se admite como sección adicional a las de la tabla 1.4.2.5",
+        "Sustituye al prefiltro de la unidad de tratamiento de aire"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.1.4.2.4, apartado 7, del RITE admite filtros G4 o menores en IDA 1, 2 y 3 solo como secciones adicionales a las de la tabla 1.4.2.5.",
+      "src": "RITE, IT 1.1.4.2.4 (filtración)"
+    },
+    {
+      "id": "e20-q31",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿qué aire de extracción puede retornarse a los locales?",
+      "o": [
+        "AE 1 (bajo nivel), exento de humo de tabaco",
+        "AE 2 (moderado nivel de contaminación, con permiso de fumar)",
+        "AE 3 (alto nivel de contaminación)",
+        "AE 4 (muy alto nivel de contaminación y olores)"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.1.4.2.5, apartado 3, del RITE permite retornar solo el aire de categoría AE 1, exento de humo de tabaco.",
+      "src": "RITE, IT 1.1.4.2.5 (aire de extracción)"
+    },
+    {
+      "id": "e20-q32",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, en un local que alberga una piscina climatizada la humedad relativa debe mantenerse:",
+      "o": [
+        "Siempre por encima del 80 %, para evitar la sequedad del aire",
+        "Siempre por debajo del 65 %, para evitar condensaciones",
+        "Igual a la del aire exterior, sin control de humedad",
+        "Entre el 70 % y el 80 %, para favorecer la evaporación del agua"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La IT 1.1.4.1.2, apartado 3, del RITE exige que la humedad relativa de un local con piscina climatizada se mantenga siempre por debajo del 65 %.",
+      "src": "RITE, IT 1.1.4.1.2 (apartados 2 y 3)"
+    },
+    {
+      "id": "e20-q33",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿qué humedad relativa puede admitirse en condiciones extremas de invierno durante cortos periodos de tiempo?",
+      "o": [
+        "15 %",
+        "60 %",
+        "35 %",
+        "70 %"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.1.4.1.2, apartado 2, del RITE admite una humedad relativa del 35 % en condiciones extremas de invierno durante cortos periodos.",
+      "src": "RITE, IT 1.1.4.1.2 (apartados 2 y 3)"
+    },
+    {
+      "id": "e20-q34",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "El RITE calcula la velocidad media admisible del aire en la zona ocupada con unas ecuaciones que se aplican cuando la temperatura seca del aire está:",
+      "o": [
+        "Entre 21 ºC y 26 ºC, tomando como referencia el PPD por corrientes de aire del 15 %",
+        "Entre 23 ºC y 25 ºC, que es el intervalo de bienestar admitido en verano por el RITE",
+        "Entre 18 ºC y 24 ºC, con independencia del sistema de difusión instalado en el local",
+        "Entre 20 ºC y 27 ºC, según el tipo de difusión y la turbulencia del local"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.1.4.1.3 fija ese cálculo para temperaturas secas de 20 a 27 ºC, con una ecuación para difusión por mezcla y otra para desplazamiento.",
+      "src": "RITE, IT 1.1.4.1.3 (velocidad media del aire)"
+    },
+    {
+      "id": "e20-q35",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Además de la temperatura operativa y la humedad relativa, la exigencia de bienestar térmico del RITE valora:",
+      "o": [
+        "El nivel sonoro del local, la iluminación natural y la orientación de las fachadas del edificio",
+        "La altura libre del local, la superficie por ocupante y el número de renovaciones hora",
+        "Las molestias por corrientes de aire, el gradiente vertical, los suelos fríos y la asimetría radiante",
+        "La concentración de CO2, el caudal de aire exterior y la clase de filtración instalada"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.1.4.1.4 remite a la UNE-EN ISO 7730 para valorar corrientes de aire, estratificación, suelos calientes o fríos y asimetría de temperatura radiante.",
+      "src": "RITE, IT 1.1.4.1.4 (otras condiciones de bienestar)"
+    },
+    {
+      "id": "e20-q36",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, ¿a qué espacios se aplica el método D de caudal de aire exterior por unidad de superficie?",
+      "o": [
+        "A locales con emisiones conocidas de contaminantes específicos, cuando se calcula por dilución",
+        "A locales de IDA 1 con actividad metabólica de alrededor 1,2 met y sin permiso de fumar",
+        "A espacios no dedicados a ocupación humana permanente",
+        "A locales con elevada actividad metabólica, como salas de fiestas y locales para el deporte"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.1.4.2.3, apartado 1, método D, aplica los valores de la tabla 1.4.2.4 (dm³/(s·m²)) a espacios no dedicados a ocupación humana permanente. Las emisiones conocidas corresponden al método E (dilución) y la alta actividad metabólica al método C (CO₂).",
+      "src": "RITE, IT 1.1.4.2.3 (método D, tabla 1.4.2.4)"
+    },
+    {
+      "id": "e20-q37",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "En los locales donde está permitido fumar, el caudal mínimo de aire exterior del método A es:",
+      "o": [
+        "Como mínimo el doble del que figura en la tabla 1.4.2.1 para la categoría del local",
+        "El mismo del tabulado, siempre que exista filtración final de clase F9",
+        "Un 50 % superior al tabulado, con presión negativa frente a los locales contiguos",
+        "El triple del tabulado, con extracción independiente en cada zona de fumadores"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.1.4.2.3.A.b duplica los caudales de la tabla 1.4.2.1 si se permite fumar; el apartado c exige zonas de fumadores estancas y en depresión.",
+      "src": "RITE, IT 1.1.4.2.3 (método A, locales con fumadores)"
+    },
+    {
+      "id": "e20-q38",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el apartado C.a de la IT 1.1.4.2.3 del RITE, ¿en qué supuesto se puede emplear el método de concentración de CO2?",
+      "o": [
+        "Cualquier local, salvo que exista una fuente conocida de partículas en suspensión",
+        "En cualquier local de alta actividad metabólica aunque se permita fumar",
+        "Locales con alta actividad metabólica y sin permiso de fumar, como salas de fiestas",
+        "Locales con baja actividad metabólica, como oficinas, aulas y salas de lectura"
+      ],
+      "a": [
+        2
+      ],
+      "e": "El apartado C.a lo permite para elevada actividad metabólica sin fumar. El apartado C.b también permite emplear la tabla en locales de alta producción de contaminantes; si se conocen composición y caudal recomienda el método de dilución.",
+      "src": "RITE, IT 1.1.4.2.3 (método C, aplicación)"
+    },
+    {
+      "id": "e20-q39",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "En piscinas climatizadas, ¿qué caudal exterior para diluir contaminantes y qué depresión frente a locales contiguos indica el RITE?",
+      "o": [
+        "2,5 dm³/s por m² de toda la sala, con presión negativa de 5 a 15 Pa",
+        "5 dm³/s por m² de lámina de agua, con presión negativa de 40 a 60 Pa",
+        "2,5 dm³/s por m² de lámina de agua y playa, con presión negativa de 20 a 40 Pa",
+        "1,5 dm³/s por m² de lámina de agua y playa, con presión positiva de 10 a 20 Pa"
+      ],
+      "a": [
+        2
+      ],
+      "e": "La IT 1.1.4.2.3.2 fija 2,5 dm³/s por m² de lámina y playa, sin espectadores, y depresión de 20 a 40 Pa. Se añade, en su caso, el caudal necesario para controlar la humedad relativa.",
+      "src": "RITE, IT 1.1.4.2.3 (apartado 2, piscinas)"
+    },
+    {
+      "id": "e20-q40",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Según el RITE, la calidad del aire exterior ODA 3 se subdivide en:",
+      "o": [
+        "ODA 2G, por concentraciones altas de gases, y ODA 2P, por partículas",
+        "ODA 3G, por partículas, y ODA 3P, por gases contaminantes",
+        "ODA 3 no tiene subdivisiones: se clasifica solo como ODA 3, sin distinguir gases ni partículas",
+        "ODA 3G, por concentraciones muy altas de gases, y ODA 3P, por partículas"
+      ],
+      "a": [
+        3
+      ],
+      "e": "La IT 1.1.4.2.4.3 clasifica el aire con concentraciones muy altas de gases como ODA 3G y de partículas como ODA 3P.",
+      "src": "RITE, IT 1.1.4.2.4 (clasificación ODA)"
+    },
+    {
+      "id": "e20-q41",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Los aparatos de recuperación de calor deben protegerse con una sección de filtros de clase:",
+      "o": [
+        "La recomendada por el fabricante y, si no la hay, como mínimo F6",
+        "La recomendada por el fabricante y, si no la hay, como mínimo F9",
+        "La recomendada por el fabricante y, si no la hay, como mínimo F5",
+        "La recomendada por el fabricante y, si no la hay, como mínimo F7"
+      ],
+      "a": [
+        0
+      ],
+      "e": "La IT 1.1.4.2.4.8 exige proteger siempre los recuperadores con filtros: la clase que recomiende el fabricante y, en su defecto, F6 como mínimo.",
+      "src": "RITE, IT 1.1.4.2.4 (apartado 8, recuperadores)"
+    },
+    {
+      "id": "e20-q42",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "Con el método B del RITE, la calidad del aire percibido se mide en decipols y para IDA 2 vale:",
+      "o": [
+        "2,0 dp",
+        "1,2 dp",
+        "3,0 dp",
+        "0,8 dp"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La tabla 1.4.2.2 asigna 0,8 dp a IDA 1, 1,2 dp a IDA 2, 2,0 dp a IDA 3 y 3,0 dp a IDA 4.",
+      "src": "RITE, IT 1.1.4.2.3 (tabla 1.4.2.2, decipols)"
+    },
+    {
+      "id": "e20-q43",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "q": "En un proceso de saturación adiabática, el aire no saturado que atraviesa una ducha de agua recirculada:",
+      "o": [
+        "Sube su temperatura seca y gana humedad, porque el agua le aporta calor sensible",
+        "Baja su temperatura seca y gana humedad, al pasar calor sensible a latente",
+        "Sube su temperatura seca y baja su humedad, al ceder calor latente al agua",
+        "Baja su temperatura seca sin variar su contenido de vapor de agua en el aire"
+      ],
+      "a": [
+        1
+      ],
+      "e": "La guía del IDAE describe la saturación adiabática: el aire cede calor sensible, que se vuelve latente al evaporar agua, hasta acercarse a la temperatura de bulbo húmedo.",
+      "src": "IDAE, Ahorro y recuperación de energía en climatización, cap. 3.1 (saturación adiabática)"
+    }
+  ],
+  "guide": [
+    {
+      "id": "e20-guia",
+      "title": "Especifico 20",
+      "d": "ESP",
+      "t": "Especifico 20",
+      "md": "El ambiente térmico lo definen seis variables: temperatura del aire, temperatura radiante media, humedad relativa, velocidad del aire, actividad metabólica y aislamiento del vestido (INSST, NTP 779).\nEl balance térmico es el equilibrio entre el calor que produce el organismo y el calor que cede al ambiente (INSST).\nEl aislamiento de la ropa se mide en clo: 1 clo = 0,155 m²·K/W (INSST).\nPsicrometría: la humedad relativa es 100 × presión parcial de vapor / presión de saturación a la temperatura del aire. La razón de humedad puede expresarse en gramos de vapor por kilogramo de aire seco.\nEl bulbo seco mide la temperatura del aire; el bulbo húmedo lleva una mecha húmeda ventilada. El punto de rocío es la temperatura de saturación al enfriar el aire sin variar su contenido de vapor.\nPara 1,2 met, 0,5/1 clo, velocidad del aire <0,1 m/s y PPD <10 %, el RITE fija en verano 23-25 ºC de temperatura operativa y 45-60 % de humedad relativa; en invierno, 21-23 ºC y 40-50 % (IT 1.1.4.1.2).\nEn ese supuesto se dimensiona a 21 ºC en calefacción y 25 ºC en refrigeración (IT 1.1.4.1.2).\nEn condiciones extremas de invierno, durante cortos periodos, se admite una humedad relativa del 35 % (IT 1.1.4.1.2).\nMétodo A, caudal de aire exterior por persona: IDA 1, 20 dm³/s; IDA 2, 12,5; IDA 3, 8; IDA 4, 5 (IT 1.1.4.2.3).\nMétodo C, CO₂ por encima del exterior: IDA 1, 350 ppm; IDA 2, 500; IDA 3, 800; IDA 4, 1.200 (IT 1.1.4.2.3).\nFiltración con aire exterior ODA 1 e interior IDA 1: F9. Los filtros G4 o menores en IDA 1 a 3 solo sirven como sección adicional (IT 1.1.4.2.4).\nLos prefiltros mantienen limpios los componentes y alargan la vida de los filtros finales (IT 1.1.4.2.4).\nSolo el aire de extracción AE 1, exento de humo de tabaco, puede retornar a los locales (IT 1.1.4.2.5).\nEn locales con piscina climatizada, la humedad relativa se mantiene siempre por debajo del 65 % (IT 1.1.4.1.2).El RITE calcula la velocidad admisible del aire entre 20 y 27 ºC de temperatura seca, con ecuaciones distintas para difusión por mezcla o por desplazamiento.\nEn piscinas climatizadas el aire va 1-2 ºC sobre el agua (máximo 30 ºC), con 2,5 dm³/s por m² de lámina y playa para diluir contaminantes y 20-40 Pa de depresión; se añade, en su caso, el caudal para controlar la humedad.\nSi se permite fumar, el caudal de aire exterior es como mínimo el doble; el método del CO2 contempla locales de alta actividad metabólica sin fumar y también locales con elevada producción de contaminantes.\nEl aire exterior se clasifica en ODA 1, ODA 2 y ODA 3G/3P, y los recuperadores llevan filtros del fabricante o, como mínimo, F6.\nEn saturación adiabática el aire baja de temperatura seca y gana humedad: el calor sensible pasa a latente hasta acercarse al bulbo húmedo.\n"
+    }
+  ],
+  "cues": [
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "0,155 m²·K/W",
+      "ans": "Equivalencia de 1 clo, aislamiento térmico de la vestimenta (INSST).",
+      "trap": "No es una unidad de potencia ni de humedad."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "45-60 / 40-50 %",
+      "ans": "Humedad relativa de diseño en verano e invierno según el RITE. Se aplica al supuesto de la IT 1.1.4.1.2.1.a.",
+      "trap": "No confundir con el 35 % admitido en condiciones extremas de invierno."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "IDA 2, 12,5",
+      "ans": "Caudal de aire exterior por persona para IDA 2 con el método A del RITE, en dm³/s.",
+      "trap": "IDA 1 es 20 y IDA 3 es 8."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "800 ppm",
+      "ans": "CO₂ por encima del exterior en IDA 3, si se aplica el método C del RITE.",
+      "trap": "IDA 2 es 500 y IDA 4 es 1.200."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "AE 1",
+      "ans": "Único aire de extracción que puede retornar, exento de humo de tabaco.",
+      "trap": "AE 2, AE 3 y AE 4 no pueden retornar a los locales."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "F6 recuperador",
+      "ans": "Filtración mínima del recuperador cuando el fabricante no recomienda otra clase (IT 1.1.4.2.4.8).",
+      "trap": "No es F9: eso es filtro final con ODA 1 e IDA 1."
+    },
+    {
+      "d": "ESP",
+      "t": "Especifico 20",
+      "cue": "2,5 dm³/s·m²",
+      "ans": "Caudal de ventilación por m² de lámina de agua y playa en piscinas climatizadas.",
+      "trap": "No se cuenta la zona de espectadores."
+    }
+  ]
+}
